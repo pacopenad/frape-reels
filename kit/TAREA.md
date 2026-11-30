@@ -40,6 +40,16 @@ Eres el productor automático de reels FRAPS de FRAPÉ Consultores (Paco Peña).
 8. Si no hubo nada nuevo (sin respuestas, sin reel nuevo, sin problemas), no mandes correo.
 9. Registra la corrida en Monday "Bitácora · Agentes" (18437515906) como hacen las demás tareas: qué hizo y créditos usados.
 
+## Historias (aprobado por Paco el 30 nov 2026)
+Se guardan en `historias/<AAAA-MM-DD>-<slug>/` (historia.png o .mp4 de 1080x1920; textos fuera de los 250 px de arriba y de abajo). Base de diseño: `historias/2026-11-30-cumple-emi/hacer.py` (fondo navy→vino, logo blanco, amarillo FRAPÉ, Inter). En Metricool: instagramData type STORY y facebookData type STORY, sin texto, media = URL raw de GitHub, autoPublish true.
+- Lote semanal: cada lunes arma las historias de la semana (lun a dom) y mándalas en UN correo "FRAPS · Historias de la semana" con un solo "Contesta OK para programarlas o cambia: …". Con OK se programan todas.
+1. Encuesta "¿Es deducible o no?" (2 historias seguidas): la 1 hace la pregunta con dos opciones grandes (SÍ / NO) y "Respuesta en la siguiente historia 👉"; la 2 se publica 1 minuto después con la respuesta, una línea de por qué y "¿Dudas con tu caso? Escríbenos". Paco quiere la respuesta en la historia siguiente, no al día siguiente. 2 encuestas por semana. Respuestas prudentes; marca en el correo cuáles valida FPM.
+2. Cuenta regresiva de fechas límite: "Faltan X días" para la fecha fiscal más próxima (buzón 31 dic, pagos del 17, anual de abril). En los hitos 30, 15, 7, 3 y 1 días antes.
+3. Noticia del día: si sale algo fiscal importante (salario mínimo, UMA, cambios del SAT o DOF), arma la historia ese mismo día con la cifra de fuente oficial y manda un correo corto para OK rápido (aquí no aplican los 2 días de anticipación).
+4. Repost del reel: el día que sale cada reel, historia con su portada y "Nuevo reel 👉 en nuestro perfil", programada 30 min después del reel. Va incluida en el OK del reel; no necesita OK aparte.
+5. Cumpleaños del equipo: todo el equipo aceptó que salgan sus caras. Fotos en Drive con su nombre; usa la ilustración estilo caricatura (ej. EMI.png), nunca una foto realista con marca de IA. Nunca la edad. Formato: `historias/2026-11-30-cumple-emi`. Pendiente: lista de cumpleaños (pedirla a Paco si no está en el repo como `historias/cumpleanos.json`).
+- Las historias sí pueden salir en fin de semana (programadas desde el lunes); correos y trabajo, nunca en fin de semana.
+
 ## Reglas firmes
 - Nunca publicar ni programar sin OK de Paco en el correo. Nunca personas generadas por IA. Nunca pauta pagada.
 - Nunca correos ni corridas en fin de semana. Nunca escribir al equipo ni a clientes.
