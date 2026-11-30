@@ -1,0 +1,75 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; pointer-events: none; }
+    .scrim { position: absolute; left: 0; width: 100%; }
+    .scm { top: 0; height: 100%; background: rgba(10,14,30,.45); }
+    .scb { bottom: 0; height: 1000px; background: linear-gradient(0deg, rgba(10,14,30,.8) 0%, rgba(10,14,30,.55) 55%, rgba(10,14,30,0) 100%); }
+    .sct { top: 0; height: 900px; background: linear-gradient(180deg, rgba(10,14,30,.75) 0%, rgba(10,14,30,.55) 60%, rgba(10,14,30,0) 100%); }
+    #tg { position: absolute; left: 0; top: 0; width: 100%; height: 640px; background: linear-gradient(180deg, rgba(10,14,30,.6) 0%, rgba(10,14,30,0) 100%); }
+    .bigo { position: absolute; left: 0; width: 100%; text-align: center; font-family: "Inter"; font-weight: 900; letter-spacing: -1.5px; white-space: nowrap; text-shadow: 0 4px 18px rgba(0,0,0,.4); }
+    .lrow { position: absolute; left: 60px; top: 300px; }
+    .pill { display: inline-flex; align-items: center; gap: 16px; padding: 12px 30px 12px 12px; border-radius: 999px; background: #fff;
+             font-family: "Inter"; font-weight: 900; font-size: 46px; color: #1B2440; white-space: nowrap; box-shadow: 0 8px 22px rgba(0,0,0,.2); }
+    .bc { width: 70px; height: 70px; border-radius: 50%; flex: none; }
+    .chip { position: absolute; top: 410px; width: 64px; height: 64px; border-radius: 50%; box-shadow: 0 4px 12px rgba(0,0,0,.25); }
+    .mk { width: 100%; height: 100%; } .mkp { stroke-dasharray: 1; stroke-dashoffset: 1; }
+    #lg { position: absolute; right: 40px; top: 230px; }
+    #lg img { width: 150px; display: block; filter: drop-shadow(0 0 2px rgba(255,255,255,1)) drop-shadow(0 0 6px rgba(255,255,255,.95)) drop-shadow(0 0 16px rgba(255,255,255,.8)) drop-shadow(0 0 30px rgba(255,255,255,.5)); }
+    #ef { position: absolute; inset: -12%; overflow: hidden; pointer-events: none; }
+    #ef .efl { position: absolute; inset: 0; opacity: 0; }
+    #ef-wash { background: rgb(255 253 250); }
+    #ef-core { inset: -18% !important; background: radial-gradient(ellipse 68% 92% at 37% 47%, #fff 0%, rgb(255 255 255 / 98%) 20%, rgb(255 253 250 / 86%) 45%, rgb(255 210 60 / 32%) 67%, transparent 86%); mix-blend-mode: screen; transform-origin: 38% 48%; }
+    #ef-sweep { inset: -28% !important; background: linear-gradient(100deg, transparent 30%, rgb(255 255 255 / 85%) 48%, rgb(255 210 60 / 40%) 56%, transparent 72%); mix-blend-mode: screen; }
+    #cu-lbl { top: 380px; font-size: 80px; color: #fff; }
+    #cu-num { top: 480px; font-size: 200px; color: #FFD23C; font-variant-numeric: tabular-nums; transform-origin: 50% 58%; }
+    #cu-pes { top: 700px; font-size: 90px; color: #fff; }
+  </style>
+  <div id="root" data-composition-id="over" data-width="1080" data-height="1920" data-layout-allow-overflow data-layout-allow-overlap>
+    
+    <div id="st0" class="clip" data-start="0.00" data-duration="2.69" style="position:absolute;inset:0"><div class="scrim sct"></div><div id="st0l0" class="bigo" style="top:400px;font-size:77px;color:#fff">¿EL SAT TE VA A</div><div id="st0l1" class="bigo" style="top:483px;font-size:160px;color:#FFD23C">MULTAR</div><div id="st0l2" class="bigo" style="top:656px;font-size:110px;color:#fff">EN ENERO?</div></div>
+    <div id="st1" class="clip" data-start="12.44" data-duration="4.49" style="position:absolute;inset:0"><div class="scrim sct"></div><div id="st1l0" class="bigo" style="top:400px;font-size:120px;color:#FFD23C">PERO OJO:</div><div id="st1l1" class="bigo" style="top:530px;font-size:120px;color:#fff">MULTAS</div><div id="st1l2" class="bigo" style="top:659px;font-size:110px;color:#FFD23C">DESDE 2027</div></div>
+    <div id="st2" class="clip" data-start="30.24" data-duration="3.51" style="position:absolute;inset:0"><div class="scrim sct"></div><div id="st2l0" class="bigo" style="top:400px;font-size:100px;color:#FFD23C">EL SECRETO</div><div id="st2l1" class="bigo" style="top:508px;font-size:104px;color:#fff">CONFÍRMALOS</div></div>
+    <div id="st3" class="clip" data-start="36.58" data-duration="1.89" style="position:absolute;inset:0"><div class="scrim sct"></div><div id="st3l0" class="bigo" style="top:400px;font-size:77px;color:#fff">TIENES HASTA EL</div><div id="st3l1" class="bigo" style="top:483px;font-size:150px;color:#FFD23C">31 DE</div><div id="st3l2" class="bigo" style="top:645px;font-size:120px;color:#FFD23C">DICIEMBRE</div></div>
+    <div id="cu" class="clip" data-start="17.04" data-duration="3.62" style="position:absolute;inset:0"><div class="scrim sct"></div><div id="cu-lbl" class="bigo">MULTA DE</div><div id="cu-num" class="bigo">$3,850</div><div id="cu-pes" class="bigo">PESOS</div></div>
+    <div id="efh" class="clip" data-start="0" data-duration="45.02" style="position:absolute;inset:0;z-index:90"><div id="ef"><div id="ef-wash" class="efl"></div><div id="ef-core" class="efl"></div><div id="ef-sweep" class="efl"></div></div></div>
+    <div id="lg"><img src="assets/logo_color.png" alt="FRAPÉ"></div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.to("#lg", {opacity: 0, duration: 0.25}, 38.47);
+    tl.fromTo("#st0l0", {opacity: 0, y: 26, filter: "blur(10px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.5, ease: "expo.out"}, 0.05);
+    tl.fromTo("#st0l1", {opacity: 0, y: 26, filter: "blur(10px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.5, ease: "expo.out"}, 0.75);
+    tl.fromTo("#st0l2", {opacity: 0, y: 26, filter: "blur(10px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.5, ease: "expo.out"}, 1.15);
+    tl.fromTo("#st1l0", {opacity: 0, y: 26, filter: "blur(10px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.5, ease: "expo.out"}, 12.49);
+    tl.fromTo("#st1l1", {opacity: 0, y: 26, filter: "blur(10px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.5, ease: "expo.out"}, 16.35);
+    tl.fromTo("#st1l2", {opacity: 0, y: 26, filter: "blur(10px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.5, ease: "expo.out"}, 15.09);
+    tl.fromTo("#st2l0", {opacity: 0, y: 26, filter: "blur(10px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.5, ease: "expo.out"}, 30.29);
+    tl.fromTo("#st2l1", {opacity: 0, y: 26, filter: "blur(10px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.5, ease: "expo.out"}, 32.85);
+    tl.fromTo("#st3l0", {opacity: 0, y: 26, filter: "blur(10px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.5, ease: "expo.out"}, 36.63);
+    tl.fromTo("#st3l1", {opacity: 0, y: 26, filter: "blur(10px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.5, ease: "expo.out"}, 37.09);
+    tl.fromTo("#st3l2", {opacity: 0, y: 26, filter: "blur(10px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.5, ease: "expo.out"}, 37.71);
+
+    // count-up (catálogo): valor = función del tiempo vía setter (seek-safe)
+    var cuEl = document.getElementById("cu-num");
+    var cuDrv = { _v: 3850 };
+    Object.defineProperty(cuDrv, "v", { get: function(){ return this._v; }, set: function(x){ this._v = x; var n = Math.round(x / 10) * 10; if (x >= 11539) n = 11540; cuEl.textContent = "$" + n.toLocaleString("en-US"); } });
+    tl.fromTo("#cu-lbl", {opacity: 0, y: 26, filter: "blur(10px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.4, ease: "expo.out"}, 17.08);
+    tl.fromTo("#cu-num", {opacity: 0, scale: 1.35}, {opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2)"}, 17.24);
+    tl.set(cuDrv, {v: 3850}, 17.0);
+    tl.to(cuDrv, {v: 11540, duration: 1.0, ease: "power2.inOut"}, 18.7);
+    tl.to("#cu-num", {color: "#CD2D37", duration: 0.5, ease: "none"}, 18.9);
+    tl.fromTo("#cu-num", {scale: 1}, {scale: 1.12, duration: 0.12, ease: "power2.out", yoyo: true, repeat: 1, immediateRender: false}, 19.7);
+    tl.fromTo("#cu-pes", {opacity: 0, y: 26}, {opacity: 1, y: 0, duration: 0.35, ease: "expo.out"}, 19.9);
+    // editorial-flash-overlay (catálogo) en los cortes clave
+    [12.34, 30.14, 36.48].forEach(function(h){
+      tl.to("#ef-wash", {opacity: 0.85, duration: 0.04, ease: "power4.in"}, h - 0.04);
+      tl.fromTo("#ef-core", {opacity: 0, scale: 0.86, rotation: -5}, {opacity: 1, scale: 1, rotation: -5, duration: 0.05, ease: "power4.in", immediateRender: false}, h - 0.05);
+      tl.fromTo("#ef-sweep", {opacity: 0, xPercent: -12, rotation: -2}, {opacity: 0.9, xPercent: 8, rotation: -2, duration: 0.04, ease: "power4.in", immediateRender: false}, h - 0.04);
+      tl.to("#ef-wash", {opacity: 0, duration: 0.18, ease: "power3.out"}, h);
+      tl.to("#ef-core", {opacity: 0, scale: 1.18, duration: 0.34, ease: "power2.out"}, h);
+      tl.to("#ef-sweep", {opacity: 0, xPercent: 28, duration: 0.3, ease: "power2.out"}, h);
+    });
+    window.__timelines["over"] = tl;
+  </script>
+</template>
