@@ -19,12 +19,13 @@
   {
    "carpeta": "reels/2026-12-02-buzon",
    "tema": "Buzón tributario: actívalo antes del 31 de diciembre",
-   "publicacion": "2026-12-02T18:00",
-   "estatus": "en_revision",
+   "publicacion": "2026-12-02T10:00",
+   "estatus": "programado",
    "monday_item": "13657324191",
    "gmail_thread": "1a21d3fc577430b1",
-   "metricool_url": null,
-   "validar": "FPM: multa $3,850-$11,540 desde 1 ene 2027 (CFF 86-C/86-D, transitorio Cuarto RMF 2026); 'casi todos los que tienen RFC' (asalariados <$400k opcional)"
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=8346116&openWithPostUuid=-1139969622121167107",
+   "validar": "FPM: multa $3,850-$11,540 desde 1 ene 2027 (CFF 86-C/86-D, transitorio Cuarto RMF 2026); 'casi todos los que tienen RFC' (asalariados <$400k opcional)",
+   "ok_paco": "27 nov 2026 (correo)"
   }
  ],
  "temas_validados": {
