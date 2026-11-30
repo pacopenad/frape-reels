@@ -18,8 +18,7 @@ python3 "$K/mix.py" voz.wav proj/timing.json mix
 cd proj
 if [ "$DRAFT" = 1 ]; then $HF render --quality looks -o ../render.mp4; else $HF render --quality delivery --resolution portrait-4k -o ../render.mp4; fi
 cd ..; }
-ffmpeg -y -v error -i render.mp4 -i mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart final_4k.mp4
-ffmpeg -y -v error -i render.mp4 -i mix_sin.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart final_sin_musica.mp4
+ffmpeg -y -v error -i render.mp4 -i mix_sin.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart final_4k.mp4
 # 4) versión para subir (Drive/Metricool aceptan máx. 10 MB desde aquí): 1080x1920, 2 pasadas
 D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 final_4k.mp4); VB=$(python3 -c "print(int(9.3*8*1024*1024/$D/1000-128))")
 ffmpeg -y -v error -i final_4k.mp4 -vf scale=1080:1920:flags=lanczos -c:v libx264 -preset slow -tune animation -b:v ${VB}k -pass 1 -passlogfile /tmp/p2 -an -f mp4 /dev/null

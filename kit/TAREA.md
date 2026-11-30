@@ -51,6 +51,8 @@ Se guardan en `historias/<AAAA-MM-DD>-<slug>/` (historia.png o .mp4 de 1080x1920
 - Las historias sí pueden salir en fin de semana (programadas desde el lunes); correos y trabajo, nunca en fin de semana.
 
 ## Reglas firmes
+- Todos los reels SIN música (solo voz y efectos suaves).
+- Clips con personas reales (pláticas, equipo): en Instagram como REEL con showReelOnFeed false (no sale en la cuadrícula); en TikTok, Shorts y Facebook normal.
 - Nunca publicar ni programar sin OK de Paco en el correo. Nunca personas generadas por IA. Nunca pauta pagada.
 - Nunca correos ni corridas en fin de semana. Nunca escribir al equipo ni a clientes.
 - Nunca contraseñas ni datos sensibles.
