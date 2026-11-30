@@ -1,31 +1,183 @@
 {
  "_fuente": "Google Calendar '🎂 Cumpleaños FRAPE' (c_cd742450038d1da0f0961f054213dbe4c96eda4efa44662096beb91447bd3b6f@group.calendar.google.com). Fotos: carpeta de Drive 1fNeaydT-MbL4mOh5C6xja-v5nC3sh0W- (NOMBRE.jpeg). instagram vacío = pedirlo a Paco.",
  "equipo": [
-  {"nombre": "Emilio Romo Peraza", "llamar": "Emi", "fecha": "11-30", "foto": "EMI.jpeg", "instagram": "emilio_rpza"},
-  {"nombre": "Alejandro Zavala García", "llamar": "Alejandro", "fecha": "12-05", "foto": "ALEJANDRO ZAVALA.jpeg", "instagram": ""},
-  {"nombre": "Karla Ivette Ocegueda Vázquez", "llamar": "Ivette", "fecha": "12-07", "foto": "IVETTE.jpeg", "instagram": ""},
-  {"nombre": "Rafael Pérez Puga", "llamar": "Rafael", "fecha": "02-01", "foto": "RAFAEL.jpeg", "instagram": ""},
-  {"nombre": "Carlos Alberto Puentes Velazco", "llamar": "Alberto", "fecha": "02-11", "foto": "ALBERTO PUENTES.jpeg", "instagram": ""},
-  {"nombre": "Francisco Javier Lara García", "llamar": "Francisco Javier", "fecha": "02-20", "foto": "", "instagram": ""},
-  {"nombre": "Griselda Moreno García", "llamar": "Griselda", "fecha": "03-01", "foto": "", "instagram": ""},
-  {"nombre": "Lisandra Venehalid Nuño Martínez", "llamar": "Lisandra", "fecha": "03-08", "foto": "LISANDRA.jpeg", "instagram": ""},
-  {"nombre": "José Ángel Chávez Delgadillo", "llamar": "José Ángel", "fecha": "03-30", "foto": "JOSE ÁNGEL.jpeg", "instagram": ""},
-  {"nombre": "Francisco Peña Manjarrez", "llamar": "Francisco", "fecha": "04-02", "foto": "FRANCISCO PEÑA M.jpeg", "instagram": ""},
-  {"nombre": "Ana Cristina Neri Ledezma", "llamar": "Cristina", "fecha": "05-13", "foto": "CRISTINA NERI.jpeg", "instagram": ""},
-  {"nombre": "Any Adaly Juárez Robledo", "llamar": "Adaly", "fecha": "05-15", "foto": "ADALY.jpeg", "instagram": ""},
-  {"nombre": "Sharon Garzón", "llamar": "Sharon", "fecha": "06-13", "foto": "SHARON.jpeg", "instagram": ""},
-  {"nombre": "Jessica Lizeth Flores Tamayo", "llamar": "Jessica", "fecha": "06-30", "foto": "JESSICA FLORES.jpeg", "instagram": ""},
-  {"nombre": "Blanca Estela González Valle", "llamar": "Blanca", "fecha": "07-12", "foto": "BLANCA.jpeg", "instagram": ""},
-  {"nombre": "Dania Lizette Ochoa Rivera", "llamar": "Dania", "fecha": "07-13", "foto": "DANIA.jpeg", "instagram": ""},
-  {"nombre": "Francisco Peña Díaz", "llamar": "Paco", "fecha": "07-14", "foto": "FRANCISCO PEÑA D.jpeg", "instagram": ""},
-  {"nombre": "Ana Cristina Galván Torres", "llamar": "Cristina", "fecha": "07-20", "foto": "CRISTINA GALVAN.jpeg", "instagram": ""},
-  {"nombre": "Carlos Alberto Jiménez López", "llamar": "Carlos", "fecha": "07-22", "foto": "CARLOS JIMENEZ.jpeg", "instagram": ""},
-  {"nombre": "Mario Jáuregui Contreras", "llamar": "Mario", "fecha": "08-19", "foto": "MARIO.jpeg", "instagram": ""},
-  {"nombre": "Jorge Humberto Torres García", "llamar": "Jorge", "fecha": "08-30", "foto": "JORGE TORRES.jpeg", "instagram": ""},
-  {"nombre": "Cinthya Lizbeth Rodríguez Marín", "llamar": "Lizbeth", "fecha": "10-05", "foto": "LIZBETH.jpeg", "instagram": ""},
-  {"nombre": "Carlos Noé Ibarra Delgadillo", "llamar": "Carlos", "fecha": "10-16", "foto": "CARLOS IBARRA.jpeg", "instagram": ""},
-  {"nombre": "Edgar Giovanni Gojón García", "llamar": "Giovanni", "fecha": "10-23", "foto": "GIOVANNI.jpeg", "instagram": ""},
-  {"nombre": "José Julián Urteaga González", "llamar": "Julián", "fecha": "10-23", "foto": "JULIAN.jpeg", "instagram": ""},
-  {"nombre": "Liliana Moreno García", "llamar": "Lily", "fecha": "11-10", "foto": "LILY.jpeg", "instagram": ""}
+  {
+   "nombre": "Emilio Romo Peraza",
+   "llamar": "Emi",
+   "fecha": "11-30",
+   "foto": "EMI.jpeg",
+   "instagram": "emilio_rpza"
+  },
+  {
+   "nombre": "Alejandro Zavala García",
+   "llamar": "Alejandro",
+   "fecha": "12-05",
+   "foto": "ALEJANDRO ZAVALA.jpeg",
+   "instagram": ""
+  },
+  {
+   "nombre": "Karla Ivette Ocegueda Vázquez",
+   "llamar": "Ivette",
+   "fecha": "12-07",
+   "foto": "IVETTE.jpeg",
+   "instagram": ""
+  },
+  {
+   "nombre": "Rafael Pérez Puga",
+   "llamar": "Rafael",
+   "fecha": "02-01",
+   "foto": "RAFAEL.jpeg",
+   "instagram": ""
+  },
+  {
+   "nombre": "Carlos Alberto Puentes Velazco",
+   "llamar": "Alberto",
+   "fecha": "02-11",
+   "foto": "ALBERTO PUENTES.jpeg",
+   "instagram": ""
+  },
+  {
+   "nombre": "Griselda Moreno García",
+   "llamar": "Griselda",
+   "fecha": "03-01",
+   "foto": "",
+   "instagram": ""
+  },
+  {
+   "nombre": "Lisandra Venehalid Nuño Martínez",
+   "llamar": "Lisandra",
+   "fecha": "03-08",
+   "foto": "LISANDRA.jpeg",
+   "instagram": ""
+  },
+  {
+   "nombre": "José Ángel Chávez Delgadillo",
+   "llamar": "José Ángel",
+   "fecha": "03-30",
+   "foto": "JOSE ÁNGEL.jpeg",
+   "instagram": ""
+  },
+  {
+   "nombre": "Francisco Peña Manjarrez",
+   "llamar": "Francisco",
+   "fecha": "04-02",
+   "foto": "FRANCISCO PEÑA M.jpeg",
+   "instagram": ""
+  },
+  {
+   "nombre": "Ana Cristina Neri Ledezma",
+   "llamar": "Cristina",
+   "fecha": "05-13",
+   "foto": "CRISTINA NERI.jpeg",
+   "instagram": ""
+  },
+  {
+   "nombre": "Any Adaly Juárez Robledo",
+   "llamar": "Adaly",
+   "fecha": "05-15",
+   "foto": "ADALY.jpeg",
+   "instagram": ""
+  },
+  {
+   "nombre": "Sharon Garzón",
+   "llamar": "Sharon",
+   "fecha": "06-13",
+   "foto": "SHARON.jpeg",
+   "instagram": ""
+  },
+  {
+   "nombre": "Jessica Lizeth Flores Tamayo",
+   "llamar": "Jessica",
+   "fecha": "06-30",
+   "foto": "JESSICA FLORES.jpeg",
+   "instagram": ""
+  },
+  {
+   "nombre": "Blanca Estela González Valle",
+   "llamar": "Blanca",
+   "fecha": "07-12",
+   "foto": "BLANCA.jpeg",
+   "instagram": ""
+  },
+  {
+   "nombre": "Dania Lizette Ochoa Rivera",
+   "llamar": "Dania",
+   "fecha": "07-13",
+   "foto": "DANIA.jpeg",
+   "instagram": ""
+  },
+  {
+   "nombre": "Francisco Peña Díaz",
+   "llamar": "Paco",
+   "fecha": "07-14",
+   "foto": "FRANCISCO PEÑA D.jpeg",
+   "instagram": ""
+  },
+  {
+   "nombre": "Ana Cristina Galván Torres",
+   "llamar": "Cristina",
+   "fecha": "07-20",
+   "foto": "CRISTINA GALVAN.jpeg",
+   "instagram": ""
+  },
+  {
+   "nombre": "Carlos Alberto Jiménez López",
+   "llamar": "Carlos",
+   "fecha": "07-22",
+   "foto": "CARLOS JIMENEZ.jpeg",
+   "instagram": ""
+  },
+  {
+   "nombre": "Mario Jáuregui Contreras",
+   "llamar": "Mario",
+   "fecha": "08-19",
+   "foto": "MARIO.jpeg",
+   "instagram": ""
+  },
+  {
+   "nombre": "Jorge Humberto Torres García",
+   "llamar": "Jorge",
+   "fecha": "08-30",
+   "foto": "JORGE TORRES.jpeg",
+   "instagram": ""
+  },
+  {
+   "nombre": "Cinthya Lizbeth Rodríguez Marín",
+   "llamar": "Lizbeth",
+   "fecha": "10-05",
+   "foto": "LIZBETH.jpeg",
+   "instagram": ""
+  },
+  {
+   "nombre": "Carlos Noé Ibarra Delgadillo",
+   "llamar": "Carlos",
+   "fecha": "10-16",
+   "foto": "CARLOS IBARRA.jpeg",
+   "instagram": ""
+  },
+  {
+   "nombre": "Edgar Giovanni Gojón García",
+   "llamar": "Giovanni",
+   "fecha": "10-23",
+   "foto": "GIOVANNI.jpeg",
+   "instagram": ""
+  },
+  {
+   "nombre": "José Julián Urteaga González",
+   "llamar": "Julián",
+   "fecha": "10-23",
+   "foto": "JULIAN.jpeg",
+   "instagram": ""
+  },
+  {
+   "nombre": "Liliana Moreno García",
+   "llamar": "Lily",
+   "fecha": "11-10",
+   "foto": "LILY.jpeg",
+   "instagram": ""
+  }
+ ],
+ "bajas": [
+  "Francisco Javier Lara García (baja, 30 nov 2026): no publicar aunque siga en el calendario"
  ]
 }
