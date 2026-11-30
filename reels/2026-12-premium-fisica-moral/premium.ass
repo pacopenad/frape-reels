@@ -1,0 +1,45 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Lab,Inter Display Light,30,&H00B8C8D8,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,9,0,1,0,2,5,0,0,0,1
+Style: Big,Inter Display Light,74,&H00E8F2F7,&H00FFFFFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,0,3,5,0,0,0,1
+Style: Gold,Inter Display Medium,74,&H005CA4C9,&H00FFFFFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,0,3,5,0,0,0,1
+Style: Mid,Inter Display Light,46,&H00E8F2F7,&H00FFFFFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,0,2,5,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.15,0:00:04.30,Lab,,0,0,0,,{\pos(270,215)\fad(350,250)\blur0.6}OPCIÓN 1
+Dialogue: 0,0:00:00.25,0:00:04.30,Big,,0,0,0,,{\pos(270,295)\fad(350,250)\blur0.6}Persona
+Dialogue: 0,0:00:00.44,0:00:04.30,Gold,,0,0,0,,{\pos(270,378)\fad(350,250)\blur0.6}física
+Dialogue: 0,0:00:01.45,0:00:04.30,Lab,,0,0,0,,{\pos(810,215)\fad(350,250)\blur0.6}OPCIÓN 2
+Dialogue: 0,0:00:01.55,0:00:04.30,Big,,0,0,0,,{\pos(810,295)\fad(350,250)\blur0.6}Persona
+Dialogue: 0,0:00:01.92,0:00:04.30,Gold,,0,0,0,,{\pos(810,378)\fad(350,250)\blur0.6}moral
+Dialogue: 0,0:00:02.76,0:00:04.30,Lab,,0,0,0,,{\pos(540,1820)\fad(350,250)\blur0.6}¿ CUÁL TE CONVIENE ?
+Dialogue: 0,0:00:04.45,0:00:09.15,Lab,,0,0,0,,{\pos(540,215)\fad(350,250)\blur0.6}OPCIÓN 1
+Dialogue: 0,0:00:04.55,0:00:09.15,Big,,0,0,0,,{\pos(540,295)\fad(350,250)\blur0.6}Persona
+Dialogue: 0,0:00:04.86,0:00:09.15,Gold,,0,0,0,,{\pos(540,378)\fad(350,250)\blur0.6}física
+Dialogue: 0,0:00:05.66,0:00:06.95,Lab,,0,0,0,,{\pos(540,1820)\fad(350,200)\blur0.6}TÚ ERES EL NEGOCIO
+Dialogue: 0,0:00:07.06,0:00:09.15,Lab,,0,0,0,,{\pos(540,1820)\fad(350,250)\blur0.6}MÁS SIMPLE  ·  MÁS BARATO
+Dialogue: 0,0:00:09.30,0:00:13.30,Lab,,0,0,0,,{\pos(540,215)\fad(350,250)\blur0.6}PERO RESPONDES CON TODO
+Dialogue: 0,0:00:11.22,0:00:13.30,Big,,0,0,0,,{\pos(540,300)\fad(350,250)\blur0.6}Tu casa
+Dialogue: 0,0:00:11.94,0:00:13.30,Big,,0,0,0,,{\pos(540,383)\fad(350,250)\blur0.6}Tu coche
+Dialogue: 0,0:00:12.52,0:00:13.30,Gold,,0,0,0,,{\pos(540,466)\fad(350,250)\blur0.6}Tus ahorros
+Dialogue: 0,0:00:13.45,0:00:17.40,Lab,,0,0,0,,{\pos(540,215)\fad(350,250)\blur0.6}OPCIÓN 2
+Dialogue: 0,0:00:13.55,0:00:17.40,Big,,0,0,0,,{\pos(540,295)\fad(350,250)\blur0.6}Persona
+Dialogue: 0,0:00:13.90,0:00:17.40,Gold,,0,0,0,,{\pos(540,378)\fad(350,250)\blur0.6}moral
+Dialogue: 0,0:00:15.60,0:00:17.40,Lab,,0,0,0,,{\pos(540,455)\fad(350,250)\blur0.6}ANTE LA LEY, OTRA PERSONA
+Dialogue: 0,0:00:17.52,0:00:19.15,Lab,,0,0,0,,{\pos(540,215)\fad(350,250)\blur0.6}TU PATRIMONIO
+Dialogue: 0,0:00:18.14,0:00:19.15,Gold,,0,0,0,,{\pos(540,300)\fad(350,250)\blur0.6}queda aparte
+Dialogue: 0,0:00:19.30,0:00:21.55,Lab,,0,0,0,,{\pos(540,215)\fad(350,250)\blur0.6}PERO
+Dialogue: 0,0:00:19.54,0:00:21.55,Big,,0,0,0,,{\pos(540,295)\fad(350,250)\blur0.6}más obligaciones
+Dialogue: 0,0:00:20.64,0:00:21.55,Gold,,0,0,0,,{\pos(540,378)\fad(350,250)\blur0.6}más costos
+Dialogue: 0,0:00:21.66,0:00:26.50,Lab,,0,0,0,,{\pos(540,215)\fad(350,250)\blur0.6}¿ ENTONCES CUÁL ?
+Dialogue: 0,0:00:22.78,0:00:26.50,Gold,,0,0,0,,{\pos(540,300)\fad(350,250)\blur0.6}Depende
+Dialogue: 0,0:00:23.24,0:00:26.50,Lab,,0,0,0,,{\pos(540,400)\fad(350,250)\blur0.6}DE CUÁNTO VENDES
+Dialogue: 0,0:00:24.14,0:00:26.50,Lab,,0,0,0,,{\pos(540,448)\fad(350,250)\blur0.6}SI TIENES SOCIOS
+Dialogue: 0,0:00:25.26,0:00:26.50,Lab,,0,0,0,,{\pos(540,496)\fad(350,250)\blur0.6}Y CUÁNTO RIESGO CORRES
+Dialogue: 0,0:00:26.90,0:00:31.90,Lab,,0,0,0,,{\pos(540,1010)\fad(350,0)\blur0.6}¿ NO SABES CUÁL TE TOCA ?
+Dialogue: 0,0:00:28.30,0:00:31.90,Gold,,0,0,0,,{\pos(540,1110)\fad(350,0)\blur0.6}Escríbenos
+Dialogue: 0,0:00:29.20,0:00:31.90,Mid,,0,0,0,,{\pos(540,1230)\fad(350,0)\blur0.6}Elegir mal te puede salir caro.

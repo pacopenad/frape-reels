@@ -1,0 +1,17 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Lab,Inter Display Light,30,&H00B8C8D8,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,9,0,1,0,2,5,0,0,0,1
+Style: Big,Inter Display Light,74,&H00E8F2F7,&H00FFFFFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,0,3,5,0,0,0,1
+Style: Gold,Inter Display Medium,74,&H005CA4C9,&H00FFFFFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,0,3,5,0,0,0,1
+Style: Mid,Inter Display Light,46,&H00E8F2F7,&H00FFFFFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,0,2,5,0,0,0,1
+Style: Huge,Inter Display Light,96,&H00E8F2F7,&H00FFFFFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,0,3,5,0,0,0,1
+Style: HugeG,Inter Display Medium,96,&H005CA4C9,&H00FFFFFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,0,3,5,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:05.00,Lab,,0,0,0,,{\pos(540,1420)}¿ CUÁL TE CONVIENE ?
+Dialogue: 0,0:00:00.00,0:00:05.00,Huge,,0,0,0,,{\pos(540,1530)}Persona {\rHugeG}física
+Dialogue: 0,0:00:00.00,0:00:05.00,Huge,,0,0,0,,{\pos(540,1645)}o {\rHugeG}moral
