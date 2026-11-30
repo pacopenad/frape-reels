@@ -22,7 +22,7 @@ def ctext(y,txt,font,fill):
 # logo
 lg=Image.open(os.path.join(K,'logo_blanco.png')).convert('RGBA'); lg.thumbnail((230,130)); im.paste(lg,((W-lg.width)//2,250),lg)
 # tarjeta con la ilustración
-ph=Image.open(os.path.join(D,'emi_ilustracion.png')).convert('RGB')
+ph=Image.open(os.path.join(D,'emi_foto.jpg')).convert('RGB')
 cw=640; ch=int(ph.height*cw/ph.width); ch=min(ch,780); ph=ph.resize((cw,int(ph.height*cw/ph.width))).crop((0,0,cw,ch))
 m=Image.new('L',(cw,ch),0); ImageDraw.Draw(m).rounded_rectangle((0,0,cw,ch),46,fill=255)
 cx,cy=(W-cw)//2,420

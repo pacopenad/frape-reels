@@ -47,7 +47,7 @@ Se guardan en `historias/<AAAA-MM-DD>-<slug>/` (historia.png o .mp4 de 1080x1920
 2. Cuenta regresiva de fechas límite: "Faltan X días" para la fecha fiscal más próxima (buzón 31 dic, pagos del 17, anual de abril). En los hitos 30, 15, 7, 3 y 1 días antes.
 3. Noticia del día: si sale algo fiscal importante (salario mínimo, UMA, cambios del SAT o DOF), arma la historia ese mismo día con la cifra de fuente oficial y manda un correo corto para OK rápido (aquí no aplican los 2 días de anticipación).
 4. Repost del reel: el día que sale cada reel, historia con su portada y "Nuevo reel 👉 en nuestro perfil", programada 30 min después del reel. Va incluida en el OK del reel; no necesita OK aparte.
-5. Cumpleaños del equipo: todo el equipo aceptó que salgan sus caras. Fotos en Drive con su nombre; usa la ilustración estilo caricatura (ej. EMI.png), nunca una foto realista con marca de IA. Nunca la edad. Formato: `historias/2026-11-30-cumple-emi`. Pendiente: lista de cumpleaños (pedirla a Paco si no está en el repo como `historias/cumpleanos.json`).
+5. Cumpleaños del equipo: todo el equipo aceptó que salgan sus caras. Fotos en Drive con su nombre; usa la FOTO real de cada quien (ej. EMI.jpeg), NO caricatura: a Paco no le gustó (30 nov 2026). Nunca la edad. Formato: `historias/2026-11-30-cumple-emi`. Pendiente: lista de cumpleaños (pedirla a Paco si no está en el repo como `historias/cumpleanos.json`).
 - Las historias sí pueden salir en fin de semana (programadas desde el lunes); correos y trabajo, nunca en fin de semana.
 
 ## Reglas firmes
