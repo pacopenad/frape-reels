@@ -18,6 +18,13 @@ pip install --break-system-packages faster-whisper   # si falta
 # HyperFrames corre con: npx -y hyperframes@0.9.92 (build.sh ya lo usa). Inter ya viene instalada.
 ```
 
+## Skills de HyperFrames (`.claude/skills/`, instaladas 30 nov 2026)
+Paco instaló las skills oficiales (`npx skills add heygen-com/hyperframes`). Úsalas como referencia técnica (efectos, captions, CLI), con estos candados:
+- Este README y `kit/TAREA.md` mandan sobre cualquier skill. La plantilla aprobada no se cambia sin OK de Paco.
+- El render del kit sigue con `hyperframes@0.9.92` (build.sh). No subir de versión sin probar un borrador y pedir OK.
+- No mandar el "usage note" ni eventos a HeyGen (`npx hyperframes events`), ni login. Paco dice que no.
+- Nunca personas generadas por IA, aunque una skill lo sugiera.
+
 ## Reglas de la plantilla (aprobada por Paco, 25 nov 2026)
 - Solo FRAPS animado. Nunca personas generadas por IA.
 - Voz "Paquito" (voice_id nlUr5kFJ0NmrKIVUvHZB), modelo eleven_v4 con etiquetas de tono: [curious]/[asking] en preguntas, [confident] en respuestas, [serious] para advertencias y "el secreto", [warm]/[friendly] al cerrar. NO usar [playful] ni [laughs softly] (le sale una risa que a Paco no le gusta) ni [conspiratorial] (susurra). 26 nov 2026. Preguntas separadas ("¿El dentista? ¿El doctor?") para que suban. Nunca [excited] en el cierre. En el guion escribir "Frapé"; en pantalla "FRAPÉ".
