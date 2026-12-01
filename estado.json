@@ -26,6 +26,14 @@
    "metricool_url": "https://app.metricool.com/planner/calendar?blogId=8346116&openWithPostUuid=-1139969622121167107",
    "validar": "FPM: multa $3,850-$11,540 desde 1 ene 2027 (CFF 86-C/86-D, transitorio Cuarto RMF 2026); 'casi todos los que tienen RFC' (asalariados <$400k opcional)",
    "ok_paco": "27 nov 2026 (correo)"
+  },
+  {
+   "carpeta": "reels/2026-12-06-resico",
+   "tema": "RESICO sube a 5 millones en 2027",
+   "publicacion": "2026-12-06T10:00",
+   "estatus": "en_revision",
+   "monday_item": "13657299734",
+   "validar": "FPM: DOF 13 nov 2026, vigente 1 ene 2027; tope RESICO PF 3.5→5 millones (113-E/113-H); tasas 1%-2.5% sin cambio; reingreso si año anterior ≤5 millones y al corriente (depende de la causa de salida según algunas fuentes)"
   }
  ],
  "temas_validados": {
@@ -35,7 +43,9 @@
  "notas": [
   "No poner montos de topes de colegiaturas: que nos pregunten (FPM).",
   "Factura puede estar a nombre del cónyuge, ascendientes o descendientes (FPM).",
-  "Decir 'regresar o disminuir tu impuesto' (FPM)."
+  "Decir 'regresar o disminuir tu impuesto' (FPM).",
+  "Sáb 5 dic 13:00 ya ocupado en Metricool por '¿Se acaba el efectivo?' (clip de plática, programado fuera de este flujo).",
+  "Historias de cumpleaños Alejandro (5 dic) e Ivette (7 dic) armadas en historias/; pedido OK el 1 dic; faltan sus Instagram."
  ],
  "pagina_revision": "https://claude.ai/artifact/NGs2x37B5bktUeZrf3ZGTz"
 }

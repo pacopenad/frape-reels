@@ -1,0 +1,10 @@
+[curious] ¿Tu negocio creció y ya no cabe en el RESICO?
+[confident] Vendes más cada año, y te dijeron que ya no puedes pagar con las tasas bajitas.
+[serious] Lo que nadie te dice: el tope del RESICO sube.
+[serious] Pero ojo. Desde el primero de enero de dos mil veintisiete, el límite para personas físicas pasa de tres millones y medio a cinco millones de pesos al año.
+[curious] ¿Y las tasas?
+[confident] Se quedan igual: del uno al dos punto cinco por ciento.
+[curious] ¿Y si ya te habían sacado?
+[confident] Podrías regresar, si el año anterior no pasaste de cinco millones y estás al corriente.
+[serious] El secreto: no siempre te conviene. En RESICO casi no deduces gastos. Si tus gastos son altos, a lo mejor pagas menos en otro régimen.
+[warm] ¿Quieres saber si te conviene? Escríbenos. Porque a lo mejor tu negocio sí cabe... y no lo sabías.
