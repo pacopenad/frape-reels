@@ -46,7 +46,8 @@
    "publicacion": "2026-12-09T10:00",
    "estatus": "en_revision",
    "monday_item": "13633174482",
-   "validar": "FPM: pagos mensuales al día 17 del mes siguiente; anual PF abril / PM marzo; 'lo del mes cuenta en la anual' (en RESICO PF los mensuales son definitivos); recargos, actualización y multas sin montos"
+   "validar": "FPM: pagos mensuales al día 17 del mes siguiente; anual PF abril / PM marzo; 'lo del mes cuenta en la anual' (en RESICO PF los mensuales son definitivos); recargos, actualización y multas sin montos",
+   "gmail_thread": "1a237072a8eaa8f7"
   }
  ],
  "temas_validados": {
@@ -58,7 +59,8 @@
   "Factura puede estar a nombre del cónyuge, ascendientes o descendientes (FPM).",
   "Decir 'regresar o disminuir tu impuesto' (FPM).",
   "Sáb 5 dic 13:00 ya ocupado en Metricool por '¿Se acaba el efectivo?' (clip de plática, programado fuera de este flujo).",
-  "Historias de cumpleaños Alejandro (5 dic) e Ivette (7 dic) armadas en historias/; pedido OK el 1 dic; faltan sus Instagram."
+  "Historias de cumpleaños Alejandro (5 dic) e Ivette (7 dic) armadas en historias/; el OK del 1 dic fue solo del reel RESICO, falta 'OK historias' (re-pedido 2 dic); faltan sus Instagram.",
+  "historias/repost.py arma la historia 'Nuevo reel' (portada + texto); se programa 30 min después de cada reel con el OK del reel."
  ],
  "pagina_revision": "https://claude.ai/artifact/NGs2x37B5bktUeZrf3ZGTz"
 }
