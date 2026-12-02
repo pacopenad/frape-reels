@@ -25,16 +25,28 @@
    "gmail_thread": "1a21d3fc577430b1",
    "metricool_url": "https://app.metricool.com/planner/calendar?blogId=8346116&openWithPostUuid=-1139969622121167107",
    "validar": "FPM: multa $3,850-$11,540 desde 1 ene 2027 (CFF 86-C/86-D, transitorio Cuarto RMF 2026); 'casi todos los que tienen RFC' (asalariados <$400k opcional)",
-   "ok_paco": "27 nov 2026 (correo)"
+   "ok_paco": "27 nov 2026 (correo)",
+   "historia_repost": "mié 2 dic 10:30 (Metricool -298333665522987570)"
   },
   {
    "carpeta": "reels/2026-12-06-resico",
    "tema": "RESICO sube a 5 millones en 2027",
    "publicacion": "2026-12-06T10:00",
-   "estatus": "en_revision",
+   "estatus": "programado",
    "monday_item": "13657299734",
    "validar": "FPM: DOF 13 nov 2026, vigente 1 ene 2027; tope RESICO PF 3.5→5 millones (113-E/113-H); tasas 1%-2.5% sin cambio; reingreso si año anterior ≤5 millones y al corriente (depende de la causa de salida según algunas fuentes)",
-   "gmail_thread": "1a231de7befc71a7"
+   "gmail_thread": "1a231de7befc71a7",
+   "ok_paco": "1 dic 2026 (correo)",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=8346116&openWithPostUuid=1432079707437551302",
+   "historia_repost": "dom 6 dic 10:30 (Metricool -3906987977050469548)"
+  },
+  {
+   "carpeta": "reels/2026-12-09-como-pago",
+   "tema": "Lo básico: ¿Cómo pago mis impuestos?",
+   "publicacion": "2026-12-09T10:00",
+   "estatus": "en_revision",
+   "monday_item": "13633174482",
+   "validar": "FPM: pagos mensuales al día 17 del mes siguiente; anual PF abril / PM marzo; 'lo del mes cuenta en la anual' (en RESICO PF los mensuales son definitivos); recargos, actualización y multas sin montos"
   }
  ],
  "temas_validados": {

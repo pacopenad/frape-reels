@@ -1,0 +1,12 @@
+[curious] ¿Crees que los impuestos se pagan una vez al año?
+[confident] Abriste tu negocio, ya vendes, ya facturas... y todos te dicen que en abril se arregla todo.
+[serious] Lo que nadie te dice: si tienes negocio, pagas cada mes.
+[serious] Pero ojo. El pago de cada mes vence el día diecisiete del mes siguiente.
+[curious] ¿Y cómo se paga?
+[confident] Presentas tu declaración en el portal del SAT, te da una línea de captura, y la pagas en tu banco.
+[curious] ¿Y la anual?
+[confident] Personas físicas, en abril. Empresas, en marzo.
+[curious] ¿Y si no pagas?
+[serious] Se suman recargos, actualización, y hasta multas. Mientras más esperas, más caro sale.
+[serious] El secreto: lo que pagas cada mes cuenta en la anual. Así no te llega todo de golpe.
+[warm] ¿Quieres saber cuándo y cuánto te toca? Escríbenos. Porque a lo mejor ya te tocaba pagar... y no lo sabías.
