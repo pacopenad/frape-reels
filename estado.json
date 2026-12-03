@@ -44,10 +44,21 @@
    "carpeta": "reels/2026-12-09-como-pago",
    "tema": "Lo básico: ¿Cómo pago mis impuestos?",
    "publicacion": "2026-12-09T10:00",
-   "estatus": "en_revision",
+   "estatus": "programado",
    "monday_item": "13633174482",
    "validar": "FPM: pagos mensuales al día 17 del mes siguiente; anual PF abril / PM marzo; 'lo del mes cuenta en la anual' (en RESICO PF los mensuales son definitivos); recargos, actualización y multas sin montos",
-   "gmail_thread": "1a237072a8eaa8f7"
+   "gmail_thread": "1a237072a8eaa8f7",
+   "ok_paco": "2 dic 2026 (correo: \"me encanta\")",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=8346116&openWithPostUuid=-1398946468988501961",
+   "historia_repost": "mié 9 dic 10:30 (Metricool -8401793552198973419)"
+  },
+  {
+   "carpeta": "reels/2026-12-12-congelar-cuenta",
+   "tema": "Mito o realidad: ¿El SAT te puede congelar la cuenta?",
+   "publicacion": "2026-12-12T10:00",
+   "estatus": "en_revision",
+   "monday_item": "13657320360",
+   "validar": "FPM: inmovilización por crédito fiscal firme no pagado ni garantizado (CFF 156-Bis); aseguramiento precautorio si no te localizan o no atiendes requerimientos/revisiones (CFF 40 fr. III, 40-A); solo hasta el monto del adeudo; 'un depósito grande por sí solo no es motivo'"
   }
  ],
  "temas_validados": {
@@ -60,7 +71,9 @@
   "Decir 'regresar o disminuir tu impuesto' (FPM).",
   "Sáb 5 dic 13:00 ya ocupado en Metricool por '¿Se acaba el efectivo?' (clip de plática, programado fuera de este flujo).",
   "Historias de cumpleaños Alejandro (5 dic) e Ivette (7 dic) armadas en historias/; el OK del 1 dic fue solo del reel RESICO, falta 'OK historias' (re-pedido 2 dic); faltan sus Instagram.",
-  "historias/repost.py arma la historia 'Nuevo reel' (portada + texto); se programa 30 min después de cada reel con el OK del reel."
+  "historias/repost.py arma la historia 'Nuevo reel' (portada + texto); se programa 30 min después de cada reel con el OK del reel.",
+  "3 dic: '¿El SAT te puede congelar la cuenta?' se movió del dom 13 al sáb 12 dic; el dom 13 queda para 'Lo básico: ¿Qué es un fideicomiso?'. '¿Qué es el RFC?' (tenía 6 dic) quedó desplazado por RESICO: reprogramar.",
+  "Serie 'Mito o realidad': color de banda por definir en la guía; se usó azul marino #1B2440 en la portada."
  ],
  "pagina_revision": "https://claude.ai/artifact/NGs2x37B5bktUeZrf3ZGTz"
 }

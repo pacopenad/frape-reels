@@ -1,0 +1,12 @@
+[curious] ¿El SAT te puede congelar la cuenta del banco?
+[confident] Viste la nota en redes: bloqueo inmediato de cuentas. Y ya te dio miedo hasta recibir un depósito.
+[serious] Lo que nadie te dice: sí puede... pero no por cualquier cosa.
+[serious] Pero ojo. No te la congela solo porque te cayó un depósito grande.
+[curious] ¿Entonces cuándo sí?
+[confident] Cuando tienes una deuda con el SAT que ya es definitiva, y no la pagaste ni la garantizaste.
+[curious] ¿Y si no te encuentran?
+[confident] También. Si no te localizan en tu domicilio, o no atiendes sus requerimientos o revisiones.
+[curious] ¿Y te quitan todo?
+[confident] No. Solo inmovilizan hasta el monto de lo que debes.
+[serious] El secreto: tener tu domicilio y tu buzón tributario al día, y contestar a tiempo. Así no hay sorpresas.
+[warm] ¿Quieres saber si tu cuenta está en riesgo? Escríbenos. Porque a lo mejor el SAT ya te mandó un aviso... y no lo has visto.
