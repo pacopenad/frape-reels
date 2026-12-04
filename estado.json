@@ -60,6 +60,14 @@
    "monday_item": "13657320360",
    "validar": "FPM: inmovilización por crédito fiscal firme no pagado ni garantizado (CFF 156-Bis); aseguramiento precautorio si no te localizan o no atiendes requerimientos/revisiones (CFF 40 fr. III, 40-A); solo hasta el monto del adeudo; 'un depósito grande por sí solo no es motivo'",
    "gmail_thread": "1a23c2f3e2ff90c4"
+  },
+  {
+   "carpeta": "reels/2026-12-13-fideicomiso",
+   "tema": "Lo básico: ¿Qué es un fideicomiso?",
+   "publicacion": "2026-12-13T10:00",
+   "estatus": "en_revision",
+   "monday_item": "13633191924",
+   "validar": "FPM: partes fideicomitente/fiduciario ('normalmente un banco')/fideicomisario (LGTOC 381 y ss.); 'no es para dejar de pagar impuestos' (general, sin tratamiento fiscal)"
   }
  ],
  "temas_validados": {
@@ -74,7 +82,8 @@
   "Historias de cumpleaños Alejandro (5 dic) e Ivette (7 dic) armadas en historias/; el OK del 1 dic fue solo del reel RESICO, falta 'OK historias' (re-pedido 2 dic); faltan sus Instagram.",
   "historias/repost.py arma la historia 'Nuevo reel' (portada + texto); se programa 30 min después de cada reel con el OK del reel.",
   "3 dic: '¿El SAT te puede congelar la cuenta?' se movió del dom 13 al sáb 12 dic; el dom 13 queda para 'Lo básico: ¿Qué es un fideicomiso?'. '¿Qué es el RFC?' (tenía 6 dic) quedó desplazado por RESICO: reprogramar.",
-  "Serie 'Mito o realidad': color de banda por definir en la guía; se usó azul marino #1B2440 en la portada."
+  "Serie 'Mito o realidad': color de banda por definir en la guía; se usó azul marino #1B2440 en la portada.",
+  "4 dic: 'Fideicomiso' (dom 13) en revisión. Sin respuesta de Paco a 'Congelar la cuenta' ni a 'OK historias' (Alejandro sáb 5 se pierde si no contesta hoy)."
  ],
  "pagina_revision": "https://claude.ai/artifact/NGs2x37B5bktUeZrf3ZGTz"
 }

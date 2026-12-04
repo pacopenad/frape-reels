@@ -1,0 +1,13 @@
+[curious] ¿Sabes qué es un fideicomiso?
+[confident] Seguro lo has oído: en una herencia, en un crédito, en la compra de un terreno... y suena a algo solo para millonarios.
+[serious] Lo que nadie te dice: es más sencillo de lo que parece.
+[confident] Piensa en una caja fuerte con instrucciones.
+[curious] ¿Quién pone los bienes?
+[confident] El fideicomitente. Por ejemplo, tú.
+[curious] ¿Quién los cuida?
+[confident] El fiduciario. Normalmente, un banco.
+[curious] ¿Y quién recibe el beneficio?
+[confident] El fideicomisario. Por ejemplo, tus hijos.
+[serious] Pero ojo. Un fideicomiso no es para dejar de pagar impuestos. Sirve para que tus bienes se usen como tú decidiste.
+[serious] El secreto: todo depende de las reglas que pongas en el contrato.
+[warm] ¿Quieres saber si te conviene uno? Escríbenos. Porque a lo mejor ya lo necesitas... y no lo sabías.
