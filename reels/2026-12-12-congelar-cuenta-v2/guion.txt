@@ -1,0 +1,13 @@
+[confident] El SAT sí te puede congelar la cuenta.
+[confident] Pero solo en tres casos.
+[serious] Y no, no es porque te cayó un depósito grande.
+[confident] Uno. Debes un crédito fiscal que ya es definitivo.
+[confident] Y no lo pagaste ni lo garantizaste.
+[confident] Dos. No te encuentran en tu domicilio.
+[confident] Tres. No contestas sus requerimientos o revisiones.
+[curious] ¿Y te quitan todo?
+[confident] No. Solo inmovilizan hasta el monto que debes.
+[serious] Ten tu domicilio y tu buzón al día.
+[serious] Y contesta a tiempo.
+[warm] ¿Tu cuenta está en riesgo? Escríbenos.
+[warm] Porque el SAT solo congela tu cuenta en tres casos... y los puedes evitar.

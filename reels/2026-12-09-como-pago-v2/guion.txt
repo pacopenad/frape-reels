@@ -1,0 +1,13 @@
+[confident] No pagas impuestos una vez al año.
+[confident] Los pagas cada mes.
+[serious] Si tienes negocio y facturas, el SAT espera un pago mensual.
+[serious] Vence el día diecisiete del mes siguiente.
+[curious] ¿Cómo se paga?
+[confident] Presentas tu declaración en el portal del SAT.
+[confident] Te da una línea de captura. La pagas en tu banco.
+[curious] ¿Y la anual?
+[confident] Personas físicas, en abril. Empresas, en marzo.
+[serious] Lo que pagas cada mes se descuenta en la anual.
+[serious] Si no pagas, se suman recargos, actualización y multas.
+[warm] ¿Quieres saber cuánto te toca? Escríbenos.
+[warm] Porque no es una vez al año... es cada mes.

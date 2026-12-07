@@ -1,0 +1,13 @@
+[confident] No necesitas ser millonario para usar un fideicomiso.
+[confident] Se usa en herencias, créditos y terrenos.
+[confident] Piénsalo como una caja fuerte con instrucciones.
+[curious] ¿Quién pone los bienes?
+[confident] El fideicomitente. Por ejemplo, tú.
+[curious] ¿Quién los cuida?
+[confident] El fiduciario. Normalmente, un banco.
+[curious] ¿Quién recibe el beneficio?
+[confident] El fideicomisario. Por ejemplo, tus hijos.
+[serious] Ojo: no es para dejar de pagar impuestos.
+[serious] Sirve para que tus bienes se usen como tú decidiste.
+[warm] ¿Te conviene uno? Escríbenos.
+[warm] Porque un fideicomiso no es cosa de millonarios.

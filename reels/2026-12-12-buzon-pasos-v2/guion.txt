@@ -1,0 +1,14 @@
+[serious] Hasta once mil quinientos cuarenta pesos de multa.
+[serious] Por no confirmar tu buzón tributario.
+[serious] Registrarlo no es activarlo. Si no lo confirmas, el SAT lo cancela.
+[confident] Son tres pasos.
+[confident] Uno. Entra al buzón en la página del SAT.
+[confident] Con tu e.firma o tu contraseña.
+[confident] Dos. Registra tu correo y tu celular.
+[serious] Tres. Confírmalos con el link del correo.
+[serious] Y el código que te llega por mensaje.
+[serious] Tienes setenta y dos horas. Si no, vuelves a empezar.
+[confident] ¿Ya quedó? Revisa Configuración.
+[confident] Tu correo y tu celular deben salir confirmados.
+[warm] ¿No sabes si el tuyo ya quedó? Escríbenos.
+[warm] Antes de que te cueste once mil quinientos cuarenta pesos.

@@ -1,0 +1,15 @@
+[confident] Hoy, trescientos quince pesos al día.
+[confident] En enero, trescientos cuarenta y ocho.
+[serious] El salario mínimo sube diez punto cinco por ciento.
+[confident] Son casi diez mil seiscientos pesos al mes.
+[confident] En la frontera norte, sube cinco por ciento.
+[confident] Casi cuatrocientos sesenta y tres pesos al día.
+[curious] ¿Eres trabajador?
+[confident] Nadie te puede pagar menos que eso.
+[confident] Y si ganas solo el mínimo, no te retienen ISR.
+[curious] ¿Tienes empresa?
+[serious] Sube tu nómina.
+[serious] Y también tus cuotas del IMSS y del Infonavit.
+[serious] Y quien ganaba poquito más del mínimo, puede quedar abajo.
+[warm] ¿Cuánto te toca a ti? Escríbenos.
+[warm] Porque en enero... ya no son trescientos quince.
