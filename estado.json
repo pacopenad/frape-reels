@@ -88,9 +88,10 @@
   {
    "carpeta": "reels/2026-12-salario-minimo",
    "tema": "Salario mínimo 2027 (tema hot, anuncio 7 dic)",
-   "publicacion": "2026-12-07 (hoy, por petición de Paco)",
-   "estatus": "en_revision",
-   "validar": "FPM/Jorge: no retención de ISR a quien solo gana el mínimo (art. 96 LISR); cifras oficiales pendientes de DOF"
+   "publicacion": "2026-12-07 18:00",
+   "estatus": "programado",
+   "validar": "FPM/Jorge: no retención de ISR a quien solo gana el mínimo (art. 96 LISR); cifras oficiales pendientes de DOF",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8346116&openWithPostUuid=5778553249931609859"
   }
  ],
  "temas_validados": {
