@@ -62,7 +62,7 @@
    "gmail_thread": "1a23c2f3e2ff90c4",
    "ok_paco": "4 dic 2026 (chat: \"Autorizados\")",
    "historia_repost": "sáb 12 dic 10:30 YA PROGRAMADA (Metricool 4408558662671417780) aunque el reel no",
-   "pendiente": "Metricool: la programación del reel fue bloqueada por el permiso automático de la sesión; falta programarlo (sáb 12 10:00)"
+   "pendiente": "Falta el OK de Paco por correo (el 'Autorizados' del chat no basta). Recordatorio enviado en el hilo el 7 dic. Si el reel no se programa, hay que quitar la historia del sáb 12 10:30."
   },
   {
    "carpeta": "reels/2026-12-13-fideicomiso",
@@ -75,6 +75,15 @@
    "ok_paco": "4 dic 2026 (chat: \"Autorizados\")",
    "metricool_url": "https://app.metricool.com/planner/calendar?blogId=8346116&openWithPostUuid=1921726463526060433",
    "historia_repost": "dom 13 dic 10:30 (Metricool -6807410321156521895)"
+  },
+  {
+   "carpeta": "reels/2026-12-video-largo-noviembre",
+   "tema": "YouTube: Lo que cambió en noviembre en lo fiscal",
+   "publicacion": "por definir (YouTube, video horizontal)",
+   "estatus": "en_revision",
+   "fase": "guion (sin voz)",
+   "gmail_thread": "1a250ac586838509",
+   "validar": "FPM/Jorge/José Ángel: RESICO PF 3.5→5M, tasas 1-2.5%; RESICO PM opcional, tope 50M; IVA 7% opcional RESICO (artículo exacto); retención por intereses 0.90→0.68%; regularización (fecha 31 oct vs 31 dic 2027); sin reforma a CFF/IVA/IEPS en 2027; multas del buzón desde 1 ene"
   }
  ],
  "temas_validados": {
@@ -90,7 +99,35 @@
   "historias/repost.py arma la historia 'Nuevo reel' (portada + texto); se programa 30 min después de cada reel con el OK del reel.",
   "3 dic: '¿El SAT te puede congelar la cuenta?' se movió del dom 13 al sáb 12 dic; el dom 13 queda para 'Lo básico: ¿Qué es un fideicomiso?'. '¿Qué es el RFC?' (tenía 6 dic) quedó desplazado por RESICO: reprogramar.",
   "Serie 'Mito o realidad': color de banda por definir en la guía; se usó azul marino #1B2440 en la portada.",
-  "4 dic: 'Fideicomiso' (dom 13) en revisión. Sin respuesta de Paco a 'Congelar la cuenta' ni a 'OK historias' (Alejandro sáb 5 se pierde si no contesta hoy)."
+  "4 dic: 'Fideicomiso' (dom 13) en revisión. Sin respuesta de Paco a 'Congelar la cuenta' ni a 'OK historias' (Alejandro sáb 5 se pierde si no contesta hoy).",
+  "7 dic: sin respuestas de Paco por correo. Se mandaron 3 correos: recordatorio de Congelar (en su hilo), historias de la semana (encuestas posada y regalos, faltan 7 días para el pago del 17) y guion del video largo de noviembre. Temas hot nuevos en el banco: IVA 7% RESICO, aguinaldo exento, programa de regularización 2027. Generador nuevo: historias/encuesta.py (pregunta/respuesta/faltan). Siguiente reel a preparar: mié 16 dic (en Monday hay 2 con esa fecha: 'Cómo pagarte un sueldo' y 'Facturera'); el lun 14 se elige uno."
  ],
- "pagina_revision": "https://claude.ai/artifact/NGs2x37B5bktUeZrf3ZGTz"
+ "pagina_revision": "https://claude.ai/artifact/NGs2x37B5bktUeZrf3ZGTz",
+ "historias_semana": {
+  "semana": "2026-12-07",
+  "gmail_thread": "1a250ac55df1e27c",
+  "estatus": "en_revision",
+  "piezas": [
+   {
+    "carpeta": "historias/2026-12-09-encuesta-posada-1",
+    "publicacion": "2026-12-09T13:00"
+   },
+   {
+    "carpeta": "historias/2026-12-09-encuesta-posada-2",
+    "publicacion": "2026-12-09T13:01"
+   },
+   {
+    "carpeta": "historias/2026-12-10-faltan-7-pago",
+    "publicacion": "2026-12-10T09:00"
+   },
+   {
+    "carpeta": "historias/2026-12-11-encuesta-regalos-1",
+    "publicacion": "2026-12-11T13:00"
+   },
+   {
+    "carpeta": "historias/2026-12-11-encuesta-regalos-2",
+    "publicacion": "2026-12-11T13:01"
+   }
+  ]
+ }
 }

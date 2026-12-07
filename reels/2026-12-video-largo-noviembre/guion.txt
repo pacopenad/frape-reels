@@ -1,0 +1,69 @@
+VIDEO LARGO YOUTUBE · "Lo que cambió en noviembre en lo fiscal" (diciembre 2026)
+Horizontal 1920x1080 · ~6 min · voz Paquito (eleven_v4) · FRAPS animado + gráficos
+Estatus: GUION PARA REVISIÓN (no se ha generado voz). Con OK de Paco se genera la voz y se arma.
+[C1]..[C8] = capítulos (van en la descripción de YouTube). [*] = dato que debe validar FPM / Jorge / José Ángel.
+
+[C1 · 0:00 Gancho]
+[curious] ¿Sabías que el 13 de noviembre cambiaron las reglas de tus impuestos para 2027?
+[confident] Ese día se publicó en el Diario Oficial el Paquete Económico 2027: la Ley de Ingresos y una reforma a la Ley del ISR. Casi todo entra en vigor el 1 de enero. [*]
+[friendly] Soy FRAPS, de Frapé Consultores, y en unos minutos te cuento qué te toca a ti como dueño de negocio, qué no cambió aunque lo leas en redes, y qué tienes que hacer antes de que acabe diciembre.
+
+[C2 · 0:35 RESICO: más espacio]
+[confident] Empecemos con RESICO, el régimen simplificado.
+Si eres persona física, el tope sube: de tres millones y medio a cinco millones de pesos al año. [*]
+[curious] ¿Qué significa? Que si tu negocio creció, puedes seguir pagando con tasas bajas, del uno al dos punto cinco por ciento de lo que cobras. [*]
+[serious] Pero ojo: si te pasas de cinco millones, sales de RESICO. Y para regresar tienes que cumplir requisitos y estar al corriente. [*]
+[confident] Y para las empresas, las personas morales, RESICO ahora es opcional y su tope también sube. [*]
+
+[C3 · 1:40 IVA opcional para RESICO]
+[curious] ¿Y el IVA?
+[confident] La Ley de Ingresos trae una opción nueva para RESICO: pagar el IVA como un porcentaje fijo de lo que cobras, en lugar del cálculo de siempre. [*]
+[serious] El detalle: con esa opción ya no restas el IVA de tus compras, y hay que avisar al SAT a tiempo. [*]
+[confident] A quién le puede convenir: a quien casi no tiene compras con IVA. A quien compra mucho, normalmente no. Antes de elegir, haz números con tu contador.
+
+[C4 · 2:40 Tu bolsillo y tus adeudos]
+[confident] Más cosas de la Ley de Ingresos.
+La retención de ISR por los intereses de tu cuenta o inversión baja para 2027. [*]
+Los recargos por pagar tarde se quedan igual. [*]
+[curious] ¿Debes impuestos de años pasados?
+[confident] Viene un programa de regularización para adeudos de 2025 y anteriores, con perdón de multas y recargos si cumples las condiciones y pagas dentro del plazo. [*]
+[serious] Es por tiempo limitado. Si tienes algo pendiente, este es el año para arreglarlo.
+
+[C5 · 3:30 Si tu empresa es mediana o grande]
+[confident] Si tu empresa factura más de cincuenta millones al año, pon atención: cambian los límites para deducir, las pérdidas de años anteriores y los pagos provisionales, que en muchos casos van a subir. [*]
+[friendly] La buena noticia: hay deducción inmediata para compras de activos nuevos durante varios años. [*] Esto conviene revisarlo con calma, caso por caso.
+
+[C6 · 4:10 Lo que NO cambió]
+[serious] Ahora, lo que no cambió, aunque lo leas en redes.
+[confident] El Código Fiscal, el IVA y el IEPS no tuvieron reforma para 2027. Esos cambios fueron el año pasado y ya están vigentes desde enero de 2026. [*]
+Las cuotas del IEPS, como la de refrescos y cigarros, solo se actualizan por inflación. [*]
+[curious] ¿Y lo de que se acaba el efectivo?
+[confident] La nueva Ley de Economía Digital no prohíbe el efectivo. Para casi todos los negocios, aceptar pagos digitales es voluntario. Solo gasolineras y casetas van a pasar poco a poco a pago digital. [*]
+[curious] ¿Y el bloqueo masivo de cuentas en diciembre?
+[confident] Es un mito. El SAT solo puede inmovilizar una cuenta en casos concretos, como un adeudo firme que no pagaste ni garantizaste.
+
+[C7 · 5:05 Tus pendientes de diciembre]
+[serious] Y antes de que acabe el año, revisa esta lista:
+[confident] Uno: el aguinaldo se paga a más tardar el 20 de diciembre. [*]
+Dos: el 17 de diciembre vencen los impuestos de noviembre.
+Tres: activa tu buzón tributario antes del 31; desde enero puede haber multa. [*]
+Cuatro: pide factura de tus gastos personales deducibles antes de que cierre el año.
+[curious] ¿Y en enero?
+[confident] Llegan el nuevo salario mínimo, la Resolución Miscelánea 2027 y, más adelante, la nueva UMA. Te lo contamos en el video del próximo mes.
+
+[C8 · 5:45 Cierre]
+[warm] ¿Quieres saber cómo te afecta todo esto a ti? Escríbenos.
+[friendly] Porque el 1 de enero las reglas cambian, y es mejor que te agarren preparado.
+
+----
+CIFRAS Y DATOS A VALIDAR [*] (FPM; Jorge o José Ángel):
+- DOF 13 nov 2026: LIF 2027 + reforma LISR + LFD; vigencia 1 ene 2027 (sidof.segob.gob.mx/notas/5803757).
+- RESICO PF tope 3.5 → 5 millones; tasas 1%–2.5% sin cambio; salida y reingreso. RESICO PM opcional, tope 35 → 50 millones (Anafinet, elcontribuyente.mx).
+- IVA opcional RESICO: 7% definitivo sobre lo cobrado, sin acreditamiento, aviso dentro de 30 días del primer cobro (IDC Online 13 nov). En la voz NO se dice el porcentaje hasta que FPM confirme el artículo.
+- Retención por intereses 0.90% → 0.68%; recargos sin cambio 1.38% / 2.07% (IDC Online). En la voz sin cifras.
+- Programa de regularización: adeudos 2025 y anteriores, condonación hasta 100% (90% solo multas formales); fecha límite difiere entre fuentes (31 oct vs 31 dic 2027). En la voz sin fecha.
+- PM >50 millones: tope de deducciones, pérdidas al 50%, coeficiente de pagos provisionales, intereses 30% → 20%, deducción inmediata 2027–2030 (Anafinet). En la voz sin cifras.
+- "No hubo reforma a CFF/IVA/IEPS en 2027" (Anafinet, Infobae). IEPS solo inflación.
+- Ley de Economía Digital (DOF 4 nov 2026) y acuerdo SHCP 27 nov (gasolineras y casetas).
+- Aguinaldo: 20 dic (LFT 87). Buzón: multa desde 1 ene 2027 (podría moverse en la RMF 2027).
+- Salario mínimo 2027: se anuncia hoy 7 dic; no se menciona cifra.
