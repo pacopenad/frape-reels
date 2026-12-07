@@ -53,7 +53,7 @@
    "historia_repost": "mié 9 dic 10:30 (Metricool -8401793552198973419)",
    "v2": {
     "carpeta": "reels/2026-12-09-como-pago-v2",
-    "estatus": "en_revision",
+    "estatus": "programado (media del post reemplazada por v2, 7 dic)",
     "nota": "Rehecho con skill ig-reel (7 dic); si Paco da OK, reemplazar media del post programado por final_hd.mp4 de -v2"
    }
   },
@@ -71,7 +71,7 @@
    "nota_cambio": "7 dic: Paco aceptó mover este reel al mié 16 para dar el sáb 12 a \"Buzón en 3 pasos\". La historia del sáb 12 10:30 (Metricool 4408558662671417780) pasa al reel del buzón; falta programar la historia de este reel para el mié 16.",
    "v2": {
     "carpeta": "reels/2026-12-12-congelar-cuenta-v2",
-    "estatus": "en_revision",
+    "estatus": "aprobado_por_paco (falta validar FPM/Jorge los 3 casos antes de programar)",
     "nota": "Rehecho con skill ig-reel (7 dic); si Paco da OK, reemplazar media del post programado por final_hd.mp4 de -v2"
    }
   },
@@ -88,7 +88,7 @@
    "historia_repost": "dom 13 dic 10:30 (Metricool -6807410321156521895)",
    "v2": {
     "carpeta": "reels/2026-12-13-fideicomiso-v2",
-    "estatus": "en_revision",
+    "estatus": "programado (media del post reemplazada por v2, 7 dic)",
     "nota": "Rehecho con skill ig-reel (7 dic); si Paco da OK, reemplazar media del post programado por final_hd.mp4 de -v2"
    }
   },
@@ -110,7 +110,7 @@
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8346116&openWithPostUuid=5778553249931609859",
    "v2": {
     "carpeta": "reels/2026-12-salario-minimo-v2",
-    "estatus": "en_revision",
+    "estatus": "programado (media del post reemplazada por v2, 7 dic)",
     "nota": "Rehecho con skill ig-reel (7 dic); si Paco da OK, reemplazar media del post programado por final_hd.mp4 de -v2"
    }
   },
@@ -128,7 +128,7 @@
    "metricool_url": "https://app.metricool.com/planner/calendar?blogId=8346116&openWithPostUuid=3475265819098630974",
    "v2": {
     "carpeta": "reels/2026-12-12-buzon-pasos-v2",
-    "estatus": "en_revision",
+    "estatus": "programado (media del post reemplazada por v2, 7 dic)",
     "nota": "Rehecho con skill ig-reel (7 dic); si Paco da OK, reemplazar media del post programado por final_hd.mp4 de -v2"
    }
   }
