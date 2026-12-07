@@ -61,7 +61,7 @@
    "validar": "FPM: inmovilización por crédito fiscal firme no pagado ni garantizado (CFF 156-Bis); aseguramiento precautorio si no te localizan o no atiendes requerimientos/revisiones (CFF 40 fr. III, 40-A); solo hasta el monto del adeudo; 'un depósito grande por sí solo no es motivo'",
    "gmail_thread": "1a23c2f3e2ff90c4",
    "ok_paco": "4 dic 2026 (chat: \"Autorizados\")",
-   "historia_repost": "sáb 12 dic 10:30 YA PROGRAMADA (Metricool 4408558662671417780) aunque el reel no",
+   "historia_repost": "pendiente: la del sáb 12 se reasignó al buzón; falta programar la del mié 16 10:30 cuando Paco dé OK",
    "pendiente": "Falta el OK de Paco por correo (el 'Autorizados' del chat no basta). Recordatorio enviado en el hilo el 7 dic. Si el reel no se programa, hay que quitar la historia del sáb 12 10:30.",
    "nota_cambio": "7 dic: Paco aceptó mover este reel al mié 16 para dar el sáb 12 a \"Buzón en 3 pasos\". La historia del sáb 12 10:30 (Metricool 4408558662671417780) pasa al reel del buzón; falta programar la historia de este reel para el mié 16."
   },
@@ -98,12 +98,14 @@
    "carpeta": "reels/2026-12-12-buzon-pasos",
    "tema": "Lo básico: Cómo activar tu buzón tributario en 3 pasos",
    "publicacion": "2026-12-12T10:00",
-   "estatus": "en_revision",
+   "estatus": "programado",
    "monday_item": "13732646761",
    "validar": "FPM: confirmar correo (link) y celular (código SMS en Configuración) en 72 h o se cancela; PF e.firma/Contraseña, PM e.firma; multa $3,850-$11,540 desde 1 ene 2027 (CFF 86-C/86-D). Fuente sat.gob.mx/minisitio/BuzonTributario/habilita_actualiza.html",
    "ok_guion": "7 dic 2026 (chat)",
-   "historia_repost": "historias/2026-12-12-repost-buzon-pasos (reemplaza la de Congelar del sáb 12 10:30)",
-   "creditos": 867
+   "historia_repost": "sáb 12 dic 10:30 (Metricool 4408558662671417780, ahora con la portada del buzón)",
+   "creditos": 867,
+   "ok_paco": "7 dic 2026 (chat: \"OK\")",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=8346116&openWithPostUuid=3475265819098630974"
   }
  ],
  "temas_validados": {
