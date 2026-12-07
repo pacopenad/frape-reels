@@ -1,0 +1,11 @@
+[curious] ¿Ya activaste tu buzón tributario... o nada más lo registraste?
+[confident] Porque mucha gente cree que ya quedó. Y no.
+[serious] Lo que nadie te dice: si no lo confirmas, el SAT lo cancela. Y en enero viene la multa.
+[curious] ¿Cómo lo activas? Tres pasos.
+[confident] Uno. Entra a la página del SAT, al buzón, con tu e.firma o tu contraseña.
+[confident] Dos. Registra tu correo y tu celular.
+[serious] Tres. El secreto. Confírmalos. Abre el link que te llega al correo... y captura el código que te llega por mensaje.
+[serious] Tienes setenta y dos horas. Si no, se borra y vuelves a empezar.
+[curious] ¿Y cómo sabes si ya está activo?
+[confident] En Configuración tienen que aparecer tu correo y tu celular, confirmados.
+[warm] ¿No te sale? Escríbenos, o comenta BUZÓN. Y te ayudamos antes de que acabe el año.
