@@ -25,6 +25,9 @@ Paco instaló las skills oficiales (`npx skills add heygen-com/hyperframes`). Ú
 - No mandar el "usage note" ni eventos a HeyGen (`npx hyperframes events`), ni login. Paco dice que no.
 - Nunca personas generadas por IA, aunque una skill lo sugiera.
 
+## Guion: manda la skill ig-reel (Paco, 7 dic 2026)
+El guion se escribe con la skill `anthropic-skills:ig-reel` (ver kit/TAREA.md paso 6a). Las reglas de abajo sobre gancho, estructura, cierre y duración quedan como referencia; si chocan con la skill, gana la skill. Siguen fijas: español, voz Paquito y etiquetas permitidas, sin música, solo FRAPS, cifras verificadas, OK de Paco.
+
 ## Reglas de la plantilla
 - SIN MÚSICA en ningún reel (Paco, 30 nov 2026). Solo voz y efectos suaves. build.sh ya lo hace. (aprobada por Paco, 25 nov 2026)
 - Solo FRAPS animado. Nunca personas generadas por IA.
