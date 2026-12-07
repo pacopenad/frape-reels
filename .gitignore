@@ -12,3 +12,4 @@ __pycache__/
 build*.log
 .render.*/
 work-*/
+portada_portada/
