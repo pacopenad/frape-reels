@@ -1,0 +1,8 @@
+[curious] ¿Ya sabes cuánto subió el salario mínimo para dos mil veintisiete?
+[confident] Hoy se anunció. A partir del uno de enero, sube diez punto cinco por ciento. Pasa de trescientos quince pesos, a trescientos cuarenta y ocho pesos con doce centavos al día. Casi diez mil seiscientos pesos al mes.
+[confident] Y en la frontera norte sube cinco por ciento: cuatrocientos sesenta y dos pesos con noventa y un centavos.
+[curious] ¿Eres trabajador?
+[confident] Desde enero, nadie te puede pagar menos que eso. Y si ganas solo el mínimo, no te deben retener ISR.
+[curious] ¿Tienes empresa?
+[serious] Ojo. Si tu nómina sube, también suben tus cuotas del IMSS y del Infonavit. Y quien ganaba un poquito más del mínimo... ahora puede quedar abajo.
+[warm] ¿Quieres saber cómo te afecta a ti? Escríbenos. Porque enero... llega más rápido de lo que crees.

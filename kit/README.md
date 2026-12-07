@@ -29,8 +29,9 @@ Paco instaló las skills oficiales (`npx skills add heygen-com/hyperframes`). Ú
 - SIN MÚSICA en ningún reel (Paco, 30 nov 2026). Solo voz y efectos suaves. build.sh ya lo hace. (aprobada por Paco, 25 nov 2026)
 - Solo FRAPS animado. Nunca personas generadas por IA.
 - Voz "Paquito" (voice_id nlUr5kFJ0NmrKIVUvHZB), modelo eleven_v4 con etiquetas de tono: [curious]/[asking] en preguntas, [confident] en respuestas, [serious] para advertencias y "el secreto", [warm]/[friendly] al cerrar. NO usar [playful] ni [laughs softly] (le sale una risa que a Paco no le gusta) ni [conspiratorial] (susurra). 26 nov 2026. Preguntas separadas ("¿El dentista? ¿El doctor?") para que suban. Nunca [excited] en el cierre. En el guion escribir "Frapé"; en pantalla "FRAPÉ".
+- No usar "lo que nadie te dice" ni "el secreto" en todos los reels (Paco, 7 dic 2026): variar o evitarlos. Temas de noticia (salario mínimo, reformas): hablarle a todos (trabajadores y empresarios), no solo a un nicho.
 - Gancho = una sola pregunta, sin coma en medio ("[curious] ¿El SAT te debe dinero y no lo sabes?").
-- Estructura: gancho → situación cotidiana → "lo que nadie te dice" → preguntas/respuestas rápidas → "el secreto" → ejemplo con cifras (escena calc) → cierre.
+- Estructura: gancho → situación cotidiana → giro ("pero ojo" u otro) → preguntas/respuestas rápidas → dato clave → ejemplo con cifras (escena calc) → cierre. Varía las frases de transición entre reels.
 - Cierre fijo: "¿Quieres saber [cuánto te toca / si te aplica]? Escríbenos." + frase final que regresa al gancho ("porque a lo mejor..."), para que el loop enganche.
 - Texto grande arriba solo en 4 momentos clave (`key`): gancho, giro ("PERO OJO"), secreto, remate. Subtítulos abajo el resto del tiempo; nunca los dos a la vez (el motor los quita solo).
 - "Comenta PALABRA" va en el pie del post, no en el video.
