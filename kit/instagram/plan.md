@@ -13,3 +13,14 @@ Siguiente semana: salario mínimo versión empresarios (para pauta al terminar l
 HISTORIAS: diario, 3–5 frames; encuesta mar 9 y jue 11 (pendientes de OK).
 ENGAGEMENT: 20 min/día antes de publicar. Lista de 10 cuentas pendiente de Paco (5 alcance, 3 pares, 2 clientes posibles).
 Para Social Label: pedir que sus reels arranquen con cifra/fecha en el primer segundo; dejar imágenes sueltas.
+
+## Lista de interacción (8 dic, investigada)
+Alcance (cuentas grandes de impuestos/finanzas MX):
+- @cooltura.fiscal (Pamela Castro, especialista en impuestos, ~173K IG)
+- @365patrimonial (Mate Alonzo, contadora/patrimonio, ~326K IG)
+- @jose_salido98 (José Salido, SAT y contabilidad, TikTok/IG, +150K)
+- @nosotros_los_contadores (~86K IG)
+- @finanzas.conproposito (Paola Almontes, finanzas personales, ~1.7M IG)
+Pares: @dcrcontadores (DCR Contadores, ~30K) + 2 despachos de GDL por definir.
+Clientes posibles: cuentas de COPARMEX Jalisco y Canaco GDL (verificar handle oficial).
+Fuentes: HypeAuditor top finanzas MX; Veritas (entrevista contadoras en redes); Proyecto Puente (José Salido).
