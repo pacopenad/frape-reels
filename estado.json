@@ -192,5 +192,19 @@
    "regalos-1": "-8069298729236083997",
    "regalos-2": "-6562618973727211208"
   }
+ },
+ "social_label_dic": {
+  "fuente": "PDF \"FRAPE diciembre\" de Social Label (Paco, 8 dic). Sin fechas; se asumió semana 1 = 7 dic. Lun/jue posts, mar/vie reels.",
+  "temas": [
+   "presupuesto de enero",
+   "planeación fiscal / calendario fiscal",
+   "resultados del año",
+   "aguinaldo (reel y carrusel antes del 20)",
+   "contrataciones",
+   "herramientas digitales / plataformas",
+   "comercio exterior",
+   "propósitos → plan de trabajo"
+  ],
+  "no_repetir": "En diciembre no repetir estos temas en FRAPS. Choque: \"5 propósitos fiscales para 2027\" (mié 30) se parece a su Reel/Post 08; proponer otro tema."
  }
 }
