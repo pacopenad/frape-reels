@@ -11,12 +11,17 @@ p{font:400 40px Inter;line-height:1.4;color:#3a3f52}p b{color:#801828;font-weigh
 const S={
 'buzon-1':`<div class="kick" style="position:absolute;top:520px;left:110px;letter-spacing:6px">BUZÓN TRIBUTARIO</div><div class="wrap" style="top:600px"><h1>¿Ya tienes activo tu <i>buzón</i>?</h1><div class="rule"></div><p>Si no lo tienes activo, desde el <b>1 de enero de 2027</b> la multa va de <b>$3,850 a $11,540</b>.</p><br><p>Tienes hasta el <b>31 de diciembre</b> para activarlo y confirmar tu correo y celular.</p></div><div class="foot">Información general. Para tu caso, escríbenos.</div>`,
 'buzon-2':`<div class="kick" style="position:absolute;top:520px;left:110px;letter-spacing:6px">BUZÓN TRIBUTARIO</div><div class="wrap" style="top:600px"><h1>¿No sabes si <i>ya está</i>?</h1><div class="rule"></div><p>Mándanos mensaje con la palabra <b>BUZÓN</b> y te decimos cómo revisarlo.</p><br><p>Si no tienes e.firma o no te acuerdas de tu contraseña, también te ayudamos.</p></div><div class="foot">WhatsApp 33 1439 0125</div>`,
+'como-trabajamos':`<div class="wrap" style="top:560px"><h1 style="font-size:80px">Cómo <i style="font-size:80px">trabajamos</i></h1><div class="rule"></div>
+<div class="row"><div class="num">1</div><p>Nos escribes y nos cuentas tu caso.</p></div>
+<div class="row"><div class="num">2</div><p>Revisamos tu situación fiscal.</p></div>
+<div class="row"><div class="num">3</div><p>Te mandamos propuesta y costo.</p></div>
+<div class="row"><div class="num">4</div><p>Te acompañamos todo el año.</p></div></div><div class="foot">WhatsApp 33 1439 0125</div>`,
 'contacto':`<div class="wrap" style="top:600px"><h1 style="font-size:80px">Hablemos de <i style="font-size:80px">tu caso</i></h1><div class="rule"></div>
 <div class="row"><div class="num">✆</div><p><b>WhatsApp</b><br>33 1439 0125</p></div>
 <div class="row"><div class="num">⌂</div><p><b>Oficina</b><br>San Bonifacio 443, Guadalajara</p></div>
 <div class="row"><div class="num">◎</div><p><b>Web</b><br>frapeconsultores.com</p></div></div><div class="foot">Fiscal · Contabilidad · Nómina · Auditoría · Legal</div>`};
 (async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1080,height:1920}});
-for(const [k,body] of Object.entries(S)){const kick = k==='contacto'?'CONTACTO':'';
+for(const [k,body] of Object.entries(S)){const kick = k==='contacto'?'CONTACTO':(k==='como-trabajamos'?'CÓMO TRABAJAMOS':'');
 const html=`<!doctype html><html><head><meta charset="utf-8"><style>${css}</style></head><body><div class="top"><img src="file://${D}/logo_color.png">${kick?`<div class="kick">${kick}</div>`:''}</div>${body}</body></html>`;
 fs.writeFileSync(D+'/_i.html',html);await p.goto('file://'+D+'/_i.html');await p.waitForTimeout(300);
 fs.mkdirSync(D+'/../destacadas/historias',{recursive:true});await p.screenshot({path:D+'/../destacadas/historias/'+k+'.png'});}
