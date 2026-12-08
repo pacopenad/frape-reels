@@ -61,19 +61,19 @@
    "carpeta": "reels/2026-12-12-congelar-cuenta",
    "tema": "Mito o realidad: ¿El SAT te puede congelar la cuenta?",
    "publicacion": "2026-12-16T10:00",
-   "estatus": "en_revision",
+   "estatus": "programado",
    "monday_item": "13657320360",
    "validar": "FPM: inmovilización por crédito fiscal firme no pagado ni garantizado (CFF 156-Bis); aseguramiento precautorio si no te localizan o no atiendes requerimientos/revisiones (CFF 40 fr. III, 40-A); solo hasta el monto del adeudo; 'un depósito grande por sí solo no es motivo'",
    "gmail_thread": "1a23c2f3e2ff90c4",
-   "ok_paco": "4 dic 2026 (chat: \"Autorizados\")",
-   "historia_repost": "pendiente: la del sáb 12 se reasignó al buzón; falta programar la del mié 16 10:30 cuando Paco dé OK",
-   "pendiente": "Falta el OK de Paco por correo (el 'Autorizados' del chat no basta). Recordatorio enviado en el hilo el 7 dic. Si el reel no se programa, hay que quitar la historia del sáb 12 10:30.",
+   "ok_paco": "7 dic 2026 (correo: \"OK A TODO!!!!\")",
+   "historia_repost": "mié 16 dic 10:30 (Metricool -5392836529979634637)",
    "nota_cambio": "7 dic: Paco aceptó mover este reel al mié 16 para dar el sáb 12 a \"Buzón en 3 pasos\". La historia del sáb 12 10:30 (Metricool 4408558662671417780) pasa al reel del buzón; falta programar la historia de este reel para el mié 16.",
    "v2": {
     "carpeta": "reels/2026-12-12-congelar-cuenta-v2",
-    "estatus": "aprobado_por_paco (falta validar FPM/Jorge los 3 casos antes de programar)",
+    "estatus": "programado (el post del 16 dic usa final_hd.mp4 de -v2)",
     "nota": "Rehecho con skill ig-reel (7 dic); si Paco da OK, reemplazar media del post programado por final_hd.mp4 de -v2"
-   }
+   },
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=8346116&openWithPostUuid=3048639378805573418"
   },
   {
    "carpeta": "reels/2026-12-13-fideicomiso",
@@ -97,9 +97,13 @@
    "tema": "YouTube: Lo que cambió en noviembre en lo fiscal",
    "publicacion": "por definir (YouTube, video horizontal)",
    "estatus": "en_revision",
-   "fase": "guion (sin voz)",
+   "fase": "borrador (voz generada 8 dic, 3,709 créditos; 3:10 min)",
    "gmail_thread": "1a250ac586838509",
-   "validar": "FPM/Jorge/José Ángel: RESICO PF 3.5→5M, tasas 1-2.5%; RESICO PM opcional, tope 50M; IVA 7% opcional RESICO (artículo exacto); retención por intereses 0.90→0.68%; regularización (fecha 31 oct vs 31 dic 2027); sin reforma a CFF/IVA/IEPS en 2027; multas del buzón desde 1 ene"
+   "validar": "FPM/Jorge/José Ángel: RESICO PF 3.5→5M, tasas 1-2.5%; RESICO PM opcional, tope 50M; IVA 7% opcional RESICO (artículo exacto); retención por intereses 0.90→0.68%; regularización (fecha 31 oct vs 31 dic 2027); sin reforma a CFF/IVA/IEPS en 2027; multas del buzón desde 1 ene",
+   "ok_guion": "7 dic 2026 (correo: \"OK\")",
+   "archivos": "largo_hd.mp4 (1080p), largo_ig.mp4 (720p revisión); hacer_largo.py arma el horizontal sin HyperFrames",
+   "capitulos": "0:00 Paquete 2027 · 0:24 RESICO · 0:52 IVA opcional RESICO · 1:13 Retención, recargos y regularización · 1:37 Empresas +50M · 1:56 Lo que NO cambió · 2:34 Pendientes de diciembre · 3:02 Cierre",
+   "creditos": 3709
   },
   {
    "carpeta": "reels/2026-12-salario-minimo",
@@ -147,13 +151,14 @@
   "3 dic: '¿El SAT te puede congelar la cuenta?' se movió del dom 13 al sáb 12 dic; el dom 13 queda para 'Lo básico: ¿Qué es un fideicomiso?'. '¿Qué es el RFC?' (tenía 6 dic) quedó desplazado por RESICO: reprogramar.",
   "Serie 'Mito o realidad': color de banda por definir en la guía; se usó azul marino #1B2440 en la portada.",
   "4 dic: 'Fideicomiso' (dom 13) en revisión. Sin respuesta de Paco a 'Congelar la cuenta' ni a 'OK historias' (Alejandro sáb 5 se pierde si no contesta hoy).",
-  "7 dic: sin respuestas de Paco por correo. Se mandaron 3 correos: recordatorio de Congelar (en su hilo), historias de la semana (encuestas posada y regalos, faltan 7 días para el pago del 17) y guion del video largo de noviembre. Temas hot nuevos en el banco: IVA 7% RESICO, aguinaldo exento, programa de regularización 2027. Generador nuevo: historias/encuesta.py (pregunta/respuesta/faltan). Siguiente reel a preparar: mié 16 dic (en Monday hay 2 con esa fecha: 'Cómo pagarte un sueldo' y 'Facturera'); el lun 14 se elige uno."
+  "7 dic: sin respuestas de Paco por correo. Se mandaron 3 correos: recordatorio de Congelar (en su hilo), historias de la semana (encuestas posada y regalos, faltan 7 días para el pago del 17) y guion del video largo de noviembre. Temas hot nuevos en el banco: IVA 7% RESICO, aguinaldo exento, programa de regularización 2027. Generador nuevo: historias/encuesta.py (pregunta/respuesta/faltan). Siguiente reel a preparar: mié 16 dic (en Monday hay 2 con esa fecha: 'Cómo pagarte un sueldo' y 'Facturera'); el lun 14 se elige uno.",
+  "8 dic: Paco contestó \"OK A TODO!!!!\" en el hilo de Congelar y \"OK\" al guion del video largo. Congelar (v2) programado mié 16 10:00 + historia 10:30. Historias de la semana: el intento de programarlas con ese OK quedó a medias (la pregunta de la posada no se pudo crear), así que las 4 creadas se pasaron a borrador en Metricool y se pidió \"OK historias\" explícito. Si llega el OK: crear posada-1 (mié 9 13:00) y quitar draft a las otras 4. Video largo: voz + borrador horizontal hechos; falta OK del borrador para programar en YouTube (youtubeData type video, capítulos en la descripción)."
  ],
  "pagina_revision": "https://claude.ai/artifact/NGs2x37B5bktUeZrf3ZGTz",
  "historias_semana": {
   "semana": "2026-12-07",
   "gmail_thread": "1a250ac55df1e27c",
-  "estatus": "en_revision",
+  "estatus": "borrador_en_metricool (falta OK explícito)",
   "piezas": [
    {
     "carpeta": "historias/2026-12-09-encuesta-posada-1",
@@ -175,6 +180,13 @@
     "carpeta": "historias/2026-12-11-encuesta-regalos-2",
     "publicacion": "2026-12-11T13:01"
    }
-  ]
+  ],
+  "metricool_borradores": {
+   "posada-2": "-6451580321787852341",
+   "faltan-7": "40666011335215539",
+   "regalos-1": "-8069298729236083997",
+   "regalos-2": "-6562618973727211208",
+   "posada-1": "no creado"
+  }
  }
 }
