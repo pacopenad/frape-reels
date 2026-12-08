@@ -2,6 +2,7 @@
 # Zonas seguras IG: textos fuera de los 250 px de arriba y de abajo.
 # Uso:
 #   python3 historias/encuesta.py pregunta  <salida_dir> "¿La posada de tu empresa" "es deducible?"
+#   python3 historias/encuesta.py sticker   <salida_dir> "¿La posada" "de tu empresa" "es deducible?"  -> historia_ig.png con hueco para el sticker de encuesta de IG
 #   python3 historias/encuesta.py respuesta <salida_dir> SÍ "Línea de por qué 1" "Línea 2" ...
 #   python3 historias/encuesta.py faltan    <salida_dir> 7 "para pagar tus impuestos" "de noviembre: jueves 17 de diciembre"
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
@@ -46,6 +47,18 @@ if modo=='pregunta':
     d=pill(im,(560,y,940,y+230),YEL,'NO',F(130),WINE)
     ctext(d,y+300,'Vota y mira la respuesta',F(46,'SemiBold'),WHITE)
     ctext(d,y+362,'en la siguiente historia 👉'.replace(' 👉','  →'),F(46,'SemiBold'),WHITE)
+elif modo=='sticker':
+    # Pregunta para Instagram con sticker de encuesta real: deja un hueco para el sticker (lo pone Paco en el cel).
+    ctext(d,470,'¿ES DEDUCIBLE O NO?',F(64),YEL)
+    y=600
+    for ln in a:
+        ctext(d,y,ln,fit(d,ln,92,960),WHITE); y+=118
+    y+=50
+    ctext(d,y,'Vota aquí  ↓',F(50,'SemiBold'),YEL)
+    box=(170,y+90,910,y+390)
+    for x in range(box[0],box[2],36): d.line((x,box[1],min(x+18,box[2]),box[1]),fill=(255,255,255),width=4); d.line((x,box[3],min(x+18,box[2]),box[3]),fill=(255,255,255),width=4)
+    for yy in range(box[1],box[3],36): d.line((box[0],yy,box[0],min(yy+18,box[3])),fill=(255,255,255),width=4); d.line((box[2],yy,box[2],min(yy+18,box[3])),fill=(255,255,255),width=4)
+    ctext(d,box[3]+60,'La respuesta, en la siguiente historia  →',F(42,'SemiBold'),WHITE)
 elif modo=='respuesta':
     ctext(d,470,'LA RESPUESTA',F(64),YEL)
     d=pill(im,(290,580,790,840),YEL if a[0]!='SÍ' else WHITE,a[0],F(170),NAVY)
@@ -65,4 +78,4 @@ elif modo=='faltan':
     for ln in a[1:]:
         ctext(d,y,ln,fit(d,ln,56,960,'SemiBold'),WHITE); y+=76
     ctext(d,y+60,'¿Ya lo tienes listo? Escríbenos',F(48),YEL)
-im.save(os.path.join(out,'historia.png')); print('ok',out)
+im.save(os.path.join(out,'historia_ig.png' if modo=='sticker' else 'historia.png')); print('ok',out)
