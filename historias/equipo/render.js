@@ -7,7 +7,7 @@ const only = process.argv[2];
   const b = await chromium.launch(); const p = await b.newPage({viewport:{width:1080,height:1920}});
   for (const [i, m] of people.entries()) {
     if (only && m.slug !== only) continue;
-    const foto = 'file://' + path.join(D,'fotos',m.foto);
+    const foto = 'file://' + path.join(D, m.crop);
     const html = `<!doctype html><html><head><meta charset="utf-8"><style>
 @font-face{font-family:PF;src:url(file://${D}/playfair-display-latin-600-normal.woff2)}
 @font-face{font-family:PFI;src:url(file://${D}/playfair-display-latin-500-italic.woff2)}

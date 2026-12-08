@@ -1,26 +1,170 @@
 [
-{"slug":"francisco_pena_manjarrez","nombre":"Francisco Peña Manjarrez","puesto":"Director General","foto":"01_francisco_pena_manjarrez.jpg"},
-{"slug":"francisco_pena_diaz","nombre":"Francisco Peña Díaz","puesto":"Director Adjunto","foto":"02_francisco_pena_diaz.png"},
-{"slug":"jorge_torres","nombre":"Jorge Torres","puesto":"Socio Fiscal","foto":"15_jorge_torres.png"},
-{"slug":"cristina_neri","nombre":"Cristina Neri","puesto":"Socia de Auditoría","foto":"11_cristina_neri.png"},
-{"slug":"alberto_puentes","nombre":"Alberto Puentes","puesto":"Socio Legal","foto":"03_alberto_puentes.png"},
-{"slug":"sharon_garzon","nombre":"Sharon Garzón","puesto":"Socia de Comercio Exterior y Desarrollo de Negocio","foto":"05_sharon_garzon.png"},
-{"slug":"cristina_galvan","nombre":"Cristina Galván","puesto":"Gerente de Administración","foto":"04_cristina_galvan.png"},
-{"slug":"jessica_flores","nombre":"Jessica Flores","puesto":"Encargada de Contabilidad","foto":"20_jessica_flores.png"},
-{"slug":"dania_ochoa","nombre":"Dania Ochoa","puesto":"Encargada de Contabilidad","foto":"19_dania_ochoa.png"},
-{"slug":"liliana_moreno","nombre":"Liliana Moreno","puesto":"Encargada de Recursos Humanos","foto":"08_liliana_moreno.png"},
-{"slug":"jose_angel_chavez","nombre":"José Ángel Chávez","puesto":"Asesor Legal","foto":"10_jose_angel_chavez.png"},
-{"slug":"carlos_jimenez","nombre":"Carlos Jiménez","puesto":"Sistemas","foto":"07_carlos_jimenez.png"},
-{"slug":"blanca_gonzalez","nombre":"Blanca González","puesto":"Asesora Fiscal","foto":"17_blanca_gonzalez.png"},
-{"slug":"rafael_perez","nombre":"Rafael Pérez","puesto":"Asesor Fiscal","foto":"16_rafael_perez.png"},
-{"slug":"adaly_juarez","nombre":"Adaly Juárez","puesto":"Asesora Fiscal","foto":"18_adaly_juarez.png"},
-{"slug":"lisandra_nuno","nombre":"Lisandra Nuño","puesto":"Asesora Contable","foto":"21_lisandra_nuno.png"},
-{"slug":"mario_jauregui","nombre":"Mario Jáuregui","puesto":"Asesor Contable","foto":"22_mario_jauregui.png"},
-{"slug":"carlos_ibarra","nombre":"Carlos Ibarra","puesto":"Asesor Contable","foto":"23_carlos_ibarra.png"},
-{"slug":"giovanni_gojon","nombre":"Giovanni Gojón","puesto":"Asesor Contable","foto":"14_Giovani.jpeg"},
-{"slug":"julian_urteaga","nombre":"Julián Urteaga","puesto":"Asesor Contable","foto":"24_julian_urteaga.png"},
-{"slug":"alejandro_zavala","nombre":"Alejandro Zavala","puesto":"Asesor de Auditoría","foto":"13_alejandro_zavala.png"},
-{"slug":"emilio_romo","nombre":"Emilio Romo","puesto":"Asesor de Auditoría","foto":"12_emilio_romo.png"},
-{"slug":"juan_carlos_perez","nombre":"Juan Carlos Pérez","puesto":"Asesor de Auditoría","foto":"27_Juan_Carlos.png"},
-{"slug":"ivette_ocegueda","nombre":"Ivette Ocegueda","puesto":"Asesora de Recursos Humanos","foto":"09_ivette_ocegueda.png"}
+ {
+  "slug": "francisco_pena_manjarrez",
+  "nombre": "Francisco Peña Manjarrez",
+  "puesto": "Director General",
+  "foto": "01_francisco_pena_manjarrez.jpg",
+  "crop": "crops/francisco_pena_manjarrez.jpg"
+ },
+ {
+  "slug": "francisco_pena_diaz",
+  "nombre": "Francisco Peña Díaz",
+  "puesto": "Director Adjunto",
+  "foto": "02_francisco_pena_diaz.png",
+  "crop": "crops/francisco_pena_diaz.jpg"
+ },
+ {
+  "slug": "jorge_torres",
+  "nombre": "Jorge Torres",
+  "puesto": "Socio Fiscal",
+  "foto": "15_jorge_torres.png",
+  "crop": "crops/jorge_torres.jpg"
+ },
+ {
+  "slug": "cristina_neri",
+  "nombre": "Cristina Neri",
+  "puesto": "Socia de Auditoría",
+  "foto": "11_cristina_neri.png",
+  "crop": "crops/cristina_neri.jpg"
+ },
+ {
+  "slug": "alberto_puentes",
+  "nombre": "Alberto Puentes",
+  "puesto": "Socio Legal",
+  "foto": "03_alberto_puentes.png",
+  "crop": "crops/alberto_puentes.jpg"
+ },
+ {
+  "slug": "sharon_garzon",
+  "nombre": "Sharon Garzón",
+  "puesto": "Socia de Comercio Exterior y Desarrollo de Negocio",
+  "foto": "05_sharon_garzon.png",
+  "crop": "crops/sharon_garzon.jpg"
+ },
+ {
+  "slug": "cristina_galvan",
+  "nombre": "Cristina Galván",
+  "puesto": "Gerente de Administración",
+  "foto": "04_cristina_galvan.png",
+  "crop": "crops/cristina_galvan.jpg"
+ },
+ {
+  "slug": "jessica_flores",
+  "nombre": "Jessica Flores",
+  "puesto": "Encargada de Contabilidad",
+  "foto": "20_jessica_flores.png",
+  "crop": "crops/jessica_flores.jpg"
+ },
+ {
+  "slug": "dania_ochoa",
+  "nombre": "Dania Ochoa",
+  "puesto": "Encargada de Contabilidad",
+  "foto": "19_dania_ochoa.png",
+  "crop": "crops/dania_ochoa.jpg"
+ },
+ {
+  "slug": "liliana_moreno",
+  "nombre": "Liliana Moreno",
+  "puesto": "Encargada de Recursos Humanos",
+  "foto": "08_liliana_moreno.png",
+  "crop": "crops/liliana_moreno.jpg"
+ },
+ {
+  "slug": "jose_angel_chavez",
+  "nombre": "José Ángel Chávez",
+  "puesto": "Asesor Legal",
+  "foto": "10_jose_angel_chavez.png",
+  "crop": "crops/jose_angel_chavez.jpg"
+ },
+ {
+  "slug": "carlos_jimenez",
+  "nombre": "Carlos Jiménez",
+  "puesto": "Sistemas",
+  "foto": "07_carlos_jimenez.png",
+  "crop": "crops/carlos_jimenez.jpg"
+ },
+ {
+  "slug": "blanca_gonzalez",
+  "nombre": "Blanca González",
+  "puesto": "Asesora Fiscal",
+  "foto": "17_blanca_gonzalez.png",
+  "crop": "crops/blanca_gonzalez.jpg"
+ },
+ {
+  "slug": "rafael_perez",
+  "nombre": "Rafael Pérez",
+  "puesto": "Asesor Fiscal",
+  "foto": "16_rafael_perez.png",
+  "crop": "crops/rafael_perez.jpg"
+ },
+ {
+  "slug": "adaly_juarez",
+  "nombre": "Adaly Juárez",
+  "puesto": "Asesora Fiscal",
+  "foto": "18_adaly_juarez.png",
+  "crop": "crops/adaly_juarez.jpg"
+ },
+ {
+  "slug": "lisandra_nuno",
+  "nombre": "Lisandra Nuño",
+  "puesto": "Asesora Contable",
+  "foto": "21_lisandra_nuno.png",
+  "crop": "crops/lisandra_nuno.jpg"
+ },
+ {
+  "slug": "mario_jauregui",
+  "nombre": "Mario Jáuregui",
+  "puesto": "Asesor Contable",
+  "foto": "22_mario_jauregui.png",
+  "crop": "crops/mario_jauregui.jpg"
+ },
+ {
+  "slug": "carlos_ibarra",
+  "nombre": "Carlos Ibarra",
+  "puesto": "Asesor Contable",
+  "foto": "23_carlos_ibarra.png",
+  "crop": "crops/carlos_ibarra.jpg"
+ },
+ {
+  "slug": "giovanni_gojon",
+  "nombre": "Giovanni Gojón",
+  "puesto": "Asesor Contable",
+  "foto": "14_Giovani.jpeg",
+  "crop": "crops/giovanni_gojon.jpg"
+ },
+ {
+  "slug": "julian_urteaga",
+  "nombre": "Julián Urteaga",
+  "puesto": "Asesor Contable",
+  "foto": "24_julian_urteaga.png",
+  "crop": "crops/julian_urteaga.jpg"
+ },
+ {
+  "slug": "alejandro_zavala",
+  "nombre": "Alejandro Zavala",
+  "puesto": "Asesor de Auditoría",
+  "foto": "13_alejandro_zavala.png",
+  "crop": "crops/alejandro_zavala.jpg"
+ },
+ {
+  "slug": "emilio_romo",
+  "nombre": "Emilio Romo",
+  "puesto": "Asesor de Auditoría",
+  "foto": "12_emilio_romo.png",
+  "crop": "crops/emilio_romo.jpg"
+ },
+ {
+  "slug": "juan_carlos_perez",
+  "nombre": "Juan Carlos Pérez",
+  "puesto": "Asesor de Auditoría",
+  "foto": "27_Juan_Carlos.png",
+  "crop": "crops/juan_carlos_perez.jpg"
+ },
+ {
+  "slug": "ivette_ocegueda",
+  "nombre": "Ivette Ocegueda",
+  "puesto": "Asesora de Recursos Humanos",
+  "foto": "09_ivette_ocegueda.png",
+  "crop": "crops/ivette_ocegueda.jpg"
+ }
 ]
