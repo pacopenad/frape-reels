@@ -142,9 +142,13 @@
    "carpeta": "reels/2026-12-14-imss-revision",
    "tema": "IMSS revisiones electrónicas (reforma Reglamento Interior, DOF 2 dic 2026)",
    "publicacion": "2026-12-14",
-   "estatus": "en_revision",
+   "estatus": "programado",
    "validar": "FPM/Jorge: 'adeudos firmes / inmovilizar cuentas' (supuestos del CFF)",
-   "creditos": 671
+   "creditos": 671,
+   "programado": "2026-12-14T13:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8346116&openWithPostUuid=-4905007267128654201",
+   "repost_historia": "2026-12-14T13:30 (IG+FB)",
+   "ok_paco": "9 dic 2026 en chat"
   }
  ],
  "temas_validados": {
