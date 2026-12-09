@@ -137,6 +137,14 @@
     "estatus": "programado (media del post reemplazada por v2, 7 dic)",
     "nota": "Rehecho con skill ig-reel (7 dic); si Paco da OK, reemplazar media del post programado por final_hd.mp4 de -v2"
    }
+  },
+  {
+   "carpeta": "reels/2026-12-14-imss-revision",
+   "tema": "IMSS revisiones electrónicas (reforma Reglamento Interior, DOF 2 dic 2026)",
+   "publicacion": "2026-12-14",
+   "estatus": "en_revision",
+   "validar": "FPM/Jorge: 'adeudos firmes / inmovilizar cuentas' (supuestos del CFF)",
+   "creditos": 671
   }
  ],
  "temas_validados": {
