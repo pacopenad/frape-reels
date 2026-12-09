@@ -1,0 +1,13 @@
+[serious] El IMSS ya te puede revisar sin pisar tu empresa.
+[serious] Desde el tres de diciembre.
+[curious] ¿Tienes aunque sea un trabajador? Esto te toca.
+[confident] El dos de diciembre salió en el Diario Oficial.
+[confident] Ahora puede hacerte revisiones electrónicas.
+[confident] Y verificar tus facturas de nómina.
+[serious] Si tienes adeudos firmes, puede inmovilizar tus cuentas.
+[serious] Ojo: eso lo marca el Código Fiscal.
+[confident] Las cuotas no cambian.
+[serious] Cambia qué tan rápido te encuentra.
+[confident] Revisa altas, salarios y recibos de nómina.
+[warm] Comenta IMSS y te decimos qué revisar.
+[warm] Antes de que te revise... sin pisar tu empresa.
