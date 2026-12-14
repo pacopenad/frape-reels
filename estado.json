@@ -170,44 +170,43 @@
   "8 dic (tarde): Paco dio \"OK historias\" y \"OK video YouTube\" por correo. Las 5 historias del 9 al 11 dic quedaron programadas. El video largo está aprobado y le falta fecha.",
   "9 dic: corrida sin novedades (sin respuestas de Paco, 9/12/13/16 dic programados). Siguiente reel: sáb 19 dic, preparar el jue 17. Sin correo.",
   "10 dic: corrida sin novedades (sin respuestas de Paco; 12/13/14/16 dic programados). Siguientes: sáb 19 (carrusel boletín en Monday, sin reel asignado) y dom 20 ('Lo básico: Regímenes fiscales'); preparar el jue 17. Video largo sigue sin fecha. Sin correo.",
-  "11 dic: corrida sin novedades (sin respuestas de Paco; 12/13/14/16 dic programados). Siguientes: sáb 19 y dom 20, preparar el jue 17. Video largo sigue sin fecha. Sin correo."
+  "11 dic: corrida sin novedades (sin respuestas de Paco; 12/13/14/16 dic programados). Siguientes: sáb 19 y dom 20, preparar el jue 17. Video largo sigue sin fecha. Sin correo.",
+  "14 dic: sin respuestas de Paco. Historias de la semana (encuestas hipoteca 15 y multas 17, falta 1 día pago y faltan 15 buzón el 16) enviadas para OK; si llega OK después de una fecha, saltar esa pieza. 3 temas hot al banco (vacaciones SAT, simulador anual PM, revisar facturas). Siguientes reels: sáb 19 y dom 20, preparar el jue 17. Video largo sigue sin fecha."
  ],
  "pagina_revision": "https://claude.ai/artifact/NGs2x37B5bktUeZrf3ZGTz",
  "historias_semana": {
-  "semana": "2026-12-07",
-  "gmail_thread": "1a250ac55df1e27c",
-  "estatus": "programado",
+  "semana": "2026-12-14",
+  "gmail_thread": "1a274b33fc602d7e",
+  "estatus": "en_revision",
   "piezas": [
    {
-    "carpeta": "historias/2026-12-09-encuesta-posada-1",
-    "publicacion": "2026-12-09T13:00"
+    "carpeta": "historias/2026-12-15-encuesta-hipoteca-1",
+    "publicacion": "2026-12-15T13:00",
+    "nota": "IG historia_ig.png autoPublish false (sticker); FB historia.png auto"
    },
    {
-    "carpeta": "historias/2026-12-09-encuesta-posada-2",
-    "publicacion": "2026-12-09T13:01"
+    "carpeta": "historias/2026-12-15-encuesta-hipoteca-2",
+    "publicacion": "2026-12-15T13:01"
    },
    {
-    "carpeta": "historias/2026-12-10-faltan-7-pago",
-    "publicacion": "2026-12-10T09:00"
+    "carpeta": "historias/2026-12-16-faltan-1-pago",
+    "publicacion": "2026-12-16T09:00"
    },
    {
-    "carpeta": "historias/2026-12-11-encuesta-regalos-1",
-    "publicacion": "2026-12-11T13:00"
+    "carpeta": "historias/2026-12-16-faltan-15-buzon",
+    "publicacion": "2026-12-16T19:00"
    },
    {
-    "carpeta": "historias/2026-12-11-encuesta-regalos-2",
-    "publicacion": "2026-12-11T13:01"
+    "carpeta": "historias/2026-12-17-encuesta-multas-1",
+    "publicacion": "2026-12-17T13:00",
+    "nota": "IG historia_ig.png autoPublish false (sticker); FB historia.png auto"
+   },
+   {
+    "carpeta": "historias/2026-12-17-encuesta-multas-2",
+    "publicacion": "2026-12-17T13:01"
    }
   ],
-  "ok_paco": "8 dic 2026 (correo: \"OK HISOTRIAS, OK VIDEO YOUTUBE\")",
-  "metricool": {
-   "posada-1": "FB 3185408332967661135 (auto) + IG -2915720350519770359 (manual, sticker)",
-   "posada-2": "-6451580321787852341",
-   "faltan-7": "40666011335215539",
-   "regalos-1": "FB -8069298729236083997 (auto) + IG -5825060037135807010 (manual, sticker)",
-   "regalos-2": "-6562618973727211208"
-  },
-  "nota": "8 dic: Paco pidió encuesta real. Preguntas en IG con autoPublish false para que ponga el sticker; respuesta 1 min después, automática (Paco eligió dejarla así)."
+  "validar": "FPM: hipoteca SÍ (deducción personal, intereses reales, constancia del banco, tope sin monto); multas de tránsito NO (sanciones no deducibles)"
  },
  "social_label_dic": {
   "fuente": "PDF \"FRAPE diciembre\" de Social Label (Paco, 8 dic). Sin fechas; se asumió semana 1 = 7 dic. Lun/jue posts, mar/vie reels.",
@@ -222,5 +221,43 @@
    "propósitos → plan de trabajo"
   ],
   "no_repetir": "En diciembre no repetir estos temas en FRAPS. Choque: \"5 propósitos fiscales para 2027\" (mié 30) se parece a su Reel/Post 08; proponer otro tema."
- }
+ },
+ "historias_anteriores": [
+  {
+   "semana": "2026-12-07",
+   "gmail_thread": "1a250ac55df1e27c",
+   "estatus": "programado",
+   "piezas": [
+    {
+     "carpeta": "historias/2026-12-09-encuesta-posada-1",
+     "publicacion": "2026-12-09T13:00"
+    },
+    {
+     "carpeta": "historias/2026-12-09-encuesta-posada-2",
+     "publicacion": "2026-12-09T13:01"
+    },
+    {
+     "carpeta": "historias/2026-12-10-faltan-7-pago",
+     "publicacion": "2026-12-10T09:00"
+    },
+    {
+     "carpeta": "historias/2026-12-11-encuesta-regalos-1",
+     "publicacion": "2026-12-11T13:00"
+    },
+    {
+     "carpeta": "historias/2026-12-11-encuesta-regalos-2",
+     "publicacion": "2026-12-11T13:01"
+    }
+   ],
+   "ok_paco": "8 dic 2026 (correo: \"OK HISOTRIAS, OK VIDEO YOUTUBE\")",
+   "metricool": {
+    "posada-1": "FB 3185408332967661135 (auto) + IG -2915720350519770359 (manual, sticker)",
+    "posada-2": "-6451580321787852341",
+    "faltan-7": "40666011335215539",
+    "regalos-1": "FB -8069298729236083997 (auto) + IG -5825060037135807010 (manual, sticker)",
+    "regalos-2": "-6562618973727211208"
+   },
+   "nota": "8 dic: Paco pidió encuesta real. Preguntas en IG con autoPublish false para que ponga el sticker; respuesta 1 min después, automática (Paco eligió dejarla así)."
+  }
+ ]
 }
