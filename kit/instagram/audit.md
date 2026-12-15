@@ -32,19 +32,19 @@ HACER MÁS: reels FRAPS con número + fecha + consecuencia; fragmentos de pláti
 
 ---
 # Actualización — 15 dic 2026
-Fuente: Metricool, 29 nov – 14 dic. 14 reels. Mediana 320 vistas. Seguidores IG 75 (1 dic) → 702 (14 dic) → 718 (15 dic, perfil).
+Fuente: Metricool, 29 nov – 14 dic. 14 reels. Mediana 344 vistas. Seguidores IG 75 (1 dic) → 702 (14 dic) → 718 (15 dic, perfil).
 
 | Reel | Vistas | x mediana | Ret. 3s | Compartidos/alcance |
 |---|---|---|---|---|
-| Buzón (FRAPS, 2 dic, con pauta) | 181,155 | 566x | 67.3% | 3.1% |
-| Buzón 3 pasos (FRAPS, 12 dic) | 17,306 | 54x | 66.9% | 1.5% |
-| Salario mínimo (FRAPS, 8 dic) | 1,839 | 5.7x | 49.6% | 0.3% |
-| IMSS (FRAPS, 14 dic, 1 día) | 688 | 2.2x | 52.6% | 0.6% |
-| Fideicomiso (FRAPS) | 461 | 1.4x | 48.9% | 0 |
-| RESICO (FRAPS) | 382 | 1.2x | 47.9% | 0 |
-| Aguinaldo (SL) | 355 | 1.1x | 24.4% | 0 |
+| Buzón (FRAPS, 2 dic, con pauta) | 181,155 | 5.3x | 67.3% | 3.1% |
+| Buzón 3 pasos (FRAPS, 12 dic) | 17,306 | 50x | 66.9% | 1.5% |
+| Salario mínimo (FRAPS, 8 dic) | 1,839 | 5.3x | 49.6% | 0.3% |
+| IMSS (FRAPS, 14 dic, 1 día) | 688 | 2.0x | 52.6% | 0.6% |
+| Fideicomiso (FRAPS) | 461 | 1.3x | 48.9% | 0 |
+| RESICO (FRAPS) | 382 | 1.1x | 47.9% | 0 |
+| Aguinaldo (SL) | 355 | 1.0x | 24.4% | 0 |
 | Pagos enero (SL) | 332 | 1.0x | 30.0% | 0.5% |
-| Enero planes (SL) | 308 | 1.0x | 22.9% | 0 |
+| Enero planes (SL) | 308 | 0.9x | 22.9% | 0 |
 | Cierre resultados (SL) | 297 | 0.9x | 17.3% | 0 |
 | Efectivo (fragmento plática) | 231 | 0.7x | 38.2% | 0 |
 
