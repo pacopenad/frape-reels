@@ -1,0 +1,11 @@
+[serious] Faltan doce días para activar tu buzón del SAT.
+[curious] ¿Qué pasa si no lo activas?
+[serious] Desde el uno de enero, te pueden multar.
+[serious] De tres mil ochocientos cincuenta... a once mil quinientos cuarenta pesos.
+[confident] Y todo lo que te manda el SAT llega ahí.
+[serious] Si no lo revisas, no te enteras.
+[curious] ¿Ya lo registraste? Ojo.
+[confident] Registrarlo no es activarlo.
+[confident] Confirma tu correo y tu celular en el portal del SAT.
+[warm] ¿No sabes si ya quedó? Comenta BUZON y lo revisamos.
+[warm] Porque doce días... se pasan rápido.
