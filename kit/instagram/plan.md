@@ -15,3 +15,7 @@ PAUTA: si el reel del 19 pasa de 2,000 vistas en 24 h, pautarlo hasta el 31 (mis
 COMENTARIOS Y DMs: bot diario. Pendiente manual: DM Alejandra (gomez2602_).
 ENGAGEMENT: parte D de la tarea de comentarios (3 comentarios/día en cuentas grandes).
 Siguiente semana (22–28): buzón final "faltan 5 días" (sáb 26) + salario empresarios si FPM valida costos IMSS 2027.
+
+LINKEDIN (arranca 16 dic, OK Paco 15 dic) — programado [P]:
+MIÉ 16 8:00 congelar cuenta · JUE 17 8:00 IMSS · MAR 22 8:00 salario mínimo (con nota "pendiente DOF") · MIÉ 23 8:00 buzón 3 pasos
+Antes del 22: revisar si el salario mínimo ya salió en el DOF; si sí, quitar la nota del post.
