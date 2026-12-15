@@ -178,7 +178,7 @@
  "historias_semana": {
   "semana": "2026-12-14",
   "gmail_thread": "1a274b33fc602d7e",
-  "estatus": "en_revision",
+  "estatus": "programado",
   "piezas": [
    {
     "carpeta": "historias/2026-12-15-encuesta-hipoteca-1",
@@ -207,7 +207,8 @@
     "publicacion": "2026-12-17T13:01"
    }
   ],
-  "validar": "FPM: hipoteca SÍ (deducción personal, intereses reales, constancia del banco, tope sin monto); multas de tránsito NO (sanciones no deducibles)"
+  "validar": "FPM: hipoteca SÍ (deducción personal, intereses reales, constancia del banco, tope sin monto); multas de tránsito NO (sanciones no deducibles)",
+  "nota": "15 dic: OK de Paco en chat; preguntas IG con botones dibujados y autoPublish true"
  },
  "social_label_dic": {
   "fuente": "PDF \"FRAPE diciembre\" de Social Label (Paco, 8 dic). Sin fechas; se asumió semana 1 = 7 dic. Lun/jue posts, mar/vie reels.",
