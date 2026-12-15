@@ -155,10 +155,13 @@
    "carpeta": "reels/2026-12-19-buzon-faltan",
    "tema": "Buzón: faltan 12 días (cuenta regresiva)",
    "publicacion": "2026-12-19T10:00",
-   "estatus": "en_revision",
+   "estatus": "programado",
    "creditos": 286,
    "validar": "Cifras ya validadas en reels 2 y 12 dic (multa $3,850-$11,540 desde 1 ene 2027; confirmar correo y celular)",
-   "nota": "Borrador enviado 15 dic; falta OK de Paco para programar IG/TikTok/YT/FB"
+   "ok_paco": "15 dic 2026 en chat",
+   "programado": "2026-12-19T10:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8346116&openWithPostUuid=-1477951788912654147",
+   "repost_historia": "2026-12-19T10:30 (IG+FB)"
   }
  ],
  "temas_validados": {
