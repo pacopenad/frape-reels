@@ -167,12 +167,15 @@
    "carpeta": "reels/2026-12-20-regimenes",
    "tema": "Lo básico: Regímenes fiscales explicados fácil",
    "publicacion": "2026-12-20T13:00",
-   "estatus": "en_revision",
+   "estatus": "programado",
    "monday_item": "13633176865",
    "creditos": 376,
    "validar": "FPM: RESICO 'tasa baja, pero casi sin deducciones'; 'puedes tener dos a la vez: sueldo y negocio'; 'si estás en el equivocado puedes pagar de más'. Sin montos de topes.",
-   "nota": "Propuesto 13:00 porque el dom 20 10:00 ya tiene el repost solo-IG de '¿Cómo pago?'. Con OK: programar reel + historia repost 13:30 (historias/repost.py).",
-   "gmail_thread": "1a284400970eae55"
+   "gmail_thread": "1a284400970eae55",
+   "ok_paco": "17 dic 2026 en chat (\"Autorizado\")",
+   "programado": "2026-12-20T13:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8346116&openWithPostUuid=-842949428337097933",
+   "repost_historia": "2026-12-20T13:30 (IG+FB, Metricool 7802712854678684193)"
   }
  ],
  "temas_validados": {
@@ -198,7 +201,8 @@
   "14 dic: sin respuestas de Paco. Historias de la semana (encuestas hipoteca 15 y multas 17, falta 1 día pago y faltan 15 buzón el 16) enviadas para OK; si llega OK después de una fecha, saltar esa pieza. 3 temas hot al banco (vacaciones SAT, simulador anual PM, revisar facturas). Siguientes reels: sáb 19 y dom 20, preparar el jue 17. Video largo sigue sin fecha.",
   "15 dic: corrida sin novedades (sin respuesta de Paco a historias de la semana; la encuesta hipoteca de hoy 13:00 se salta si el OK llega tarde). 16 dic programado; siguientes sáb 19 y dom 20, preparar el jue 17. Sin correo.",
   "16 dic: corrida sin novedades (sin respuestas de Paco; hoy salen Congelar 10:00 + historia 10:30 y LinkedIn 8:00; sáb 19 programado). Mañana jue 17 preparar dom 20 ('Lo básico: Regímenes fiscales' en Monday). Ojo: el dom 20 10:00 ya tiene el repost solo-IG de '¿Cómo pago?' (Metricool 469810904): proponer el reel nuevo a otra hora (p. ej. 13:00). Mié 23 ('Cada nivel de empresario... heredarla') se prepara el lun 21. Video largo sigue sin fecha. Sin correo.",
-  "17 dic: sin respuestas de Paco. Reel 'Lo básico: Regímenes fiscales' (dom 20, 13:00 propuesto) producido (36 s, 376 créditos) y enviado a revisión. Siguiente: mié 23 ('Cada nivel de empresario... heredarla') se prepara el lun 21. Video largo sigue sin fecha."
+  "17 dic: sin respuestas de Paco. Reel 'Lo básico: Regímenes fiscales' (dom 20, 13:00 propuesto) producido (36 s, 376 créditos) y enviado a revisión. Siguiente: mié 23 ('Cada nivel de empresario... heredarla') se prepara el lun 21. Video largo sigue sin fecha.",
+  "17 dic: Paco autorizó en chat 'Regímenes fiscales'. Programado dom 20 13:00 (IG, TikTok, YouTube, FB) + historia repost 13:30."
  ],
  "pagina_revision": "https://claude.ai/artifact/NGs2x37B5bktUeZrf3ZGTz",
  "historias_semana": {
