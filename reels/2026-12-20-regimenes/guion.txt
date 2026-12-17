@@ -1,0 +1,13 @@
+[confident] No necesitas ser contador para entender cuatro regímenes.
+[serious] Si estás en el equivocado, puedes pagar de más.
+[curious] ¿Trabajas para alguien?
+[confident] Eres asalariado. Tu patrón te retiene el impuesto.
+[curious] ¿Vendes o das servicios por tu cuenta?
+[confident] Actividad empresarial. Deduces tus gastos y pagas cada mes.
+[curious] ¿Tu negocio es pequeño?
+[confident] Puedes estar en RESICO. Tasa baja, pero casi sin deducciones.
+[curious] ¿Tienes una empresa con socios?
+[confident] Persona moral. La empresa paga sus impuestos aparte de los tuyos.
+[serious] Ojo: puedes tener dos a la vez. Sueldo y negocio, por ejemplo.
+[warm] ¿No sabes en cuál estás? Escríbenos.
+[warm] Porque no necesitas ser contador... para saber el tuyo.
