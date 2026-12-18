@@ -176,6 +176,16 @@
    "programado": "2026-12-20T13:00",
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8346116&openWithPostUuid=-842949428337097933",
    "repost_historia": "2026-12-20T13:30 (IG+FB, Metricool 7802712854678684193)"
+  },
+  {
+   "carpeta": "reels/2026-12-23-heredar-empresa",
+   "tema": "Cada nivel de empresario: ¿quién hereda tu empresa?",
+   "publicacion": "2026-12-23T10:00",
+   "estatus": "en_revision",
+   "monday_item": "13633191925",
+   "creditos": 381,
+   "validar": "FPM (o Alberto/Fer, es tema legal): 'sin testamento, la ley decide quién hereda' (sucesión legítima); 'el protocolo familiar no sustituye al testamento, van juntos'; 'el testamento dice quién hereda, falta decidir quién dirige'",
+   "historia_repost": "historias/2026-12-23-repost-heredar-empresa (mié 23 dic 10:30, programar con el OK)"
   }
  ],
  "temas_validados": {
@@ -202,7 +212,8 @@
   "15 dic: corrida sin novedades (sin respuesta de Paco a historias de la semana; la encuesta hipoteca de hoy 13:00 se salta si el OK llega tarde). 16 dic programado; siguientes sáb 19 y dom 20, preparar el jue 17. Sin correo.",
   "16 dic: corrida sin novedades (sin respuestas de Paco; hoy salen Congelar 10:00 + historia 10:30 y LinkedIn 8:00; sáb 19 programado). Mañana jue 17 preparar dom 20 ('Lo básico: Regímenes fiscales' en Monday). Ojo: el dom 20 10:00 ya tiene el repost solo-IG de '¿Cómo pago?' (Metricool 469810904): proponer el reel nuevo a otra hora (p. ej. 13:00). Mié 23 ('Cada nivel de empresario... heredarla') se prepara el lun 21. Video largo sigue sin fecha. Sin correo.",
   "17 dic: sin respuestas de Paco. Reel 'Lo básico: Regímenes fiscales' (dom 20, 13:00 propuesto) producido (36 s, 376 créditos) y enviado a revisión. Siguiente: mié 23 ('Cada nivel de empresario... heredarla') se prepara el lun 21. Video largo sigue sin fecha.",
-  "17 dic: Paco autorizó en chat 'Regímenes fiscales'. Programado dom 20 13:00 (IG, TikTok, YouTube, FB) + historia repost 13:30."
+  "17 dic: Paco autorizó en chat 'Regímenes fiscales'. Programado dom 20 13:00 (IG, TikTok, YouTube, FB) + historia repost 13:30.",
+  "18 dic: el OK de Paco a 'Regímenes' por correo (17 dic 9:43) llegó cuando ya estaba programado; nada que hacer. Sáb 19 y dom 20 confirmados en Metricool (PENDING). Reel 'Cada nivel: ¿quién hereda tu empresa?' (mié 23, 10:00 propuesto) producido (38 s, 381 créditos) y enviado a revisión. Siguiente: dom 27 (sin tema asignado en Monday; sáb 26 es el carrusel Calendario fiscal enero). Mié 30 '5 propósitos' choca con Social Label: cambiar tema. Video largo sigue sin fecha. Render 4K tarda ~10 min: correr build.sh en segundo plano."
  ],
  "pagina_revision": "https://claude.ai/artifact/NGs2x37B5bktUeZrf3ZGTz",
  "historias_semana": {

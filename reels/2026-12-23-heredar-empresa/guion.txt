@@ -1,0 +1,14 @@
+[serious] Dueño de empresa: no evites esta plática en Navidad.
+[curious] ¿Quién hereda tu empresa? [confident] Hay cuatro niveles.
+[confident] Nivel uno. De eso no se habla.
+[serious] Sin testamento, la ley decide quién hereda. Tú no.
+[confident] Nivel dos. Mis hijos ya saben.
+[serious] Lo platicaste en la cena, pero nada está firmado.
+[confident] Nivel tres. Ya hiciste testamento.
+[confident] Ya dijiste quién hereda. Falta decidir quién dirige.
+[confident] Nivel cuatro. Tu familia ya acordó las reglas.
+[confident] Quién trabaja, quién dirige y cómo se reparte.
+[friendly] Se llama protocolo familiar.
+[serious] Ojo: no sustituye al testamento. Van juntos.
+[curious] ¿En qué nivel estás? [warm] Escríbenos.
+[warm] Y en esta Navidad... no evites la plática.
