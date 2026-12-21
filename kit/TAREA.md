@@ -58,3 +58,8 @@ Se guardan en `historias/<AAAA-MM-DD>-<slug>/` (historia.png o .mp4 de 1080x1920
 - Nunca correos ni corridas en fin de semana. Nunca escribir al equipo ni a clientes.
 - Nunca contraseñas ni datos sensibles.
 - Si algo falla (render, créditos, Metricool rechaza el video), manda un correo corto explicando qué falló y qué falta, y no reintentes generaciones de ElevenLabs a ciegas (cada llamada cobra).
+
+## Monday "Contenido · Redes sociales" (18433413424) — Paco, 21 dic 2026
+- Al publicarse un reel: Estatus (color_mm7pejhh) = "Publicado" y Link (link_mma8pf58) = URL de Instagram (Metricool IGRE06), texto "Ver en Instagram". Si el reel no tenía elemento, créalo en el grupo del mes.
+- Lo que no se produjo en su fecha: Estatus "Cancelado" o se mueve de fecha/grupo. Nunca dejar piezas vencidas "sin estatus".
+- Grupo "Enero 2027" = group_mma8hdj4.
