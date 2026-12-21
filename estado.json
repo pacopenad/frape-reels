@@ -181,12 +181,15 @@
    "carpeta": "reels/2026-12-23-heredar-empresa",
    "tema": "Cada nivel de empresario: ¿quién hereda tu empresa?",
    "publicacion": "2026-12-23T10:00",
-   "estatus": "en_revision",
+   "estatus": "programado",
    "monday_item": "13633191925",
    "gmail_thread": "1a2896d9d43bf2ff",
    "creditos": 381,
    "validar": "FPM (o Alberto/Fer, es tema legal): 'sin testamento, la ley decide quién hereda' (sucesión legítima); 'el protocolo familiar no sustituye al testamento, van juntos'; 'el testamento dice quién hereda, falta decidir quién dirige'",
-   "historia_repost": "historias/2026-12-23-repost-heredar-empresa (mié 23 dic 10:30, programar con el OK)"
+   "historia_repost": "2026-12-23T10:30 (IG+FB, Metricool 4235451647874714641)",
+   "ok_paco": "18 dic 2026 (correo: \"ok\")",
+   "programado": "2026-12-23T10:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8346116&openWithPostUuid=9071819287663166861"
   }
  ],
  "temas_validados": {
@@ -214,43 +217,37 @@
   "16 dic: corrida sin novedades (sin respuestas de Paco; hoy salen Congelar 10:00 + historia 10:30 y LinkedIn 8:00; sáb 19 programado). Mañana jue 17 preparar dom 20 ('Lo básico: Regímenes fiscales' en Monday). Ojo: el dom 20 10:00 ya tiene el repost solo-IG de '¿Cómo pago?' (Metricool 469810904): proponer el reel nuevo a otra hora (p. ej. 13:00). Mié 23 ('Cada nivel de empresario... heredarla') se prepara el lun 21. Video largo sigue sin fecha. Sin correo.",
   "17 dic: sin respuestas de Paco. Reel 'Lo básico: Regímenes fiscales' (dom 20, 13:00 propuesto) producido (36 s, 376 créditos) y enviado a revisión. Siguiente: mié 23 ('Cada nivel de empresario... heredarla') se prepara el lun 21. Video largo sigue sin fecha.",
   "17 dic: Paco autorizó en chat 'Regímenes fiscales'. Programado dom 20 13:00 (IG, TikTok, YouTube, FB) + historia repost 13:30.",
-  "18 dic: el OK de Paco a 'Regímenes' por correo (17 dic 9:43) llegó cuando ya estaba programado; nada que hacer. Sáb 19 y dom 20 confirmados en Metricool (PENDING). Reel 'Cada nivel: ¿quién hereda tu empresa?' (mié 23, 10:00 propuesto) producido (38 s, 381 créditos) y enviado a revisión. Siguiente: dom 27 (sin tema asignado en Monday; sáb 26 es el carrusel Calendario fiscal enero). Mié 30 '5 propósitos' choca con Social Label: cambiar tema. Video largo sigue sin fecha. Render 4K tarda ~10 min: correr build.sh en segundo plano."
+  "18 dic: el OK de Paco a 'Regímenes' por correo (17 dic 9:43) llegó cuando ya estaba programado; nada que hacer. Sáb 19 y dom 20 confirmados en Metricool (PENDING). Reel 'Cada nivel: ¿quién hereda tu empresa?' (mié 23, 10:00 propuesto) producido (38 s, 381 créditos) y enviado a revisión. Siguiente: dom 27 (sin tema asignado en Monday; sáb 26 es el carrusel Calendario fiscal enero). Mié 30 '5 propósitos' choca con Social Label: cambiar tema. Video largo sigue sin fecha. Render 4K tarda ~10 min: correr build.sh en segundo plano.",
+  "21 dic: Paco dio OK por correo (18 dic) a 'Heredar'; programado mié 23 10:00 (IG, TikTok, YouTube, FB) + historia 10:30. Historias de la semana (encuesta lentes mar 22, faltan 7 buzón y encuesta cena jue 24) enviadas para OK. Tema hot al banco: Miscelánea Fiscal 2027. Siguiente reel: dom 27 (sin tema en Monday), preparar el jue 24. Mié 30 '5 propósitos' choca con Social Label: cambiar tema. Video largo sigue sin fecha."
  ],
  "pagina_revision": "https://claude.ai/artifact/NGs2x37B5bktUeZrf3ZGTz",
  "historias_semana": {
-  "semana": "2026-12-14",
-  "gmail_thread": "1a274b33fc602d7e",
-  "estatus": "programado",
+  "semana": "2026-12-21",
+  "estatus": "en_revision",
   "piezas": [
    {
-    "carpeta": "historias/2026-12-15-encuesta-hipoteca-1",
-    "publicacion": "2026-12-15T13:00",
-    "nota": "IG historia_ig.png autoPublish false (sticker); FB historia.png auto"
+    "carpeta": "historias/2026-12-22-encuesta-lentes-1",
+    "publicacion": "2026-12-22T13:00"
    },
    {
-    "carpeta": "historias/2026-12-15-encuesta-hipoteca-2",
-    "publicacion": "2026-12-15T13:01"
+    "carpeta": "historias/2026-12-22-encuesta-lentes-2",
+    "publicacion": "2026-12-22T13:01"
    },
    {
-    "carpeta": "historias/2026-12-16-faltan-1-pago",
-    "publicacion": "2026-12-16T09:00"
+    "carpeta": "historias/2026-12-24-faltan-7-buzon",
+    "publicacion": "2026-12-24T09:00"
    },
    {
-    "carpeta": "historias/2026-12-16-faltan-15-buzon",
-    "publicacion": "2026-12-16T19:00"
+    "carpeta": "historias/2026-12-24-encuesta-cena-1",
+    "publicacion": "2026-12-24T13:00"
    },
    {
-    "carpeta": "historias/2026-12-17-encuesta-multas-1",
-    "publicacion": "2026-12-17T13:00",
-    "nota": "IG historia_ig.png autoPublish false (sticker); FB historia.png auto"
-   },
-   {
-    "carpeta": "historias/2026-12-17-encuesta-multas-2",
-    "publicacion": "2026-12-17T13:01"
+    "carpeta": "historias/2026-12-24-encuesta-cena-2",
+    "publicacion": "2026-12-24T13:01"
    }
   ],
-  "validar": "FPM: hipoteca SÍ (deducción personal, intereses reales, constancia del banco, tope sin monto); multas de tránsito NO (sanciones no deducibles)",
-  "nota": "15 dic: OK de Paco en chat; preguntas IG con botones dibujados y autoPublish true"
+  "validar": "FPM: lentes graduados SÍ (deducción personal, factura a tu nombre, pago con tarjeta/transferencia, con tope sin monto); cena de Navidad familiar NO (gasto personal; posada de la empresa sí puede serlo)",
+  "nota": "Programar IG+FB STORY autoPublish true con el OK; si llega tarde, saltar las piezas cuya hora ya pasó."
  },
  "social_label_dic": {
   "fuente": "PDF \"FRAPE diciembre\" de Social Label (Paco, 8 dic). Sin fechas; se asumió semana 1 = 7 dic. Lun/jue posts, mar/vie reels.",
@@ -267,6 +264,41 @@
   "no_repetir": "En diciembre no repetir estos temas en FRAPS. Choque: \"5 propósitos fiscales para 2027\" (mié 30) se parece a su Reel/Post 08; proponer otro tema."
  },
  "historias_anteriores": [
+  {
+   "semana": "2026-12-14",
+   "gmail_thread": "1a274b33fc602d7e",
+   "estatus": "programado",
+   "piezas": [
+    {
+     "carpeta": "historias/2026-12-15-encuesta-hipoteca-1",
+     "publicacion": "2026-12-15T13:00",
+     "nota": "IG historia_ig.png autoPublish false (sticker); FB historia.png auto"
+    },
+    {
+     "carpeta": "historias/2026-12-15-encuesta-hipoteca-2",
+     "publicacion": "2026-12-15T13:01"
+    },
+    {
+     "carpeta": "historias/2026-12-16-faltan-1-pago",
+     "publicacion": "2026-12-16T09:00"
+    },
+    {
+     "carpeta": "historias/2026-12-16-faltan-15-buzon",
+     "publicacion": "2026-12-16T19:00"
+    },
+    {
+     "carpeta": "historias/2026-12-17-encuesta-multas-1",
+     "publicacion": "2026-12-17T13:00",
+     "nota": "IG historia_ig.png autoPublish false (sticker); FB historia.png auto"
+    },
+    {
+     "carpeta": "historias/2026-12-17-encuesta-multas-2",
+     "publicacion": "2026-12-17T13:01"
+    }
+   ],
+   "validar": "FPM: hipoteca SÍ (deducción personal, intereses reales, constancia del banco, tope sin monto); multas de tránsito NO (sanciones no deducibles)",
+   "nota": "15 dic: OK de Paco en chat; preguntas IG con botones dibujados y autoPublish true"
+  },
   {
    "semana": "2026-12-07",
    "gmail_thread": "1a250ac55df1e27c",
