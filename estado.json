@@ -247,7 +247,8 @@
    }
   ],
   "validar": "FPM: lentes graduados SÍ (deducción personal, factura a tu nombre, pago con tarjeta/transferencia, con tope sin monto); cena de Navidad familiar NO (gasto personal; posada de la empresa sí puede serlo)",
-  "nota": "Programar IG+FB STORY autoPublish true con el OK; si llega tarde, saltar las piezas cuya hora ya pasó."
+  "nota": "Programar IG+FB STORY autoPublish true con el OK; si llega tarde, saltar las piezas cuya hora ya pasó.",
+  "gmail_thread": "1a298bfe9d2a8f7d"
  },
  "social_label_dic": {
   "fuente": "PDF \"FRAPE diciembre\" de Social Label (Paco, 8 dic). Sin fechas; se asumió semana 1 = 7 dic. Lun/jue posts, mar/vie reels.",
