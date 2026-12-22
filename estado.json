@@ -218,12 +218,13 @@
   "17 dic: sin respuestas de Paco. Reel 'Lo básico: Regímenes fiscales' (dom 20, 13:00 propuesto) producido (36 s, 376 créditos) y enviado a revisión. Siguiente: mié 23 ('Cada nivel de empresario... heredarla') se prepara el lun 21. Video largo sigue sin fecha.",
   "17 dic: Paco autorizó en chat 'Regímenes fiscales'. Programado dom 20 13:00 (IG, TikTok, YouTube, FB) + historia repost 13:30.",
   "18 dic: el OK de Paco a 'Regímenes' por correo (17 dic 9:43) llegó cuando ya estaba programado; nada que hacer. Sáb 19 y dom 20 confirmados en Metricool (PENDING). Reel 'Cada nivel: ¿quién hereda tu empresa?' (mié 23, 10:00 propuesto) producido (38 s, 381 créditos) y enviado a revisión. Siguiente: dom 27 (sin tema asignado en Monday; sáb 26 es el carrusel Calendario fiscal enero). Mié 30 '5 propósitos' choca con Social Label: cambiar tema. Video largo sigue sin fecha. Render 4K tarda ~10 min: correr build.sh en segundo plano.",
-  "21 dic: Paco dio OK por correo (18 dic) a 'Heredar'; programado mié 23 10:00 (IG, TikTok, YouTube, FB) + historia 10:30. Historias de la semana (encuesta lentes mar 22, faltan 7 buzón y encuesta cena jue 24) enviadas para OK. Tema hot al banco: Miscelánea Fiscal 2027. Siguiente reel: dom 27 (sin tema en Monday), preparar el jue 24. Mié 30 '5 propósitos' choca con Social Label: cambiar tema. Video largo sigue sin fecha."
+  "21 dic: Paco dio OK por correo (18 dic) a 'Heredar'; programado mié 23 10:00 (IG, TikTok, YouTube, FB) + historia 10:30. Historias de la semana (encuesta lentes mar 22, faltan 7 buzón y encuesta cena jue 24) enviadas para OK. Tema hot al banco: Miscelánea Fiscal 2027. Siguiente reel: dom 27 (sin tema en Monday), preparar el jue 24. Mié 30 '5 propósitos' choca con Social Label: cambiar tema. Video largo sigue sin fecha.",
+  "22 dic: Paco dio \"ok\" (21 dic) a las historias de la semana; las 5 quedaron programadas en Metricool (IG+FB STORY, autoPublish true): mar 22 13:00/13:01, jue 24 9:00, 13:00/13:01. Monday Diciembre al día. Siguiente reel: dom 27 (sin tema en Monday), preparar el jue 24. Mié 30 '5 propósitos' choca con Social Label: proponer otro tema. Video largo sigue sin fecha. Sin correo (confirmación va en el correo del jueves)."
  ],
  "pagina_revision": "https://claude.ai/artifact/NGs2x37B5bktUeZrf3ZGTz",
  "historias_semana": {
   "semana": "2026-12-21",
-  "estatus": "en_revision",
+  "estatus": "programado",
   "piezas": [
    {
     "carpeta": "historias/2026-12-22-encuesta-lentes-1",
@@ -248,7 +249,15 @@
   ],
   "validar": "FPM: lentes graduados SÍ (deducción personal, factura a tu nombre, pago con tarjeta/transferencia, con tope sin monto); cena de Navidad familiar NO (gasto personal; posada de la empresa sí puede serlo)",
   "nota": "Programar IG+FB STORY autoPublish true con el OK; si llega tarde, saltar las piezas cuya hora ya pasó.",
-  "gmail_thread": "1a298bfe9d2a8f7d"
+  "gmail_thread": "1a298bfe9d2a8f7d",
+  "ok_paco": "21 dic 2026 (correo: \"ok\")",
+  "metricool": {
+   "lentes-1": "-5735075562041228996",
+   "lentes-2": "-5204534738058786938",
+   "faltan-7-buzon": "-7674678252955873348",
+   "cena-1": "8611091741216425203",
+   "cena-2": "7578740395685531519"
+  }
  },
  "social_label_dic": {
   "fuente": "PDF \"FRAPE diciembre\" de Social Label (Paco, 8 dic). Sin fechas; se asumió semana 1 = 7 dic. Lun/jue posts, mar/vie reels.",
