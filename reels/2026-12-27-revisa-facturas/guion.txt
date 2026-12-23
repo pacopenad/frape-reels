@@ -1,0 +1,13 @@
+[curious] ¿Una factura salió mal? [confident] No la arrastres hasta abril.
+[serious] Lo que facturaste este año llega a tu anual.
+[confident] Antes del 31, revisa dos cosas.
+[curious] ¿Las que tú hiciste? [confident] RFC, régimen del cliente y montos.
+[curious] ¿Las que te dieron? [confident] Que traigan tu RFC.
+[serious] Si una trae error, a lo mejor no te sirve para deducir.
+[curious] ¿Y cómo se arregla?
+[confident] Se cancela y se hace una nueva que la sustituye.
+[serious] Ojo: a veces tu cliente tiene que aceptar la cancelación.
+[confident] La ley te da hasta tu anual.
+[serious] Pero cerrar el año limpio te ahorra sustos.
+[curious] ¿Tienes dudas con alguna? [warm] Escríbenos.
+[warm] Y si una salió mal... no la arrastres hasta abril.

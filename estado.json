@@ -190,6 +190,17 @@
    "ok_paco": "18 dic 2026 (correo: \"ok\")",
    "programado": "2026-12-23T10:00",
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8346116&openWithPostUuid=9071819287663166861"
+  },
+  {
+   "carpeta": "reels/2026-12-27-revisa-facturas",
+   "tema": "TEMA HOT: Revisa tus facturas antes de que cierre el año",
+   "publicacion": "2026-12-27T10:00",
+   "estatus": "en_revision",
+   "monday_item": "13861320349",
+   "gmail_thread": "1a2a31f58fc77e04",
+   "creditos": 373,
+   "validar": "FPM/Jorge/José Ángel: plazo de cancelación = mes de la anual del ejercicio en que se emitió (CFF 29-A; 'antes del 31' es buena práctica); motivo 01 + CFDI sustituto (relación 04); aceptación del receptor salvo excepciones (3 días hábiles); 'a lo mejor no te sirve para deducir'. Fuente: sat.gob.mx/minisitio/Factura/documentos/Esquema_de_cancelacion_de_CFDI_2026.pdf",
+   "propuesta": "dom 27 dic 10:00 (IG, TikTok, YouTube, FB) + historia repost 10:30"
   }
  ],
  "temas_validados": {
@@ -219,7 +230,8 @@
   "17 dic: Paco autorizó en chat 'Regímenes fiscales'. Programado dom 20 13:00 (IG, TikTok, YouTube, FB) + historia repost 13:30.",
   "18 dic: el OK de Paco a 'Regímenes' por correo (17 dic 9:43) llegó cuando ya estaba programado; nada que hacer. Sáb 19 y dom 20 confirmados en Metricool (PENDING). Reel 'Cada nivel: ¿quién hereda tu empresa?' (mié 23, 10:00 propuesto) producido (38 s, 381 créditos) y enviado a revisión. Siguiente: dom 27 (sin tema asignado en Monday; sáb 26 es el carrusel Calendario fiscal enero). Mié 30 '5 propósitos' choca con Social Label: cambiar tema. Video largo sigue sin fecha. Render 4K tarda ~10 min: correr build.sh en segundo plano.",
   "21 dic: Paco dio OK por correo (18 dic) a 'Heredar'; programado mié 23 10:00 (IG, TikTok, YouTube, FB) + historia 10:30. Historias de la semana (encuesta lentes mar 22, faltan 7 buzón y encuesta cena jue 24) enviadas para OK. Tema hot al banco: Miscelánea Fiscal 2027. Siguiente reel: dom 27 (sin tema en Monday), preparar el jue 24. Mié 30 '5 propósitos' choca con Social Label: cambiar tema. Video largo sigue sin fecha.",
-  "22 dic: Paco dio \"ok\" (21 dic) a las historias de la semana; las 5 quedaron programadas en Metricool (IG+FB STORY, autoPublish true): mar 22 13:00/13:01, jue 24 9:00, 13:00/13:01. Monday Diciembre al día. Siguiente reel: dom 27 (sin tema en Monday), preparar el jue 24. Mié 30 '5 propósitos' choca con Social Label: proponer otro tema. Video largo sigue sin fecha. Sin correo (confirmación va en el correo del jueves)."
+  "22 dic: Paco dio \"ok\" (21 dic) a las historias de la semana; las 5 quedaron programadas en Metricool (IG+FB STORY, autoPublish true): mar 22 13:00/13:01, jue 24 9:00, 13:00/13:01. Monday Diciembre al día. Siguiente reel: dom 27 (sin tema en Monday), preparar el jue 24. Mié 30 '5 propósitos' choca con Social Label: proponer otro tema. Video largo sigue sin fecha. Sin correo (confirmación va en el correo del jueves).",
+  "23 dic: sin respuestas nuevas de Paco. 'Heredar' sale hoy 10:00 (marcar Publicado + link IG en la siguiente corrida). Reel 'Revisa tus facturas' (dom 27, 10:00 propuesto) producido (35 s, 373 créditos) y enviado a revisión hoy en vez del jue 24 por las fiestas; tema tomado del banco (item 13784228813, marcado ya producido). Siguiente: mié 30 ('5 propósitos' choca con Social Label: proponer otro tema; preparar el lun 28). Video largo sigue sin fecha."
  ],
  "pagina_revision": "https://claude.ai/artifact/NGs2x37B5bktUeZrf3ZGTz",
  "historias_semana": {
