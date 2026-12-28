@@ -196,13 +196,15 @@
   {
    "carpeta": "reels/2026-12-27-revisa-facturas",
    "tema": "TEMA HOT: Revisa tus facturas antes de que cierre el año",
-   "publicacion": "2026-12-27T10:00",
+   "publicacion": "2026-12-30T10:00",
    "estatus": "en_revision",
    "monday_item": "13861320349",
-   "gmail_thread": "1a2a31f58fc77e04",
+   "gmail_thread": "1a2bccdb6826a538",
    "creditos": 373,
    "validar": "FPM/Jorge/José Ángel: plazo de cancelación = mes de la anual del ejercicio en que se emitió (CFF 29-A; 'antes del 31' es buena práctica); motivo 01 + CFDI sustituto (relación 04); aceptación del receptor salvo excepciones (3 días hábiles); 'a lo mejor no te sirve para deducir'. Fuente: sat.gob.mx/minisitio/Factura/documentos/Esquema_de_cancelacion_de_CFDI_2026.pdf",
-   "propuesta": "dom 27 dic 10:00 (IG, TikTok, YouTube, FB) + historia repost 10:30"
+   "propuesta": "mié 30 dic 10:00 (IG, TikTok, YouTube, FB) + historia repost 10:30",
+   "historial": "dom 27 dic: sin OK, no se publicó (pasó a cambios); 28 dic re-propuesto para mié 30 en lugar de '5 propósitos'",
+   "gmail_thread_anterior": "1a2a31f58fc77e04"
   }
  ],
  "temas_validados": {
@@ -235,45 +237,47 @@
   "22 dic: Paco dio \"ok\" (21 dic) a las historias de la semana; las 5 quedaron programadas en Metricool (IG+FB STORY, autoPublish true): mar 22 13:00/13:01, jue 24 9:00, 13:00/13:01. Monday Diciembre al día. Siguiente reel: dom 27 (sin tema en Monday), preparar el jue 24. Mié 30 '5 propósitos' choca con Social Label: proponer otro tema. Video largo sigue sin fecha. Sin correo (confirmación va en el correo del jueves).",
   "23 dic: sin respuestas nuevas de Paco. 'Heredar' sale hoy 10:00 (marcar Publicado + link IG en la siguiente corrida). Reel 'Revisa tus facturas' (dom 27, 10:00 propuesto) producido (35 s, 373 créditos) y enviado a revisión hoy en vez del jue 24 por las fiestas; tema tomado del banco (item 13784228813, marcado ya producido). Siguiente: mié 30 ('5 propósitos' choca con Social Label: proponer otro tema; preparar el lun 28). Video largo sigue sin fecha.",
   "24 dic: corrida sin novedades (sin respuesta de Paco a 'Revisa tus facturas', dom 27). 'Heredar' publicado el 23: Monday Publicado + link IG. Siguiente: mié 30 ('5 propósitos' choca con Social Label: proponer otro tema; preparar el lun 28). Si Paco no contesta antes del dom 27 10:00, 'Revisa tus facturas' pasa a cambios ('sin OK, no se publicó'). Video largo sigue sin fecha. Sin correo.",
-  "25 dic: corrida sin novedades (sin respuesta de Paco a 'Revisa tus facturas', dom 27). Siguiente: mié 30 ('5 propósitos' choca con Social Label: proponer otro tema; preparar el lun 28). Si no hay OK antes del dom 27 10:00, 'Revisa tus facturas' pasa a cambios ('sin OK, no se publicó'). Video largo sigue sin fecha. Sin correo."
+  "25 dic: corrida sin novedades (sin respuesta de Paco a 'Revisa tus facturas', dom 27). Siguiente: mié 30 ('5 propósitos' choca con Social Label: proponer otro tema; preparar el lun 28). Si no hay OK antes del dom 27 10:00, 'Revisa tus facturas' pasa a cambios ('sin OK, no se publicó'). Video largo sigue sin fecha. Sin correo.",
+  "28 dic: sin respuesta de Paco; 'Revisa tus facturas' no salió el dom 27 (sin OK). Se re-propuso para el mié 30 10:00 en lugar de '5 propósitos' (Monday: Cancelado, choca con Social Label); 0 créditos. Historias 29 dic–3 ene armadas (encuestas gimnasio y colegiaturas, falta 1 buzón, faltan 15 pago del 18 ene, repost) y enviadas en el mismo correo (hilo 1a2bccdb6826a538; pide 'OK reel' / 'OK historias' / 'OK a todo'). Búsqueda semanal: SAT días inhábiles 18 dic–4 ene (Quinta RMF 2026, DOF 17 dic) ya está en el banco ('Vacaciones del SAT'); buzón sin nueva prórroga (multa desde 1 ene 2027). Carrusel 'Calendario fiscal de enero' (sáb 26) sin estatus en Monday: se preguntó a Paco. Siguiente: sáb 2 ene 'Buzón: ya pasó el 31...' (Monday, grupo Enero), preparar el jue 31. Video largo sigue sin fecha; el lun 4 ene toca el video largo de diciembre."
  ],
  "pagina_revision": "https://claude.ai/artifact/NGs2x37B5bktUeZrf3ZGTz",
  "historias_semana": {
-  "semana": "2026-12-21",
-  "estatus": "programado",
+  "semana": "2026-12-28",
+  "estatus": "en_revision",
+  "gmail_thread": "1a2bccdb6826a538",
   "piezas": [
    {
-    "carpeta": "historias/2026-12-22-encuesta-lentes-1",
-    "publicacion": "2026-12-22T13:00"
+    "carpeta": "historias/2026-12-29-encuesta-gimnasio-1",
+    "publicacion": "2026-12-29T13:00"
    },
    {
-    "carpeta": "historias/2026-12-22-encuesta-lentes-2",
-    "publicacion": "2026-12-22T13:01"
+    "carpeta": "historias/2026-12-29-encuesta-gimnasio-2",
+    "publicacion": "2026-12-29T13:01"
    },
    {
-    "carpeta": "historias/2026-12-24-faltan-7-buzon",
-    "publicacion": "2026-12-24T09:00"
+    "carpeta": "historias/2026-12-30-faltan-1-buzon",
+    "publicacion": "2026-12-30T09:00"
    },
    {
-    "carpeta": "historias/2026-12-24-encuesta-cena-1",
-    "publicacion": "2026-12-24T13:00"
+    "carpeta": "historias/2026-12-30-repost-revisa-facturas",
+    "publicacion": "2026-12-30T10:30",
+    "nota": "va con el OK del reel"
    },
    {
-    "carpeta": "historias/2026-12-24-encuesta-cena-2",
-    "publicacion": "2026-12-24T13:01"
+    "carpeta": "historias/2027-01-02-encuesta-colegiaturas-1",
+    "publicacion": "2027-01-02T13:00"
+   },
+   {
+    "carpeta": "historias/2027-01-02-encuesta-colegiaturas-2",
+    "publicacion": "2027-01-02T13:01"
+   },
+   {
+    "carpeta": "historias/2027-01-03-faltan-15-pago",
+    "publicacion": "2027-01-03T09:00"
    }
   ],
-  "validar": "FPM: lentes graduados SÍ (deducción personal, factura a tu nombre, pago con tarjeta/transferencia, con tope sin monto); cena de Navidad familiar NO (gasto personal; posada de la empresa sí puede serlo)",
-  "nota": "Programar IG+FB STORY autoPublish true con el OK; si llega tarde, saltar las piezas cuya hora ya pasó.",
-  "gmail_thread": "1a298bfe9d2a8f7d",
-  "ok_paco": "21 dic 2026 (correo: \"ok\")",
-  "metricool": {
-   "lentes-1": "-5735075562041228996",
-   "lentes-2": "-5204534738058786938",
-   "faltan-7-buzon": "-7674678252955873348",
-   "cena-1": "8611091741216425203",
-   "cena-2": "7578740395685531519"
-  }
+  "validar": "FPM: gimnasio NO (no es deducción personal); colegiaturas SÍ (preescolar a bachillerato, tope por nivel sin monto, CURP del alumno, inscripción no); pago de diciembre se recorre al lun 18 ene (17 es domingo, CFF 12)",
+  "nota": "Programar IG+FB STORY autoPublish true con 'OK historias' u 'OK a todo'; saltar piezas cuya hora ya pasó. Hito 'faltan 3' del buzón (28 dic) no se alcanzó por falta de OK."
  },
  "social_label_dic": {
   "fuente": "PDF \"FRAPE diciembre\" de Social Label (Paco, 8 dic). Sin fechas; se asumió semana 1 = 7 dic. Lun/jue posts, mar/vie reels.",
@@ -290,6 +294,43 @@
   "no_repetir": "En diciembre no repetir estos temas en FRAPS. Choque: \"5 propósitos fiscales para 2027\" (mié 30) se parece a su Reel/Post 08; proponer otro tema."
  },
  "historias_anteriores": [
+  {
+   "semana": "2026-12-21",
+   "estatus": "programado",
+   "piezas": [
+    {
+     "carpeta": "historias/2026-12-22-encuesta-lentes-1",
+     "publicacion": "2026-12-22T13:00"
+    },
+    {
+     "carpeta": "historias/2026-12-22-encuesta-lentes-2",
+     "publicacion": "2026-12-22T13:01"
+    },
+    {
+     "carpeta": "historias/2026-12-24-faltan-7-buzon",
+     "publicacion": "2026-12-24T09:00"
+    },
+    {
+     "carpeta": "historias/2026-12-24-encuesta-cena-1",
+     "publicacion": "2026-12-24T13:00"
+    },
+    {
+     "carpeta": "historias/2026-12-24-encuesta-cena-2",
+     "publicacion": "2026-12-24T13:01"
+    }
+   ],
+   "validar": "FPM: lentes graduados SÍ (deducción personal, factura a tu nombre, pago con tarjeta/transferencia, con tope sin monto); cena de Navidad familiar NO (gasto personal; posada de la empresa sí puede serlo)",
+   "nota": "Programar IG+FB STORY autoPublish true con el OK; si llega tarde, saltar las piezas cuya hora ya pasó.",
+   "gmail_thread": "1a298bfe9d2a8f7d",
+   "ok_paco": "21 dic 2026 (correo: \"ok\")",
+   "metricool": {
+    "lentes-1": "-5735075562041228996",
+    "lentes-2": "-5204534738058786938",
+    "faltan-7-buzon": "-7674678252955873348",
+    "cena-1": "8611091741216425203",
+    "cena-2": "7578740395685531519"
+   }
+  },
   {
    "semana": "2026-12-14",
    "gmail_thread": "1a274b33fc602d7e",
