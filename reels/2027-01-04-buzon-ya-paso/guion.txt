@@ -1,0 +1,13 @@
+[curious] ¿No activaste tu buzón antes del 31?
+[confident] Tengo una buena noticia.
+[confident] El SAT movió la multa hasta 2028.
+[serious] Pero ojo: la obligación sigue.
+[serious] Y la multa subió: hasta $13,000.
+[curious] ¿Entonces lo dejo para después? [confident] No.
+[serious] Ahí te llegan los avisos del SAT.
+[serious] Si no lo tienes, ni te enteras.
+[confident] Entra con tu e.firma o tu contraseña.
+[confident] Registra tu correo y tu celular.
+[serious] Y confírmalos en 72 horas.
+[curious] ¿No sabes si el tuyo quedó? [warm] Escríbenos.
+[warm] Ya pasó el 31... pero no lo dejes para 2028.
