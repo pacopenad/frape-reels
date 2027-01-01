@@ -1,438 +1,439 @@
 {
- "reels": [
-  {
-   "carpeta": "reels/2026-12-02-es-deducible",
-   "tema": "¿Es deducible o no?",
-   "publicacion": "2026-11-27T18:00",
-   "estatus": "programado",
-   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=8346116&openWithPostUuid=-2861407308338478438",
-   "validado": "FPM 26 nov 2026"
-  },
-  {
-   "carpeta": "reels/2026-11-29-efirma",
-   "tema": "¿e.firma o FIEL?",
-   "publicacion": "2026-11-29T18:00",
-   "estatus": "programado",
-   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=8346116&openWithPostUuid=6195601562196593845",
-   "validado": "FPM 26 nov 2026"
-  },
-  {
-   "carpeta": "reels/2026-12-02-buzon",
-   "tema": "Buzón tributario: actívalo antes del 31 de diciembre",
-   "publicacion": "2026-12-02T10:00",
-   "estatus": "programado",
-   "monday_item": "13657324191",
-   "gmail_thread": "1a21d3fc577430b1",
-   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=8346116&openWithPostUuid=-1139969622121167107",
-   "validar": "FPM: multa $3,850-$11,540 desde 1 ene 2027 (CFF 86-C/86-D, transitorio Cuarto RMF 2026); 'casi todos los que tienen RFC' (asalariados <$400k opcional)",
-   "ok_paco": "27 nov 2026 (correo)",
-   "historia_repost": "mié 2 dic 10:30 (Metricool -298333665522987570)"
-  },
-  {
-   "carpeta": "reels/2026-12-06-resico",
-   "tema": "RESICO sube a 5 millones en 2027",
-   "publicacion": "2026-12-06T10:00",
-   "estatus": "programado",
-   "monday_item": "13657299734",
-   "validar": "FPM: DOF 13 nov 2026, vigente 1 ene 2027; tope RESICO PF 3.5→5 millones (113-E/113-H); tasas 1%-2.5% sin cambio; reingreso si año anterior ≤5 millones y al corriente (depende de la causa de salida según algunas fuentes)",
-   "gmail_thread": "1a231de7befc71a7",
-   "ok_paco": "1 dic 2026 (correo)",
-   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=8346116&openWithPostUuid=1432079707437551302",
-   "historia_repost": "dom 6 dic 10:30 (Metricool -3906987977050469548)"
-  },
-  {
-   "carpeta": "reels/2026-12-09-como-pago",
-   "tema": "Lo básico: ¿Cómo pago mis impuestos?",
-   "publicacion": "2026-12-09T10:00",
-   "estatus": "programado",
-   "monday_item": "13633174482",
-   "validar": "FPM: pagos mensuales al día 17 del mes siguiente; anual PF abril / PM marzo; 'lo del mes cuenta en la anual' (en RESICO PF los mensuales son definitivos); recargos, actualización y multas sin montos",
-   "gmail_thread": "1a237072a8eaa8f7",
-   "ok_paco": "2 dic 2026 (correo: \"me encanta\")",
-   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=8346116&openWithPostUuid=-1398946468988501961",
-   "historia_repost": "mié 9 dic 10:30 (Metricool -8401793552198973419)",
-   "v2": {
-    "carpeta": "reels/2026-12-09-como-pago-v2",
-    "estatus": "programado (media del post reemplazada por v2, 7 dic)",
-    "nota": "Rehecho con skill ig-reel (7 dic); si Paco da OK, reemplazar media del post programado por final_hd.mp4 de -v2"
-   },
-   "repost_ig": "2026-12-20T10:00 solo IG (Metricool -369150337435809319), OK Paco 15 dic; falló en IG el 9 dic"
-  },
-  {
-   "carpeta": "reels/2026-12-12-congelar-cuenta",
-   "tema": "Mito o realidad: ¿El SAT te puede congelar la cuenta?",
-   "publicacion": "2026-12-16T10:00",
-   "estatus": "programado",
-   "monday_item": "13657320360",
-   "validar": "FPM: inmovilización por crédito fiscal firme no pagado ni garantizado (CFF 156-Bis); aseguramiento precautorio si no te localizan o no atiendes requerimientos/revisiones (CFF 40 fr. III, 40-A); solo hasta el monto del adeudo; 'un depósito grande por sí solo no es motivo'",
-   "gmail_thread": "1a23c2f3e2ff90c4",
-   "ok_paco": "7 dic 2026 (correo: \"OK A TODO!!!!\")",
-   "historia_repost": "mié 16 dic 10:30 (Metricool -5392836529979634637)",
-   "nota_cambio": "7 dic: Paco aceptó mover este reel al mié 16 para dar el sáb 12 a \"Buzón en 3 pasos\". La historia del sáb 12 10:30 (Metricool 4408558662671417780) pasa al reel del buzón; falta programar la historia de este reel para el mié 16.",
-   "v2": {
-    "carpeta": "reels/2026-12-12-congelar-cuenta-v2",
-    "estatus": "programado (el post del 16 dic usa final_hd.mp4 de -v2)",
-    "nota": "Rehecho con skill ig-reel (7 dic); si Paco da OK, reemplazar media del post programado por final_hd.mp4 de -v2"
-   },
-   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=8346116&openWithPostUuid=3048639378805573418"
-  },
-  {
-   "carpeta": "reels/2026-12-13-fideicomiso",
-   "tema": "Lo básico: ¿Qué es un fideicomiso?",
-   "publicacion": "2026-12-13T10:00",
-   "estatus": "programado",
-   "monday_item": "13633191924",
-   "validar": "FPM: partes fideicomitente/fiduciario ('normalmente un banco')/fideicomisario (LGTOC 381 y ss.); 'no es para dejar de pagar impuestos' (general, sin tratamiento fiscal)",
-   "gmail_thread": "1a24149c24003614",
-   "ok_paco": "4 dic 2026 (chat: \"Autorizados\")",
-   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=8346116&openWithPostUuid=1921726463526060433",
-   "historia_repost": "dom 13 dic 10:30 (Metricool -6807410321156521895)",
-   "v2": {
-    "carpeta": "reels/2026-12-13-fideicomiso-v2",
-    "estatus": "programado (media del post reemplazada por v2, 7 dic)",
-    "nota": "Rehecho con skill ig-reel (7 dic); si Paco da OK, reemplazar media del post programado por final_hd.mp4 de -v2"
-   }
-  },
-  {
-   "carpeta": "reels/2026-12-video-largo-noviembre",
-   "tema": "YouTube: Lo que cambió en noviembre en lo fiscal",
-   "publicacion": "por definir (YouTube, video horizontal)",
-   "estatus": "aprobado",
-   "fase": "borrador (voz generada 8 dic, 3,709 créditos; 3:10 min)",
-   "gmail_thread": "1a250ac586838509",
-   "validar": "FPM/Jorge/José Ángel: RESICO PF 3.5→5M, tasas 1-2.5%; RESICO PM opcional, tope 50M; IVA 7% opcional RESICO (artículo exacto); retención por intereses 0.90→0.68%; regularización (fecha 31 oct vs 31 dic 2027); sin reforma a CFF/IVA/IEPS en 2027; multas del buzón desde 1 ene",
-   "ok_guion": "7 dic 2026 (correo: \"OK\")",
-   "archivos": "largo_hd.mp4 (1080p), largo_ig.mp4 (720p revisión); hacer_largo.py arma el horizontal sin HyperFrames",
-   "capitulos": "0:00 Paquete 2027 · 0:24 RESICO · 0:52 IVA opcional RESICO · 1:13 Retención, recargos y regularización · 1:37 Empresas +50M · 1:56 Lo que NO cambió · 2:34 Pendientes de diciembre · 3:02 Cierre",
-   "creditos": 3709,
-   "ok_paco": "8 dic 2026 (correo: \"OK VIDEO YOUTUBE\")",
-   "pendiente": "Definir fecha/hora en YouTube y validación FPM/Jorge/José Ángel de las cifras"
-  },
-  {
-   "carpeta": "reels/2026-12-salario-minimo",
-   "tema": "Salario mínimo 2027 (tema hot, anuncio 7 dic)",
-   "publicacion": "2026-12-07 18:00",
-   "estatus": "programado",
-   "validar": "FPM/Jorge: no retención de ISR a quien solo gana el mínimo (art. 96 LISR); cifras oficiales pendientes de DOF",
-   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8346116&openWithPostUuid=5778553249931609859",
-   "v2": {
-    "carpeta": "reels/2026-12-salario-minimo-v2",
-    "estatus": "programado (media del post reemplazada por v2, 7 dic)",
-    "nota": "Rehecho con skill ig-reel (7 dic); si Paco da OK, reemplazar media del post programado por final_hd.mp4 de -v2"
-   }
-  },
-  {
-   "carpeta": "reels/2026-12-12-buzon-pasos",
-   "tema": "Lo básico: Cómo activar tu buzón tributario en 3 pasos",
-   "publicacion": "2026-12-12T10:00",
-   "estatus": "programado",
-   "monday_item": "13732646761",
-   "validar": "FPM: confirmar correo (link) y celular (código SMS en Configuración) en 72 h o se cancela; PF e.firma/Contraseña, PM e.firma; multa $3,850-$11,540 desde 1 ene 2027 (CFF 86-C/86-D). Fuente sat.gob.mx/minisitio/BuzonTributario/habilita_actualiza.html",
-   "ok_guion": "7 dic 2026 (chat)",
-   "historia_repost": "sáb 12 dic 10:30 (Metricool 4408558662671417780, ahora con la portada del buzón)",
-   "creditos": 867,
-   "ok_paco": "7 dic 2026 (chat: \"OK\")",
-   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=8346116&openWithPostUuid=3475265819098630974",
-   "v2": {
-    "carpeta": "reels/2026-12-12-buzon-pasos-v2",
-    "estatus": "programado (media del post reemplazada por v2, 7 dic)",
-    "nota": "Rehecho con skill ig-reel (7 dic); si Paco da OK, reemplazar media del post programado por final_hd.mp4 de -v2"
-   }
-  },
-  {
-   "carpeta": "reels/2026-12-14-imss-revision",
-   "tema": "IMSS revisiones electrónicas (reforma Reglamento Interior, DOF 2 dic 2026)",
-   "publicacion": "2026-12-14",
-   "estatus": "programado",
-   "validar": "FPM/Jorge: 'adeudos firmes / inmovilizar cuentas' (supuestos del CFF)",
-   "creditos": 671,
-   "programado": "2026-12-14T13:00",
-   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8346116&openWithPostUuid=-4905007267128654201",
-   "repost_historia": "2026-12-14T13:30 (IG+FB)",
-   "ok_paco": "9 dic 2026 en chat"
-  },
-  {
-   "carpeta": "reels/2026-12-19-buzon-faltan",
-   "tema": "Buzón: faltan 12 días (cuenta regresiva)",
-   "publicacion": "2026-12-19T10:00",
-   "estatus": "programado",
-   "creditos": 286,
-   "validar": "Cifras ya validadas en reels 2 y 12 dic (multa $3,850-$11,540 desde 1 ene 2027; confirmar correo y celular)",
-   "ok_paco": "15 dic 2026 en chat",
-   "programado": "2026-12-19T10:00",
-   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8346116&openWithPostUuid=-1477951788912654147",
-   "repost_historia": "2026-12-19T10:30 (IG+FB)"
-  },
-  {
-   "carpeta": "reels/2026-12-20-regimenes",
-   "tema": "Lo básico: Regímenes fiscales explicados fácil",
-   "publicacion": "2026-12-20T13:00",
-   "estatus": "programado",
-   "monday_item": "13633176865",
-   "creditos": 376,
-   "validar": "FPM: RESICO 'tasa baja, pero casi sin deducciones'; 'puedes tener dos a la vez: sueldo y negocio'; 'si estás en el equivocado puedes pagar de más'. Sin montos de topes.",
-   "gmail_thread": "1a284400970eae55",
-   "ok_paco": "17 dic 2026 en chat (\"Autorizado\")",
-   "programado": "2026-12-20T13:00",
-   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8346116&openWithPostUuid=-842949428337097933",
-   "repost_historia": "2026-12-20T13:30 (IG+FB, Metricool 7802712854678684193)"
-  },
-  {
-   "carpeta": "reels/2026-12-23-heredar-empresa",
-   "tema": "Cada nivel de empresario: ¿quién hereda tu empresa?",
-   "publicacion": "2026-12-23T10:00",
-   "estatus": "programado",
-   "monday_item": "13633191925",
-   "gmail_thread": "1a2896d9d43bf2ff",
-   "creditos": 381,
-   "validar": "FPM (o Alberto/Fer, es tema legal): 'sin testamento, la ley decide quién hereda' (sucesión legítima); 'el protocolo familiar no sustituye al testamento, van juntos'; 'el testamento dice quién hereda, falta decidir quién dirige'",
-   "historia_repost": "2026-12-23T10:30 (IG+FB, Metricool 4235451647874714641)",
-   "ok_paco": "18 dic 2026 (correo: \"ok\")",
-   "programado": "2026-12-23T10:00",
-   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8346116&openWithPostUuid=9071819287663166861",
-   "ig_url": "https://www.instagram.com/reel/DhTA2IQhzxx/",
-   "publicado": "2026-12-23 (Monday: Publicado + link IG, 24 dic)"
-  },
-  {
-   "carpeta": "reels/2026-12-27-revisa-facturas",
-   "tema": "TEMA HOT: Revisa tus facturas antes de que cierre el año",
-   "publicacion": "2026-12-30T10:00",
-   "estatus": "programado",
-   "monday_item": "13861320349",
-   "gmail_thread": "1a2bccdb6826a538",
-   "creditos": 373,
-   "validar": "FPM/Jorge/José Ángel: plazo de cancelación = mes de la anual del ejercicio en que se emitió (CFF 29-A; 'antes del 31' es buena práctica); motivo 01 + CFDI sustituto (relación 04); aceptación del receptor salvo excepciones (3 días hábiles); 'a lo mejor no te sirve para deducir'. Fuente: sat.gob.mx/minisitio/Factura/documentos/Esquema_de_cancelacion_de_CFDI_2026.pdf",
-   "propuesta": "mié 30 dic 10:00 (IG, TikTok, YouTube, FB) + historia repost 10:30",
-   "historial": "dom 27 dic: sin OK, no se publicó (pasó a cambios); 28 dic re-propuesto para mié 30 en lugar de '5 propósitos'",
-   "gmail_thread_anterior": "1a2a31f58fc77e04",
-   "ok_paco": "28 dic 2026 en chat (\"Aprobado todo!!\")",
-   "programado": "2026-12-30T10:00",
-   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8346116&openWithPostUuid=-33481681776588150",
-   "historia_repost": "2026-12-30T10:30 (IG+FB, Metricool -5442399932077029331)",
-   "ig_url": "https://www.instagram.com/reel/DhlDGIiTmAz/",
-   "publicado": "2026-12-30 (Monday: Publicado + link IG, 31 dic)"
-  },
-  {
-   "carpeta": "reels/2027-01-04-buzon-ya-paso",
-   "tema": "TEMA HOT · Buzón: ya pasó el 31 y no lo activaste (la multa se movió a 2028)",
-   "publicacion": "2027-01-04T10:00",
-   "estatus": "en_revision",
-   "monday_item": "13849856073",
-   "creditos": 667,
-   "validar": "FPM/Jorge/José Ángel: RMF 2027 (DOF 29 dic 2026) mueve la multa del buzón al 1 ene 2028 (transitorio Quinto según prensa); la obligación sigue; multa 2027 actualizada $4,340-$13,010 (Anexo 5) — en video 'hasta 13 mil pesos'; 'si no lo tienes, ni te enteras' (CFF 17-K, estrados); 72 h para confirmar correo y celular",
-   "propuesta": "lun 4 ene 10:00 (IG, TikTok, YouTube short, FB) + historia repost 10:30 (historias/2027-01-04-repost-buzon-ya-paso)",
-   "nota": "Primera versión (multa desde 1 ene 2027) descartada antes de enviarla: la RMF 2027 movió la multa a 2028. 333 créditos de esa voz perdidos.",
-   "gmail_thread": "1a2cc5a5fd7dc072"
-  }
- ],
- "temas_validados": {
-  "posada de la empresa": "deducible (FPM)",
-  "regalos a clientes": "deducibles si se otorgan de manera general (FPM)"
- },
- "notas": [
-  "No poner montos de topes de colegiaturas: que nos pregunten (FPM).",
-  "Factura puede estar a nombre del cónyuge, ascendientes o descendientes (FPM).",
-  "Decir 'regresar o disminuir tu impuesto' (FPM).",
-  "Sáb 5 dic 13:00 ya ocupado en Metricool por '¿Se acaba el efectivo?' (clip de plática, programado fuera de este flujo).",
-  "Historias de cumpleaños Alejandro (5 dic) e Ivette (7 dic) armadas en historias/; el OK del 1 dic fue solo del reel RESICO, falta 'OK historias' (re-pedido 2 dic); faltan sus Instagram.",
-  "historias/repost.py arma la historia 'Nuevo reel' (portada + texto); se programa 30 min después de cada reel con el OK del reel.",
-  "3 dic: '¿El SAT te puede congelar la cuenta?' se movió del dom 13 al sáb 12 dic; el dom 13 queda para 'Lo básico: ¿Qué es un fideicomiso?'. '¿Qué es el RFC?' (tenía 6 dic) quedó desplazado por RESICO: reprogramar.",
-  "Serie 'Mito o realidad': color de banda por definir en la guía; se usó azul marino #1B2440 en la portada.",
-  "4 dic: 'Fideicomiso' (dom 13) en revisión. Sin respuesta de Paco a 'Congelar la cuenta' ni a 'OK historias' (Alejandro sáb 5 se pierde si no contesta hoy).",
-  "7 dic: sin respuestas de Paco por correo. Se mandaron 3 correos: recordatorio de Congelar (en su hilo), historias de la semana (encuestas posada y regalos, faltan 7 días para el pago del 17) y guion del video largo de noviembre. Temas hot nuevos en el banco: IVA 7% RESICO, aguinaldo exento, programa de regularización 2027. Generador nuevo: historias/encuesta.py (pregunta/respuesta/faltan). Siguiente reel a preparar: mié 16 dic (en Monday hay 2 con esa fecha: 'Cómo pagarte un sueldo' y 'Facturera'); el lun 14 se elige uno.",
-  "8 dic: Paco contestó \"OK A TODO!!!!\" en el hilo de Congelar y \"OK\" al guion del video largo. Congelar (v2) programado mié 16 10:00 + historia 10:30. Historias de la semana: el intento de programarlas con ese OK quedó a medias (la pregunta de la posada no se pudo crear), así que las 4 creadas se pasaron a borrador en Metricool y se pidió \"OK historias\" explícito. Si llega el OK: crear posada-1 (mié 9 13:00) y quitar draft a las otras 4. Video largo: voz + borrador horizontal hechos; falta OK del borrador para programar en YouTube (youtubeData type video, capítulos en la descripción).",
-  "8 dic (tarde): Paco dio \"OK historias\" y \"OK video YouTube\" por correo. Las 5 historias del 9 al 11 dic quedaron programadas. El video largo está aprobado y le falta fecha.",
-  "9 dic: corrida sin novedades (sin respuestas de Paco, 9/12/13/16 dic programados). Siguiente reel: sáb 19 dic, preparar el jue 17. Sin correo.",
-  "10 dic: corrida sin novedades (sin respuestas de Paco; 12/13/14/16 dic programados). Siguientes: sáb 19 (carrusel boletín en Monday, sin reel asignado) y dom 20 ('Lo básico: Regímenes fiscales'); preparar el jue 17. Video largo sigue sin fecha. Sin correo.",
-  "11 dic: corrida sin novedades (sin respuestas de Paco; 12/13/14/16 dic programados). Siguientes: sáb 19 y dom 20, preparar el jue 17. Video largo sigue sin fecha. Sin correo.",
-  "14 dic: sin respuestas de Paco. Historias de la semana (encuestas hipoteca 15 y multas 17, falta 1 día pago y faltan 15 buzón el 16) enviadas para OK; si llega OK después de una fecha, saltar esa pieza. 3 temas hot al banco (vacaciones SAT, simulador anual PM, revisar facturas). Siguientes reels: sáb 19 y dom 20, preparar el jue 17. Video largo sigue sin fecha.",
-  "15 dic: corrida sin novedades (sin respuesta de Paco a historias de la semana; la encuesta hipoteca de hoy 13:00 se salta si el OK llega tarde). 16 dic programado; siguientes sáb 19 y dom 20, preparar el jue 17. Sin correo.",
-  "16 dic: corrida sin novedades (sin respuestas de Paco; hoy salen Congelar 10:00 + historia 10:30 y LinkedIn 8:00; sáb 19 programado). Mañana jue 17 preparar dom 20 ('Lo básico: Regímenes fiscales' en Monday). Ojo: el dom 20 10:00 ya tiene el repost solo-IG de '¿Cómo pago?' (Metricool 469810904): proponer el reel nuevo a otra hora (p. ej. 13:00). Mié 23 ('Cada nivel de empresario... heredarla') se prepara el lun 21. Video largo sigue sin fecha. Sin correo.",
-  "17 dic: sin respuestas de Paco. Reel 'Lo básico: Regímenes fiscales' (dom 20, 13:00 propuesto) producido (36 s, 376 créditos) y enviado a revisión. Siguiente: mié 23 ('Cada nivel de empresario... heredarla') se prepara el lun 21. Video largo sigue sin fecha.",
-  "17 dic: Paco autorizó en chat 'Regímenes fiscales'. Programado dom 20 13:00 (IG, TikTok, YouTube, FB) + historia repost 13:30.",
-  "18 dic: el OK de Paco a 'Regímenes' por correo (17 dic 9:43) llegó cuando ya estaba programado; nada que hacer. Sáb 19 y dom 20 confirmados en Metricool (PENDING). Reel 'Cada nivel: ¿quién hereda tu empresa?' (mié 23, 10:00 propuesto) producido (38 s, 381 créditos) y enviado a revisión. Siguiente: dom 27 (sin tema asignado en Monday; sáb 26 es el carrusel Calendario fiscal enero). Mié 30 '5 propósitos' choca con Social Label: cambiar tema. Video largo sigue sin fecha. Render 4K tarda ~10 min: correr build.sh en segundo plano.",
-  "21 dic: Paco dio OK por correo (18 dic) a 'Heredar'; programado mié 23 10:00 (IG, TikTok, YouTube, FB) + historia 10:30. Historias de la semana (encuesta lentes mar 22, faltan 7 buzón y encuesta cena jue 24) enviadas para OK. Tema hot al banco: Miscelánea Fiscal 2027. Siguiente reel: dom 27 (sin tema en Monday), preparar el jue 24. Mié 30 '5 propósitos' choca con Social Label: cambiar tema. Video largo sigue sin fecha.",
-  "22 dic: Paco dio \"ok\" (21 dic) a las historias de la semana; las 5 quedaron programadas en Metricool (IG+FB STORY, autoPublish true): mar 22 13:00/13:01, jue 24 9:00, 13:00/13:01. Monday Diciembre al día. Siguiente reel: dom 27 (sin tema en Monday), preparar el jue 24. Mié 30 '5 propósitos' choca con Social Label: proponer otro tema. Video largo sigue sin fecha. Sin correo (confirmación va en el correo del jueves).",
-  "23 dic: sin respuestas nuevas de Paco. 'Heredar' sale hoy 10:00 (marcar Publicado + link IG en la siguiente corrida). Reel 'Revisa tus facturas' (dom 27, 10:00 propuesto) producido (35 s, 373 créditos) y enviado a revisión hoy en vez del jue 24 por las fiestas; tema tomado del banco (item 13784228813, marcado ya producido). Siguiente: mié 30 ('5 propósitos' choca con Social Label: proponer otro tema; preparar el lun 28). Video largo sigue sin fecha.",
-  "24 dic: corrida sin novedades (sin respuesta de Paco a 'Revisa tus facturas', dom 27). 'Heredar' publicado el 23: Monday Publicado + link IG. Siguiente: mié 30 ('5 propósitos' choca con Social Label: proponer otro tema; preparar el lun 28). Si Paco no contesta antes del dom 27 10:00, 'Revisa tus facturas' pasa a cambios ('sin OK, no se publicó'). Video largo sigue sin fecha. Sin correo.",
-  "25 dic: corrida sin novedades (sin respuesta de Paco a 'Revisa tus facturas', dom 27). Siguiente: mié 30 ('5 propósitos' choca con Social Label: proponer otro tema; preparar el lun 28). Si no hay OK antes del dom 27 10:00, 'Revisa tus facturas' pasa a cambios ('sin OK, no se publicó'). Video largo sigue sin fecha. Sin correo.",
-  "28 dic: sin respuesta de Paco; 'Revisa tus facturas' no salió el dom 27 (sin OK). Se re-propuso para el mié 30 10:00 en lugar de '5 propósitos' (Monday: Cancelado, choca con Social Label); 0 créditos. Historias 29 dic–3 ene armadas (encuestas gimnasio y colegiaturas, falta 1 buzón, faltan 15 pago del 18 ene, repost) y enviadas en el mismo correo (hilo 1a2bccdb6826a538; pide 'OK reel' / 'OK historias' / 'OK a todo'). Búsqueda semanal: SAT días inhábiles 18 dic–4 ene (Quinta RMF 2026, DOF 17 dic) ya está en el banco ('Vacaciones del SAT'); buzón sin nueva prórroga (multa desde 1 ene 2027). Carrusel 'Calendario fiscal de enero' (sáb 26) sin estatus en Monday: se preguntó a Paco. Siguiente: sáb 2 ene 'Buzón: ya pasó el 31...' (Monday, grupo Enero), preparar el jue 31. Video largo sigue sin fecha; el lun 4 ene toca el video largo de diciembre.",
-  "28 dic (tarde, chat): Paco dijo \"Aprobado todo!!\" desde la página de revisión. Programados en Metricool: reel 'Revisa tus facturas' mié 30 10:00 (IG, TikTok, YouTube short, FB) y las 7 historias del 29 dic al 3 ene (IG+FB STORY, autoPublish true). Falta marcar Publicado + link IG en Monday cuando salga el reel.",
-  "29 dic: corrida sin novedades. Paco contestó por correo \"Ok a todo\" (28 dic 23:15) cuando 'Revisa tus facturas' y las 7 historias ya estaban programadas desde el chat; nada que hacer. Carrusel 'Calendario fiscal de enero' (sáb 26) sigue sin respuesta. Siguiente: 'Buzón: ya pasó el 31...' (Monday 2 ene, sábado; desde enero el calendario es lun–vie: proponerlo el jue 31 con la opción de moverlo al lun 4 o mar 5). Lun 4 ene: video largo de diciembre. Sin correo. 0 créditos.",
-  "30 dic: corrida sin novedades (sin respuestas nuevas de Paco). Hoy sale 'Revisa tus facturas' 10:00 + historia 10:30: marcar Publicado + link IG en Monday en la siguiente corrida. Vie 1 ene sin pieza en Monday (feriado). Mañana jue 31: preparar 'Buzón: ya pasó el 31...' (Monday sáb 2 ene; proponerlo con opción de moverlo al lun 4 o mar 5). Lun 4 ene: video largo de diciembre y búsqueda semanal. Carrusel 'Calendario fiscal de enero' (sáb 26) sigue sin respuesta. Sin correo. 0 créditos.",
-  "31 dic: sin respuestas nuevas de Paco. 'Revisa tus facturas' publicado el 30 (Monday Publicado + link IG). TEMA HOT: la RMF 2027 (DOF 29 dic) movió la multa del buzón al 1 ene 2028 y la actualizó a $4,340-$13,010; los reels del 2, 12 y 19 dic y la historia 'falta 1 buzón' decían 'multa desde el 1 ene 2027' (se le preguntó a Paco si fijar un comentario de actualización). Reel 'Buzón: ya pasó el 31' rehecho con ese giro (31 s, 667 créditos incl. una voz descartada) y enviado a revisión para lun 4 ene 10:00. Lun 4 ene: video largo de diciembre, búsqueda semanal e historias de la semana; siguiente reel mié 6 'Cuotas IMSS 2027' (preparar el lun 4). Carrusel 'Calendario fiscal de enero' (sáb 26) sigue sin respuesta."
- ],
- "pagina_revision": "https://claude.ai/artifact/NGs2x37B5bktUeZrf3ZGTz",
- "historias_semana": {
-  "semana": "2026-12-28",
-  "estatus": "programado",
-  "gmail_thread": "1a2bccdb6826a538",
-  "piezas": [
-   {
-    "carpeta": "historias/2026-12-29-encuesta-gimnasio-1",
-    "publicacion": "2026-12-29T13:00"
-   },
-   {
-    "carpeta": "historias/2026-12-29-encuesta-gimnasio-2",
-    "publicacion": "2026-12-29T13:01"
-   },
-   {
-    "carpeta": "historias/2026-12-30-faltan-1-buzon",
-    "publicacion": "2026-12-30T09:00"
-   },
-   {
-    "carpeta": "historias/2026-12-30-repost-revisa-facturas",
-    "publicacion": "2026-12-30T10:30",
-    "nota": "va con el OK del reel"
-   },
-   {
-    "carpeta": "historias/2027-01-02-encuesta-colegiaturas-1",
-    "publicacion": "2027-01-02T13:00"
-   },
-   {
-    "carpeta": "historias/2027-01-02-encuesta-colegiaturas-2",
-    "publicacion": "2027-01-02T13:01"
-   },
-   {
-    "carpeta": "historias/2027-01-03-faltan-15-pago",
-    "publicacion": "2027-01-03T09:00"
-   }
+  "reels": [
+    {
+      "carpeta": "reels/2026-12-02-es-deducible",
+      "tema": "¿Es deducible o no?",
+      "publicacion": "2026-11-27T18:00",
+      "estatus": "programado",
+      "metricool_url": "https://app.metricool.com/planner/calendar?blogId=8346116&openWithPostUuid=-2861407308338478438",
+      "validado": "FPM 26 nov 2026"
+    },
+    {
+      "carpeta": "reels/2026-11-29-efirma",
+      "tema": "¿e.firma o FIEL?",
+      "publicacion": "2026-11-29T18:00",
+      "estatus": "programado",
+      "metricool_url": "https://app.metricool.com/planner/calendar?blogId=8346116&openWithPostUuid=6195601562196593845",
+      "validado": "FPM 26 nov 2026"
+    },
+    {
+      "carpeta": "reels/2026-12-02-buzon",
+      "tema": "Buzón tributario: actívalo antes del 31 de diciembre",
+      "publicacion": "2026-12-02T10:00",
+      "estatus": "programado",
+      "monday_item": "13657324191",
+      "gmail_thread": "1a21d3fc577430b1",
+      "metricool_url": "https://app.metricool.com/planner/calendar?blogId=8346116&openWithPostUuid=-1139969622121167107",
+      "validar": "FPM: multa $3,850-$11,540 desde 1 ene 2027 (CFF 86-C/86-D, transitorio Cuarto RMF 2026); 'casi todos los que tienen RFC' (asalariados <$400k opcional)",
+      "ok_paco": "27 nov 2026 (correo)",
+      "historia_repost": "mié 2 dic 10:30 (Metricool -298333665522987570)"
+    },
+    {
+      "carpeta": "reels/2026-12-06-resico",
+      "tema": "RESICO sube a 5 millones en 2027",
+      "publicacion": "2026-12-06T10:00",
+      "estatus": "programado",
+      "monday_item": "13657299734",
+      "validar": "FPM: DOF 13 nov 2026, vigente 1 ene 2027; tope RESICO PF 3.5→5 millones (113-E/113-H); tasas 1%-2.5% sin cambio; reingreso si año anterior ≤5 millones y al corriente (depende de la causa de salida según algunas fuentes)",
+      "gmail_thread": "1a231de7befc71a7",
+      "ok_paco": "1 dic 2026 (correo)",
+      "metricool_url": "https://app.metricool.com/planner/calendar?blogId=8346116&openWithPostUuid=1432079707437551302",
+      "historia_repost": "dom 6 dic 10:30 (Metricool -3906987977050469548)"
+    },
+    {
+      "carpeta": "reels/2026-12-09-como-pago",
+      "tema": "Lo básico: ¿Cómo pago mis impuestos?",
+      "publicacion": "2026-12-09T10:00",
+      "estatus": "programado",
+      "monday_item": "13633174482",
+      "validar": "FPM: pagos mensuales al día 17 del mes siguiente; anual PF abril / PM marzo; 'lo del mes cuenta en la anual' (en RESICO PF los mensuales son definitivos); recargos, actualización y multas sin montos",
+      "gmail_thread": "1a237072a8eaa8f7",
+      "ok_paco": "2 dic 2026 (correo: \"me encanta\")",
+      "metricool_url": "https://app.metricool.com/planner/calendar?blogId=8346116&openWithPostUuid=-1398946468988501961",
+      "historia_repost": "mié 9 dic 10:30 (Metricool -8401793552198973419)",
+      "v2": {
+        "carpeta": "reels/2026-12-09-como-pago-v2",
+        "estatus": "programado (media del post reemplazada por v2, 7 dic)",
+        "nota": "Rehecho con skill ig-reel (7 dic); si Paco da OK, reemplazar media del post programado por final_hd.mp4 de -v2"
+      },
+      "repost_ig": "2026-12-20T10:00 solo IG (Metricool -369150337435809319), OK Paco 15 dic; falló en IG el 9 dic"
+    },
+    {
+      "carpeta": "reels/2026-12-12-congelar-cuenta",
+      "tema": "Mito o realidad: ¿El SAT te puede congelar la cuenta?",
+      "publicacion": "2026-12-16T10:00",
+      "estatus": "programado",
+      "monday_item": "13657320360",
+      "validar": "FPM: inmovilización por crédito fiscal firme no pagado ni garantizado (CFF 156-Bis); aseguramiento precautorio si no te localizan o no atiendes requerimientos/revisiones (CFF 40 fr. III, 40-A); solo hasta el monto del adeudo; 'un depósito grande por sí solo no es motivo'",
+      "gmail_thread": "1a23c2f3e2ff90c4",
+      "ok_paco": "7 dic 2026 (correo: \"OK A TODO!!!!\")",
+      "historia_repost": "mié 16 dic 10:30 (Metricool -5392836529979634637)",
+      "nota_cambio": "7 dic: Paco aceptó mover este reel al mié 16 para dar el sáb 12 a \"Buzón en 3 pasos\". La historia del sáb 12 10:30 (Metricool 4408558662671417780) pasa al reel del buzón; falta programar la historia de este reel para el mié 16.",
+      "v2": {
+        "carpeta": "reels/2026-12-12-congelar-cuenta-v2",
+        "estatus": "programado (el post del 16 dic usa final_hd.mp4 de -v2)",
+        "nota": "Rehecho con skill ig-reel (7 dic); si Paco da OK, reemplazar media del post programado por final_hd.mp4 de -v2"
+      },
+      "metricool_url": "https://app.metricool.com/planner/calendar?blogId=8346116&openWithPostUuid=3048639378805573418"
+    },
+    {
+      "carpeta": "reels/2026-12-13-fideicomiso",
+      "tema": "Lo básico: ¿Qué es un fideicomiso?",
+      "publicacion": "2026-12-13T10:00",
+      "estatus": "programado",
+      "monday_item": "13633191924",
+      "validar": "FPM: partes fideicomitente/fiduciario ('normalmente un banco')/fideicomisario (LGTOC 381 y ss.); 'no es para dejar de pagar impuestos' (general, sin tratamiento fiscal)",
+      "gmail_thread": "1a24149c24003614",
+      "ok_paco": "4 dic 2026 (chat: \"Autorizados\")",
+      "metricool_url": "https://app.metricool.com/planner/calendar?blogId=8346116&openWithPostUuid=1921726463526060433",
+      "historia_repost": "dom 13 dic 10:30 (Metricool -6807410321156521895)",
+      "v2": {
+        "carpeta": "reels/2026-12-13-fideicomiso-v2",
+        "estatus": "programado (media del post reemplazada por v2, 7 dic)",
+        "nota": "Rehecho con skill ig-reel (7 dic); si Paco da OK, reemplazar media del post programado por final_hd.mp4 de -v2"
+      }
+    },
+    {
+      "carpeta": "reels/2026-12-video-largo-noviembre",
+      "tema": "YouTube: Lo que cambió en noviembre en lo fiscal",
+      "publicacion": "por definir (YouTube, video horizontal)",
+      "estatus": "aprobado",
+      "fase": "borrador (voz generada 8 dic, 3,709 créditos; 3:10 min)",
+      "gmail_thread": "1a250ac586838509",
+      "validar": "FPM/Jorge/José Ángel: RESICO PF 3.5→5M, tasas 1-2.5%; RESICO PM opcional, tope 50M; IVA 7% opcional RESICO (artículo exacto); retención por intereses 0.90→0.68%; regularización (fecha 31 oct vs 31 dic 2027); sin reforma a CFF/IVA/IEPS en 2027; multas del buzón desde 1 ene",
+      "ok_guion": "7 dic 2026 (correo: \"OK\")",
+      "archivos": "largo_hd.mp4 (1080p), largo_ig.mp4 (720p revisión); hacer_largo.py arma el horizontal sin HyperFrames",
+      "capitulos": "0:00 Paquete 2027 · 0:24 RESICO · 0:52 IVA opcional RESICO · 1:13 Retención, recargos y regularización · 1:37 Empresas +50M · 1:56 Lo que NO cambió · 2:34 Pendientes de diciembre · 3:02 Cierre",
+      "creditos": 3709,
+      "ok_paco": "8 dic 2026 (correo: \"OK VIDEO YOUTUBE\")",
+      "pendiente": "Definir fecha/hora en YouTube y validación FPM/Jorge/José Ángel de las cifras"
+    },
+    {
+      "carpeta": "reels/2026-12-salario-minimo",
+      "tema": "Salario mínimo 2027 (tema hot, anuncio 7 dic)",
+      "publicacion": "2026-12-07 18:00",
+      "estatus": "programado",
+      "validar": "FPM/Jorge: no retención de ISR a quien solo gana el mínimo (art. 96 LISR); cifras oficiales pendientes de DOF",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8346116&openWithPostUuid=5778553249931609859",
+      "v2": {
+        "carpeta": "reels/2026-12-salario-minimo-v2",
+        "estatus": "programado (media del post reemplazada por v2, 7 dic)",
+        "nota": "Rehecho con skill ig-reel (7 dic); si Paco da OK, reemplazar media del post programado por final_hd.mp4 de -v2"
+      }
+    },
+    {
+      "carpeta": "reels/2026-12-12-buzon-pasos",
+      "tema": "Lo básico: Cómo activar tu buzón tributario en 3 pasos",
+      "publicacion": "2026-12-12T10:00",
+      "estatus": "programado",
+      "monday_item": "13732646761",
+      "validar": "FPM: confirmar correo (link) y celular (código SMS en Configuración) en 72 h o se cancela; PF e.firma/Contraseña, PM e.firma; multa $3,850-$11,540 desde 1 ene 2027 (CFF 86-C/86-D). Fuente sat.gob.mx/minisitio/BuzonTributario/habilita_actualiza.html",
+      "ok_guion": "7 dic 2026 (chat)",
+      "historia_repost": "sáb 12 dic 10:30 (Metricool 4408558662671417780, ahora con la portada del buzón)",
+      "creditos": 867,
+      "ok_paco": "7 dic 2026 (chat: \"OK\")",
+      "metricool_url": "https://app.metricool.com/planner/calendar?blogId=8346116&openWithPostUuid=3475265819098630974",
+      "v2": {
+        "carpeta": "reels/2026-12-12-buzon-pasos-v2",
+        "estatus": "programado (media del post reemplazada por v2, 7 dic)",
+        "nota": "Rehecho con skill ig-reel (7 dic); si Paco da OK, reemplazar media del post programado por final_hd.mp4 de -v2"
+      }
+    },
+    {
+      "carpeta": "reels/2026-12-14-imss-revision",
+      "tema": "IMSS revisiones electrónicas (reforma Reglamento Interior, DOF 2 dic 2026)",
+      "publicacion": "2026-12-14",
+      "estatus": "programado",
+      "validar": "FPM/Jorge: 'adeudos firmes / inmovilizar cuentas' (supuestos del CFF)",
+      "creditos": 671,
+      "programado": "2026-12-14T13:00",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8346116&openWithPostUuid=-4905007267128654201",
+      "repost_historia": "2026-12-14T13:30 (IG+FB)",
+      "ok_paco": "9 dic 2026 en chat"
+    },
+    {
+      "carpeta": "reels/2026-12-19-buzon-faltan",
+      "tema": "Buzón: faltan 12 días (cuenta regresiva)",
+      "publicacion": "2026-12-19T10:00",
+      "estatus": "programado",
+      "creditos": 286,
+      "validar": "Cifras ya validadas en reels 2 y 12 dic (multa $3,850-$11,540 desde 1 ene 2027; confirmar correo y celular)",
+      "ok_paco": "15 dic 2026 en chat",
+      "programado": "2026-12-19T10:00",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8346116&openWithPostUuid=-1477951788912654147",
+      "repost_historia": "2026-12-19T10:30 (IG+FB)"
+    },
+    {
+      "carpeta": "reels/2026-12-20-regimenes",
+      "tema": "Lo básico: Regímenes fiscales explicados fácil",
+      "publicacion": "2026-12-20T13:00",
+      "estatus": "programado",
+      "monday_item": "13633176865",
+      "creditos": 376,
+      "validar": "FPM: RESICO 'tasa baja, pero casi sin deducciones'; 'puedes tener dos a la vez: sueldo y negocio'; 'si estás en el equivocado puedes pagar de más'. Sin montos de topes.",
+      "gmail_thread": "1a284400970eae55",
+      "ok_paco": "17 dic 2026 en chat (\"Autorizado\")",
+      "programado": "2026-12-20T13:00",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8346116&openWithPostUuid=-842949428337097933",
+      "repost_historia": "2026-12-20T13:30 (IG+FB, Metricool 7802712854678684193)"
+    },
+    {
+      "carpeta": "reels/2026-12-23-heredar-empresa",
+      "tema": "Cada nivel de empresario: ¿quién hereda tu empresa?",
+      "publicacion": "2026-12-23T10:00",
+      "estatus": "programado",
+      "monday_item": "13633191925",
+      "gmail_thread": "1a2896d9d43bf2ff",
+      "creditos": 381,
+      "validar": "FPM (o Alberto/Fer, es tema legal): 'sin testamento, la ley decide quién hereda' (sucesión legítima); 'el protocolo familiar no sustituye al testamento, van juntos'; 'el testamento dice quién hereda, falta decidir quién dirige'",
+      "historia_repost": "2026-12-23T10:30 (IG+FB, Metricool 4235451647874714641)",
+      "ok_paco": "18 dic 2026 (correo: \"ok\")",
+      "programado": "2026-12-23T10:00",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8346116&openWithPostUuid=9071819287663166861",
+      "ig_url": "https://www.instagram.com/reel/DhTA2IQhzxx/",
+      "publicado": "2026-12-23 (Monday: Publicado + link IG, 24 dic)"
+    },
+    {
+      "carpeta": "reels/2026-12-27-revisa-facturas",
+      "tema": "TEMA HOT: Revisa tus facturas antes de que cierre el año",
+      "publicacion": "2026-12-30T10:00",
+      "estatus": "programado",
+      "monday_item": "13861320349",
+      "gmail_thread": "1a2bccdb6826a538",
+      "creditos": 373,
+      "validar": "FPM/Jorge/José Ángel: plazo de cancelación = mes de la anual del ejercicio en que se emitió (CFF 29-A; 'antes del 31' es buena práctica); motivo 01 + CFDI sustituto (relación 04); aceptación del receptor salvo excepciones (3 días hábiles); 'a lo mejor no te sirve para deducir'. Fuente: sat.gob.mx/minisitio/Factura/documentos/Esquema_de_cancelacion_de_CFDI_2026.pdf",
+      "propuesta": "mié 30 dic 10:00 (IG, TikTok, YouTube, FB) + historia repost 10:30",
+      "historial": "dom 27 dic: sin OK, no se publicó (pasó a cambios); 28 dic re-propuesto para mié 30 en lugar de '5 propósitos'",
+      "gmail_thread_anterior": "1a2a31f58fc77e04",
+      "ok_paco": "28 dic 2026 en chat (\"Aprobado todo!!\")",
+      "programado": "2026-12-30T10:00",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8346116&openWithPostUuid=-33481681776588150",
+      "historia_repost": "2026-12-30T10:30 (IG+FB, Metricool -5442399932077029331)",
+      "ig_url": "https://www.instagram.com/reel/DhlDGIiTmAz/",
+      "publicado": "2026-12-30 (Monday: Publicado + link IG, 31 dic)"
+    },
+    {
+      "carpeta": "reels/2027-01-04-buzon-ya-paso",
+      "tema": "TEMA HOT · Buzón: ya pasó el 31 y no lo activaste (la multa se movió a 2028)",
+      "publicacion": "2027-01-04T10:00",
+      "estatus": "en_revision",
+      "monday_item": "13849856073",
+      "creditos": 667,
+      "validar": "FPM/Jorge/José Ángel: RMF 2027 (DOF 29 dic 2026) mueve la multa del buzón al 1 ene 2028 (transitorio Quinto según prensa); la obligación sigue; multa 2027 actualizada $4,340-$13,010 (Anexo 5) — en video 'hasta 13 mil pesos'; 'si no lo tienes, ni te enteras' (CFF 17-K, estrados); 72 h para confirmar correo y celular",
+      "propuesta": "lun 4 ene 10:00 (IG, TikTok, YouTube short, FB) + historia repost 10:30 (historias/2027-01-04-repost-buzon-ya-paso)",
+      "nota": "Primera versión (multa desde 1 ene 2027) descartada antes de enviarla: la RMF 2027 movió la multa a 2028. 333 créditos de esa voz perdidos.",
+      "gmail_thread": "1a2cc5a5fd7dc072"
+    }
   ],
-  "validar": "FPM: gimnasio NO (no es deducción personal); colegiaturas SÍ (preescolar a bachillerato, tope por nivel sin monto, CURP del alumno, inscripción no); pago de diciembre se recorre al lun 18 ene (17 es domingo, CFF 12)",
-  "nota": "Programar IG+FB STORY autoPublish true con 'OK historias' u 'OK a todo'; saltar piezas cuya hora ya pasó. Hito 'faltan 3' del buzón (28 dic) no se alcanzó por falta de OK.",
-  "ok_paco": "28 dic 2026 en chat (\"Aprobado todo!!\")",
-  "metricool": {
-   "gimnasio-1": "7556094567534972882",
-   "gimnasio-2": "-5429892248287624679",
-   "faltan-1-buzon": "8905152295784890747",
-   "repost-revisa-facturas": "-5442399932077029331",
-   "colegiaturas-1": "5140402215558205248",
-   "colegiaturas-2": "8275188278869772257",
-   "faltan-15-pago": "4652386876111537484"
-  }
- },
- "social_label_dic": {
-  "fuente": "PDF \"FRAPE diciembre\" de Social Label (Paco, 8 dic). Sin fechas; se asumió semana 1 = 7 dic. Lun/jue posts, mar/vie reels.",
-  "temas": [
-   "presupuesto de enero",
-   "planeación fiscal / calendario fiscal",
-   "resultados del año",
-   "aguinaldo (reel y carrusel antes del 20)",
-   "contrataciones",
-   "herramientas digitales / plataformas",
-   "comercio exterior",
-   "propósitos → plan de trabajo"
+  "temas_validados": {
+    "posada de la empresa": "deducible (FPM)",
+    "regalos a clientes": "deducibles si se otorgan de manera general (FPM)"
+  },
+  "notas": [
+    "No poner montos de topes de colegiaturas: que nos pregunten (FPM).",
+    "Factura puede estar a nombre del cónyuge, ascendientes o descendientes (FPM).",
+    "Decir 'regresar o disminuir tu impuesto' (FPM).",
+    "Sáb 5 dic 13:00 ya ocupado en Metricool por '¿Se acaba el efectivo?' (clip de plática, programado fuera de este flujo).",
+    "Historias de cumpleaños Alejandro (5 dic) e Ivette (7 dic) armadas en historias/; el OK del 1 dic fue solo del reel RESICO, falta 'OK historias' (re-pedido 2 dic); faltan sus Instagram.",
+    "historias/repost.py arma la historia 'Nuevo reel' (portada + texto); se programa 30 min después de cada reel con el OK del reel.",
+    "3 dic: '¿El SAT te puede congelar la cuenta?' se movió del dom 13 al sáb 12 dic; el dom 13 queda para 'Lo básico: ¿Qué es un fideicomiso?'. '¿Qué es el RFC?' (tenía 6 dic) quedó desplazado por RESICO: reprogramar.",
+    "Serie 'Mito o realidad': color de banda por definir en la guía; se usó azul marino #1B2440 en la portada.",
+    "4 dic: 'Fideicomiso' (dom 13) en revisión. Sin respuesta de Paco a 'Congelar la cuenta' ni a 'OK historias' (Alejandro sáb 5 se pierde si no contesta hoy).",
+    "7 dic: sin respuestas de Paco por correo. Se mandaron 3 correos: recordatorio de Congelar (en su hilo), historias de la semana (encuestas posada y regalos, faltan 7 días para el pago del 17) y guion del video largo de noviembre. Temas hot nuevos en el banco: IVA 7% RESICO, aguinaldo exento, programa de regularización 2027. Generador nuevo: historias/encuesta.py (pregunta/respuesta/faltan). Siguiente reel a preparar: mié 16 dic (en Monday hay 2 con esa fecha: 'Cómo pagarte un sueldo' y 'Facturera'); el lun 14 se elige uno.",
+    "8 dic: Paco contestó \"OK A TODO!!!!\" en el hilo de Congelar y \"OK\" al guion del video largo. Congelar (v2) programado mié 16 10:00 + historia 10:30. Historias de la semana: el intento de programarlas con ese OK quedó a medias (la pregunta de la posada no se pudo crear), así que las 4 creadas se pasaron a borrador en Metricool y se pidió \"OK historias\" explícito. Si llega el OK: crear posada-1 (mié 9 13:00) y quitar draft a las otras 4. Video largo: voz + borrador horizontal hechos; falta OK del borrador para programar en YouTube (youtubeData type video, capítulos en la descripción).",
+    "8 dic (tarde): Paco dio \"OK historias\" y \"OK video YouTube\" por correo. Las 5 historias del 9 al 11 dic quedaron programadas. El video largo está aprobado y le falta fecha.",
+    "9 dic: corrida sin novedades (sin respuestas de Paco, 9/12/13/16 dic programados). Siguiente reel: sáb 19 dic, preparar el jue 17. Sin correo.",
+    "10 dic: corrida sin novedades (sin respuestas de Paco; 12/13/14/16 dic programados). Siguientes: sáb 19 (carrusel boletín en Monday, sin reel asignado) y dom 20 ('Lo básico: Regímenes fiscales'); preparar el jue 17. Video largo sigue sin fecha. Sin correo.",
+    "11 dic: corrida sin novedades (sin respuestas de Paco; 12/13/14/16 dic programados). Siguientes: sáb 19 y dom 20, preparar el jue 17. Video largo sigue sin fecha. Sin correo.",
+    "14 dic: sin respuestas de Paco. Historias de la semana (encuestas hipoteca 15 y multas 17, falta 1 día pago y faltan 15 buzón el 16) enviadas para OK; si llega OK después de una fecha, saltar esa pieza. 3 temas hot al banco (vacaciones SAT, simulador anual PM, revisar facturas). Siguientes reels: sáb 19 y dom 20, preparar el jue 17. Video largo sigue sin fecha.",
+    "15 dic: corrida sin novedades (sin respuesta de Paco a historias de la semana; la encuesta hipoteca de hoy 13:00 se salta si el OK llega tarde). 16 dic programado; siguientes sáb 19 y dom 20, preparar el jue 17. Sin correo.",
+    "16 dic: corrida sin novedades (sin respuestas de Paco; hoy salen Congelar 10:00 + historia 10:30 y LinkedIn 8:00; sáb 19 programado). Mañana jue 17 preparar dom 20 ('Lo básico: Regímenes fiscales' en Monday). Ojo: el dom 20 10:00 ya tiene el repost solo-IG de '¿Cómo pago?' (Metricool 469810904): proponer el reel nuevo a otra hora (p. ej. 13:00). Mié 23 ('Cada nivel de empresario... heredarla') se prepara el lun 21. Video largo sigue sin fecha. Sin correo.",
+    "17 dic: sin respuestas de Paco. Reel 'Lo básico: Regímenes fiscales' (dom 20, 13:00 propuesto) producido (36 s, 376 créditos) y enviado a revisión. Siguiente: mié 23 ('Cada nivel de empresario... heredarla') se prepara el lun 21. Video largo sigue sin fecha.",
+    "17 dic: Paco autorizó en chat 'Regímenes fiscales'. Programado dom 20 13:00 (IG, TikTok, YouTube, FB) + historia repost 13:30.",
+    "18 dic: el OK de Paco a 'Regímenes' por correo (17 dic 9:43) llegó cuando ya estaba programado; nada que hacer. Sáb 19 y dom 20 confirmados en Metricool (PENDING). Reel 'Cada nivel: ¿quién hereda tu empresa?' (mié 23, 10:00 propuesto) producido (38 s, 381 créditos) y enviado a revisión. Siguiente: dom 27 (sin tema asignado en Monday; sáb 26 es el carrusel Calendario fiscal enero). Mié 30 '5 propósitos' choca con Social Label: cambiar tema. Video largo sigue sin fecha. Render 4K tarda ~10 min: correr build.sh en segundo plano.",
+    "21 dic: Paco dio OK por correo (18 dic) a 'Heredar'; programado mié 23 10:00 (IG, TikTok, YouTube, FB) + historia 10:30. Historias de la semana (encuesta lentes mar 22, faltan 7 buzón y encuesta cena jue 24) enviadas para OK. Tema hot al banco: Miscelánea Fiscal 2027. Siguiente reel: dom 27 (sin tema en Monday), preparar el jue 24. Mié 30 '5 propósitos' choca con Social Label: cambiar tema. Video largo sigue sin fecha.",
+    "22 dic: Paco dio \"ok\" (21 dic) a las historias de la semana; las 5 quedaron programadas en Metricool (IG+FB STORY, autoPublish true): mar 22 13:00/13:01, jue 24 9:00, 13:00/13:01. Monday Diciembre al día. Siguiente reel: dom 27 (sin tema en Monday), preparar el jue 24. Mié 30 '5 propósitos' choca con Social Label: proponer otro tema. Video largo sigue sin fecha. Sin correo (confirmación va en el correo del jueves).",
+    "23 dic: sin respuestas nuevas de Paco. 'Heredar' sale hoy 10:00 (marcar Publicado + link IG en la siguiente corrida). Reel 'Revisa tus facturas' (dom 27, 10:00 propuesto) producido (35 s, 373 créditos) y enviado a revisión hoy en vez del jue 24 por las fiestas; tema tomado del banco (item 13784228813, marcado ya producido). Siguiente: mié 30 ('5 propósitos' choca con Social Label: proponer otro tema; preparar el lun 28). Video largo sigue sin fecha.",
+    "24 dic: corrida sin novedades (sin respuesta de Paco a 'Revisa tus facturas', dom 27). 'Heredar' publicado el 23: Monday Publicado + link IG. Siguiente: mié 30 ('5 propósitos' choca con Social Label: proponer otro tema; preparar el lun 28). Si Paco no contesta antes del dom 27 10:00, 'Revisa tus facturas' pasa a cambios ('sin OK, no se publicó'). Video largo sigue sin fecha. Sin correo.",
+    "25 dic: corrida sin novedades (sin respuesta de Paco a 'Revisa tus facturas', dom 27). Siguiente: mié 30 ('5 propósitos' choca con Social Label: proponer otro tema; preparar el lun 28). Si no hay OK antes del dom 27 10:00, 'Revisa tus facturas' pasa a cambios ('sin OK, no se publicó'). Video largo sigue sin fecha. Sin correo.",
+    "28 dic: sin respuesta de Paco; 'Revisa tus facturas' no salió el dom 27 (sin OK). Se re-propuso para el mié 30 10:00 en lugar de '5 propósitos' (Monday: Cancelado, choca con Social Label); 0 créditos. Historias 29 dic–3 ene armadas (encuestas gimnasio y colegiaturas, falta 1 buzón, faltan 15 pago del 18 ene, repost) y enviadas en el mismo correo (hilo 1a2bccdb6826a538; pide 'OK reel' / 'OK historias' / 'OK a todo'). Búsqueda semanal: SAT días inhábiles 18 dic–4 ene (Quinta RMF 2026, DOF 17 dic) ya está en el banco ('Vacaciones del SAT'); buzón sin nueva prórroga (multa desde 1 ene 2027). Carrusel 'Calendario fiscal de enero' (sáb 26) sin estatus en Monday: se preguntó a Paco. Siguiente: sáb 2 ene 'Buzón: ya pasó el 31...' (Monday, grupo Enero), preparar el jue 31. Video largo sigue sin fecha; el lun 4 ene toca el video largo de diciembre.",
+    "28 dic (tarde, chat): Paco dijo \"Aprobado todo!!\" desde la página de revisión. Programados en Metricool: reel 'Revisa tus facturas' mié 30 10:00 (IG, TikTok, YouTube short, FB) y las 7 historias del 29 dic al 3 ene (IG+FB STORY, autoPublish true). Falta marcar Publicado + link IG en Monday cuando salga el reel.",
+    "29 dic: corrida sin novedades. Paco contestó por correo \"Ok a todo\" (28 dic 23:15) cuando 'Revisa tus facturas' y las 7 historias ya estaban programadas desde el chat; nada que hacer. Carrusel 'Calendario fiscal de enero' (sáb 26) sigue sin respuesta. Siguiente: 'Buzón: ya pasó el 31...' (Monday 2 ene, sábado; desde enero el calendario es lun–vie: proponerlo el jue 31 con la opción de moverlo al lun 4 o mar 5). Lun 4 ene: video largo de diciembre. Sin correo. 0 créditos.",
+    "30 dic: corrida sin novedades (sin respuestas nuevas de Paco). Hoy sale 'Revisa tus facturas' 10:00 + historia 10:30: marcar Publicado + link IG en Monday en la siguiente corrida. Vie 1 ene sin pieza en Monday (feriado). Mañana jue 31: preparar 'Buzón: ya pasó el 31...' (Monday sáb 2 ene; proponerlo con opción de moverlo al lun 4 o mar 5). Lun 4 ene: video largo de diciembre y búsqueda semanal. Carrusel 'Calendario fiscal de enero' (sáb 26) sigue sin respuesta. Sin correo. 0 créditos.",
+    "31 dic: sin respuestas nuevas de Paco. 'Revisa tus facturas' publicado el 30 (Monday Publicado + link IG). TEMA HOT: la RMF 2027 (DOF 29 dic) movió la multa del buzón al 1 ene 2028 y la actualizó a $4,340-$13,010; los reels del 2, 12 y 19 dic y la historia 'falta 1 buzón' decían 'multa desde el 1 ene 2027' (se le preguntó a Paco si fijar un comentario de actualización). Reel 'Buzón: ya pasó el 31' rehecho con ese giro (31 s, 667 créditos incl. una voz descartada) y enviado a revisión para lun 4 ene 10:00. Lun 4 ene: video largo de diciembre, búsqueda semanal e historias de la semana; siguiente reel mié 6 'Cuotas IMSS 2027' (preparar el lun 4). Carrusel 'Calendario fiscal de enero' (sáb 26) sigue sin respuesta.",
+    "1 ene (vie, feriado): corrida sin novedades. Sin respuestas de Paco por correo ni decisiones nuevas en Bitácora (Instrucciones). 'Buzón: ya pasó el 31' sigue en revisión para lun 4 ene 10:00 (si no hay OK antes, pasa a cambios). Historias del 2 y 3 ene ya programadas. Lun 4 ene: preparar 'Cuotas IMSS 2027' (mié 6), video largo de diciembre, búsqueda semanal e historias de la semana. Nota: Monday Enero solo trae reel el 4, 6, 9 (sábado, mover a día hábil), 13, 16 (sábado), 17 (domingo), 20, 23 (sábado), 24 (domingo), 27, 30 (sábado) y 31 (domingo); desde enero el calendario es lun–vie: proponer a Paco reacomodar fechas y llenar huecos. Sin correo. 0 créditos."
   ],
-  "no_repetir": "En diciembre no repetir estos temas en FRAPS. Choque: \"5 propósitos fiscales para 2027\" (mié 30) se parece a su Reel/Post 08; proponer otro tema."
- },
- "historias_anteriores": [
-  {
-   "semana": "2026-12-21",
-   "estatus": "programado",
-   "piezas": [
-    {
-     "carpeta": "historias/2026-12-22-encuesta-lentes-1",
-     "publicacion": "2026-12-22T13:00"
-    },
-    {
-     "carpeta": "historias/2026-12-22-encuesta-lentes-2",
-     "publicacion": "2026-12-22T13:01"
-    },
-    {
-     "carpeta": "historias/2026-12-24-faltan-7-buzon",
-     "publicacion": "2026-12-24T09:00"
-    },
-    {
-     "carpeta": "historias/2026-12-24-encuesta-cena-1",
-     "publicacion": "2026-12-24T13:00"
-    },
-    {
-     "carpeta": "historias/2026-12-24-encuesta-cena-2",
-     "publicacion": "2026-12-24T13:01"
+  "pagina_revision": "https://claude.ai/artifact/NGs2x37B5bktUeZrf3ZGTz",
+  "historias_semana": {
+    "semana": "2026-12-28",
+    "estatus": "programado",
+    "gmail_thread": "1a2bccdb6826a538",
+    "piezas": [
+      {
+        "carpeta": "historias/2026-12-29-encuesta-gimnasio-1",
+        "publicacion": "2026-12-29T13:00"
+      },
+      {
+        "carpeta": "historias/2026-12-29-encuesta-gimnasio-2",
+        "publicacion": "2026-12-29T13:01"
+      },
+      {
+        "carpeta": "historias/2026-12-30-faltan-1-buzon",
+        "publicacion": "2026-12-30T09:00"
+      },
+      {
+        "carpeta": "historias/2026-12-30-repost-revisa-facturas",
+        "publicacion": "2026-12-30T10:30",
+        "nota": "va con el OK del reel"
+      },
+      {
+        "carpeta": "historias/2027-01-02-encuesta-colegiaturas-1",
+        "publicacion": "2027-01-02T13:00"
+      },
+      {
+        "carpeta": "historias/2027-01-02-encuesta-colegiaturas-2",
+        "publicacion": "2027-01-02T13:01"
+      },
+      {
+        "carpeta": "historias/2027-01-03-faltan-15-pago",
+        "publicacion": "2027-01-03T09:00"
+      }
+    ],
+    "validar": "FPM: gimnasio NO (no es deducción personal); colegiaturas SÍ (preescolar a bachillerato, tope por nivel sin monto, CURP del alumno, inscripción no); pago de diciembre se recorre al lun 18 ene (17 es domingo, CFF 12)",
+    "nota": "Programar IG+FB STORY autoPublish true con 'OK historias' u 'OK a todo'; saltar piezas cuya hora ya pasó. Hito 'faltan 3' del buzón (28 dic) no se alcanzó por falta de OK.",
+    "ok_paco": "28 dic 2026 en chat (\"Aprobado todo!!\")",
+    "metricool": {
+      "gimnasio-1": "7556094567534972882",
+      "gimnasio-2": "-5429892248287624679",
+      "faltan-1-buzon": "8905152295784890747",
+      "repost-revisa-facturas": "-5442399932077029331",
+      "colegiaturas-1": "5140402215558205248",
+      "colegiaturas-2": "8275188278869772257",
+      "faltan-15-pago": "4652386876111537484"
     }
-   ],
-   "validar": "FPM: lentes graduados SÍ (deducción personal, factura a tu nombre, pago con tarjeta/transferencia, con tope sin monto); cena de Navidad familiar NO (gasto personal; posada de la empresa sí puede serlo)",
-   "nota": "Programar IG+FB STORY autoPublish true con el OK; si llega tarde, saltar las piezas cuya hora ya pasó.",
-   "gmail_thread": "1a298bfe9d2a8f7d",
-   "ok_paco": "21 dic 2026 (correo: \"ok\")",
-   "metricool": {
-    "lentes-1": "-5735075562041228996",
-    "lentes-2": "-5204534738058786938",
-    "faltan-7-buzon": "-7674678252955873348",
-    "cena-1": "8611091741216425203",
-    "cena-2": "7578740395685531519"
-   }
   },
-  {
-   "semana": "2026-12-14",
-   "gmail_thread": "1a274b33fc602d7e",
-   "estatus": "programado",
-   "piezas": [
-    {
-     "carpeta": "historias/2026-12-15-encuesta-hipoteca-1",
-     "publicacion": "2026-12-15T13:00",
-     "nota": "IG historia_ig.png autoPublish false (sticker); FB historia.png auto"
-    },
-    {
-     "carpeta": "historias/2026-12-15-encuesta-hipoteca-2",
-     "publicacion": "2026-12-15T13:01"
-    },
-    {
-     "carpeta": "historias/2026-12-16-faltan-1-pago",
-     "publicacion": "2026-12-16T09:00"
-    },
-    {
-     "carpeta": "historias/2026-12-16-faltan-15-buzon",
-     "publicacion": "2026-12-16T19:00"
-    },
-    {
-     "carpeta": "historias/2026-12-17-encuesta-multas-1",
-     "publicacion": "2026-12-17T13:00",
-     "nota": "IG historia_ig.png autoPublish false (sticker); FB historia.png auto"
-    },
-    {
-     "carpeta": "historias/2026-12-17-encuesta-multas-2",
-     "publicacion": "2026-12-17T13:01"
-    }
-   ],
-   "validar": "FPM: hipoteca SÍ (deducción personal, intereses reales, constancia del banco, tope sin monto); multas de tránsito NO (sanciones no deducibles)",
-   "nota": "15 dic: OK de Paco en chat; preguntas IG con botones dibujados y autoPublish true"
+  "social_label_dic": {
+    "fuente": "PDF \"FRAPE diciembre\" de Social Label (Paco, 8 dic). Sin fechas; se asumió semana 1 = 7 dic. Lun/jue posts, mar/vie reels.",
+    "temas": [
+      "presupuesto de enero",
+      "planeación fiscal / calendario fiscal",
+      "resultados del año",
+      "aguinaldo (reel y carrusel antes del 20)",
+      "contrataciones",
+      "herramientas digitales / plataformas",
+      "comercio exterior",
+      "propósitos → plan de trabajo"
+    ],
+    "no_repetir": "En diciembre no repetir estos temas en FRAPS. Choque: \"5 propósitos fiscales para 2027\" (mié 30) se parece a su Reel/Post 08; proponer otro tema."
   },
-  {
-   "semana": "2026-12-07",
-   "gmail_thread": "1a250ac55df1e27c",
-   "estatus": "programado",
-   "piezas": [
+  "historias_anteriores": [
     {
-     "carpeta": "historias/2026-12-09-encuesta-posada-1",
-     "publicacion": "2026-12-09T13:00"
+      "semana": "2026-12-21",
+      "estatus": "programado",
+      "piezas": [
+        {
+          "carpeta": "historias/2026-12-22-encuesta-lentes-1",
+          "publicacion": "2026-12-22T13:00"
+        },
+        {
+          "carpeta": "historias/2026-12-22-encuesta-lentes-2",
+          "publicacion": "2026-12-22T13:01"
+        },
+        {
+          "carpeta": "historias/2026-12-24-faltan-7-buzon",
+          "publicacion": "2026-12-24T09:00"
+        },
+        {
+          "carpeta": "historias/2026-12-24-encuesta-cena-1",
+          "publicacion": "2026-12-24T13:00"
+        },
+        {
+          "carpeta": "historias/2026-12-24-encuesta-cena-2",
+          "publicacion": "2026-12-24T13:01"
+        }
+      ],
+      "validar": "FPM: lentes graduados SÍ (deducción personal, factura a tu nombre, pago con tarjeta/transferencia, con tope sin monto); cena de Navidad familiar NO (gasto personal; posada de la empresa sí puede serlo)",
+      "nota": "Programar IG+FB STORY autoPublish true con el OK; si llega tarde, saltar las piezas cuya hora ya pasó.",
+      "gmail_thread": "1a298bfe9d2a8f7d",
+      "ok_paco": "21 dic 2026 (correo: \"ok\")",
+      "metricool": {
+        "lentes-1": "-5735075562041228996",
+        "lentes-2": "-5204534738058786938",
+        "faltan-7-buzon": "-7674678252955873348",
+        "cena-1": "8611091741216425203",
+        "cena-2": "7578740395685531519"
+      }
     },
     {
-     "carpeta": "historias/2026-12-09-encuesta-posada-2",
-     "publicacion": "2026-12-09T13:01"
+      "semana": "2026-12-14",
+      "gmail_thread": "1a274b33fc602d7e",
+      "estatus": "programado",
+      "piezas": [
+        {
+          "carpeta": "historias/2026-12-15-encuesta-hipoteca-1",
+          "publicacion": "2026-12-15T13:00",
+          "nota": "IG historia_ig.png autoPublish false (sticker); FB historia.png auto"
+        },
+        {
+          "carpeta": "historias/2026-12-15-encuesta-hipoteca-2",
+          "publicacion": "2026-12-15T13:01"
+        },
+        {
+          "carpeta": "historias/2026-12-16-faltan-1-pago",
+          "publicacion": "2026-12-16T09:00"
+        },
+        {
+          "carpeta": "historias/2026-12-16-faltan-15-buzon",
+          "publicacion": "2026-12-16T19:00"
+        },
+        {
+          "carpeta": "historias/2026-12-17-encuesta-multas-1",
+          "publicacion": "2026-12-17T13:00",
+          "nota": "IG historia_ig.png autoPublish false (sticker); FB historia.png auto"
+        },
+        {
+          "carpeta": "historias/2026-12-17-encuesta-multas-2",
+          "publicacion": "2026-12-17T13:01"
+        }
+      ],
+      "validar": "FPM: hipoteca SÍ (deducción personal, intereses reales, constancia del banco, tope sin monto); multas de tránsito NO (sanciones no deducibles)",
+      "nota": "15 dic: OK de Paco en chat; preguntas IG con botones dibujados y autoPublish true"
     },
     {
-     "carpeta": "historias/2026-12-10-faltan-7-pago",
-     "publicacion": "2026-12-10T09:00"
-    },
-    {
-     "carpeta": "historias/2026-12-11-encuesta-regalos-1",
-     "publicacion": "2026-12-11T13:00"
-    },
-    {
-     "carpeta": "historias/2026-12-11-encuesta-regalos-2",
-     "publicacion": "2026-12-11T13:01"
+      "semana": "2026-12-07",
+      "gmail_thread": "1a250ac55df1e27c",
+      "estatus": "programado",
+      "piezas": [
+        {
+          "carpeta": "historias/2026-12-09-encuesta-posada-1",
+          "publicacion": "2026-12-09T13:00"
+        },
+        {
+          "carpeta": "historias/2026-12-09-encuesta-posada-2",
+          "publicacion": "2026-12-09T13:01"
+        },
+        {
+          "carpeta": "historias/2026-12-10-faltan-7-pago",
+          "publicacion": "2026-12-10T09:00"
+        },
+        {
+          "carpeta": "historias/2026-12-11-encuesta-regalos-1",
+          "publicacion": "2026-12-11T13:00"
+        },
+        {
+          "carpeta": "historias/2026-12-11-encuesta-regalos-2",
+          "publicacion": "2026-12-11T13:01"
+        }
+      ],
+      "ok_paco": "8 dic 2026 (correo: \"OK HISOTRIAS, OK VIDEO YOUTUBE\")",
+      "metricool": {
+        "posada-1": "FB 3185408332967661135 (auto) + IG -2915720350519770359 (manual, sticker)",
+        "posada-2": "-6451580321787852341",
+        "faltan-7": "40666011335215539",
+        "regalos-1": "FB -8069298729236083997 (auto) + IG -5825060037135807010 (manual, sticker)",
+        "regalos-2": "-6562618973727211208"
+      },
+      "nota": "8 dic: Paco pidió encuesta real. Preguntas en IG con autoPublish false para que ponga el sticker; respuesta 1 min después, automática (Paco eligió dejarla así)."
     }
-   ],
-   "ok_paco": "8 dic 2026 (correo: \"OK HISOTRIAS, OK VIDEO YOUTUBE\")",
-   "metricool": {
-    "posada-1": "FB 3185408332967661135 (auto) + IG -2915720350519770359 (manual, sticker)",
-    "posada-2": "-6451580321787852341",
-    "faltan-7": "40666011335215539",
-    "regalos-1": "FB -8069298729236083997 (auto) + IG -5825060037135807010 (manual, sticker)",
-    "regalos-2": "-6562618973727211208"
-   },
-   "nota": "8 dic: Paco pidió encuesta real. Preguntas en IG con autoPublish false para que ponga el sticker; respuesta 1 min después, automática (Paco eligió dejarla así)."
-  }
- ]
+  ]
 }
